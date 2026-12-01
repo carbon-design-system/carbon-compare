@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T23:22:26.171Z",
+ "generatedAt": "2026-12-01T12:42:03.204Z",
  "counts": {
   "components": 118,
   "unchanged": 31,
@@ -9,7 +9,7 @@
   "inherited": 15,
   "removed": 4,
   "storiesCompared": 621,
-  "changes": 1381
+  "changes": 1387
  },
  "tokens": {
   "added": [
@@ -9792,8 +9792,8 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.01202,
-    "mean": 0.00254,
-    "storiesChanged": 4,
+    "mean": 0.0037,
+    "storiesChanged": 7,
     "storiesCompared": 8
    },
    "stories": [
@@ -9861,6 +9861,108 @@
       "y": 26,
       "width": 353,
       "height": 132
+     },
+     "baseLayout": "padded",
+     "changes": 1
+    },
+    {
+     "id": "components-fileuploader--file-uploader-drop-container",
+     "base": "v11",
+     "baseId": "components-fileuploader--file-uploader-drop-container",
+     "v11Id": "components-fileuploader--file-uploader-drop-container",
+     "name": "File Uploader Drop Container",
+     "title": "Components/FileUploader",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 177,
+      "totalPixels": 45184,
+      "ratio": 0.00392,
+      "size": {
+       "before": [
+        353,
+        128
+       ],
+       "v12": [
+        353,
+        128
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 25,
+      "y": 26,
+      "width": 353,
+      "height": 128
+     },
+     "baseLayout": "padded",
+     "changes": 1
+    },
+    {
+     "id": "components-fileuploader--drag-and-drop-upload-container-example-application",
+     "base": "v11",
+     "baseId": "components-fileuploader--drag-and-drop-upload-container-example-application",
+     "v11Id": "components-fileuploader--drag-and-drop-upload-container-example-application",
+     "name": "Drag And Drop Upload Container Example Application",
+     "title": "Components/FileUploader",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 177,
+      "totalPixels": 77268,
+      "ratio": 0.00229,
+      "size": {
+       "before": [
+        411,
+        188
+       ],
+       "v12": [
+        411,
+        188
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 25,
+      "y": 26,
+      "width": 411,
+      "height": 188
+     },
+     "baseLayout": "padded",
+     "changes": 1
+    },
+    {
+     "id": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
+     "base": "v11",
+     "baseId": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
+     "v11Id": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
+     "name": "Drag And Drop Upload Single Container Example Application",
+     "title": "Components/FileUploader",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 177,
+      "totalPixels": 78772,
+      "ratio": 0.00225,
+      "size": {
+       "before": [
+        419,
+        188
+       ],
+       "v12": [
+        419,
+        188
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 25,
+      "y": 26,
+      "width": 419,
+      "height": 188
      },
      "baseLayout": "padded",
      "changes": 1
@@ -9934,108 +10036,6 @@
      "changes": 1
     },
     {
-     "id": "components-fileuploader--drag-and-drop-upload-container-example-application",
-     "base": "v11",
-     "baseId": "components-fileuploader--drag-and-drop-upload-container-example-application",
-     "v11Id": "components-fileuploader--drag-and-drop-upload-container-example-application",
-     "name": "Drag And Drop Upload Container Example Application",
-     "title": "Components/FileUploader",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 0,
-      "totalPixels": 77268,
-      "ratio": 0,
-      "size": {
-       "before": [
-        411,
-        188
-       ],
-       "v12": [
-        411,
-        188
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 25,
-      "y": 26,
-      "width": 411,
-      "height": 188
-     },
-     "baseLayout": "padded",
-     "changes": 0
-    },
-    {
-     "id": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
-     "base": "v11",
-     "baseId": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
-     "v11Id": "components-fileuploader--drag-and-drop-upload-single-container-example-application",
-     "name": "Drag And Drop Upload Single Container Example Application",
-     "title": "Components/FileUploader",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 0,
-      "totalPixels": 78772,
-      "ratio": 0,
-      "size": {
-       "before": [
-        419,
-        188
-       ],
-       "v12": [
-        419,
-        188
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 25,
-      "y": 26,
-      "width": 419,
-      "height": 188
-     },
-     "baseLayout": "padded",
-     "changes": 0
-    },
-    {
-     "id": "components-fileuploader--file-uploader-drop-container",
-     "base": "v11",
-     "baseId": "components-fileuploader--file-uploader-drop-container",
-     "v11Id": "components-fileuploader--file-uploader-drop-container",
-     "name": "File Uploader Drop Container",
-     "title": "Components/FileUploader",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 0,
-      "totalPixels": 45184,
-      "ratio": 0,
-      "size": {
-       "before": [
-        353,
-        128
-       ],
-       "v12": [
-        353,
-        128
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 25,
-      "y": 26,
-      "width": 353,
-      "height": 128
-     },
-     "baseLayout": "padded",
-     "changes": 0
-    },
-    {
      "id": "components-fileuploader--file-uploader-item",
      "base": "v11",
      "baseId": "components-fileuploader--file-uploader-item",
@@ -10045,9 +10045,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 0,
+      "diffPixels": 32,
       "totalPixels": 36144,
-      "ratio": 0,
+      "ratio": 0.00089,
       "size": {
        "before": [
         502,
@@ -10067,7 +10067,7 @@
       "height": 72
      },
      "baseLayout": "padded",
-     "changes": 0
+     "changes": 5
     }
    ],
    "notes": [],
@@ -10099,6 +10099,72 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--file-browse-btn.cds--file__drop-container",
+     "variants": [
+      "cds--file-browse-btn cds--file__drop-container"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "8px",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$layout-size-height-local"
+     },
+     "stories": [
+      "components-fileuploader--drag-and-drop-upload-container-example-application",
+      "components-fileuploader--drag-and-drop-upload-single-container-example-application",
+      "components-fileuploader--file-uploader-drop-container"
+     ],
+     "elements": 3,
+     "inherited": false,
+     "text": "FileUploader · .cds--file-browse-btn.cds--file__drop-container · border-radius 0px → 8px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--file__selected-file.cds--file__selected-file--md",
+     "variants": [
+      "cds--file__selected-file cds--file__selected-file--md cds--layout--size-md"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "8px",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$layout-size-height-local"
+     },
+     "stories": [
+      "components-fileuploader--file-uploader-item"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "FileUploader · .cds--file__selected-file.cds--file__selected-file--md · border-radius 0px → 8px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--file-close",
+     "variants": [
+      "cds--file-close"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": {
+      "token": "$border-radius-max",
+      "sass": true
+     },
+     "stories": [
+      "components-fileuploader--file-uploader-item"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "FileUploader · .cds--file-close · border-radius 0px → 999999px (pill)"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--btn.cds--skeleton",
      "variants": [
       "cds--btn cds--btn--lg cds--layout--size-lg cds--skeleton"
@@ -10122,6 +10188,73 @@
       "Button"
      ],
      "text": "FileUploader · .cds--btn.cds--skeleton · border-radius 0px → 999999px (pill) (inherited from Button)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--file__selected-file.cds--file__selected-file--md",
+     "variants": [
+      "cds--file__selected-file cds--file__selected-file--md cds--layout--size-md"
+     ],
+     "prop": "gap",
+     "from": "8px 0px undefined undefined",
+     "to": "8px 8px undefined undefined",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-size-height-local"
+     },
+     "toToken": {
+      "literal": ".5rem"
+     },
+     "stories": [
+      "components-fileuploader--file-uploader-item"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "FileUploader · .cds--file__selected-file.cds--file__selected-file--md · gap 8px 0px undefined undefined → 8px 8px undefined undefined"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--file__state-container",
+     "variants": [
+      "cds--file__state-container"
+     ],
+     "prop": "gap",
+     "from": "normal normal undefined undefined",
+     "to": "8px 8px undefined undefined",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$layout-size-icon-gap-local"
+     },
+     "stories": [
+      "components-fileuploader--file-uploader-item"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "FileUploader · .cds--file__state-container · gap normal normal undefined undefined → 8px 8px undefined undefined"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--file__state-container",
+     "variants": [
+      "cds--file__state-container"
+     ],
+     "prop": "padding",
+     "from": "0px 12px 0px 0px",
+     "to": "0px 8px 0px 0px",
+     "note": null,
+     "fromToken": {
+      "literal": ".75rem"
+     },
+     "toToken": {
+      "token": "$layout-size-height-local"
+     },
+     "stories": [
+      "components-fileuploader--file-uploader-item"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "FileUploader · .cds--file__state-container · padding 0px 12px 0px 0px → 0px 8px 0px 0px"
     },
     {
      "type": "Flag",
@@ -32183,8 +32316,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00361,
-    "mean": 0.00101,
+    "max": 0.00491,
+    "mean": 0.00111,
     "storiesChanged": 2,
     "storiesCompared": 8
    },
@@ -32199,9 +32332,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 570,
+      "diffPixels": 775,
       "totalPixels": 157696,
-      "ratio": 0.00361,
+      "ratio": 0.00491,
       "size": {
        "before": [
         1232,
@@ -32233,9 +32366,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 568,
+      "diffPixels": 492,
       "totalPixels": 157696,
-      "ratio": 0.0036,
+      "ratio": 0.00312,
       "size": {
        "before": [
         1232,
@@ -45916,8 +46049,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00254,
-    "mean": 0.00254,
+    "max": 0.0025,
+    "mean": 0.0025,
     "storiesChanged": 1,
     "storiesCompared": 1
    },
@@ -45932,9 +46065,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1880,
+      "diffPixels": 1850,
       "totalPixels": 739840,
-      "ratio": 0.00254,
+      "ratio": 0.0025,
       "size": {
        "before": [
         1280,

@@ -1,6 +1,6 @@
 # Carbon React V11 → V12 changelog
 
-Generated 2026-11-27T23:22:26.187Z from the live V11 and V12 Storybooks. Values are computed styles.
+Generated 2026-12-01T12:42:03.218Z from the live V11 and V12 Storybooks. Values are computed styles.
 
 Components: 31 unchanged · 4 new · 38 changed · 26 migrated · 15 inherited · 4 removed
 
@@ -226,10 +226,16 @@ _Components · max 1.4% pixels, 5/9 stories differ_
 
 ### FileUploader
 
-_Components · max 1.2% pixels, 4/8 stories differ_
+_Components · max 1.2% pixels, 7/8 stories differ_
 
 - **Visual** FileUploader · .cds--btn.cds--file-uploader-button · border-radius 0px → 999999px (pill) _(3 stories)_
+- **Visual** FileUploader · .cds--file-browse-btn.cds--file__drop-container · border-radius 0px → 8px _(3 stories)_
+- **Visual** FileUploader · .cds--file__selected-file.cds--file__selected-file--md · border-radius 0px → 8px
+- **Visual** FileUploader · .cds--file-close · border-radius 0px → 999999px (pill)
 - **Visual** FileUploader · .cds--btn.cds--skeleton · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** FileUploader · .cds--file__selected-file.cds--file__selected-file--md · gap 8px 0px undefined undefined → 8px 8px undefined undefined
+- **Visual** FileUploader · .cds--file__state-container · gap normal normal undefined undefined → 8px 8px undefined undefined
+- **Visual** FileUploader · .cds--file__state-container · padding 0px 12px 0px 0px → 0px 8px 0px 0px
 - **Flag** FileUploader · feature flag enable-enhanced-file-uploader: off in V11 → opt-in
 
 ### Fluid Components
@@ -1303,7 +1309,7 @@ _Components · max 10.8% pixels, 8/8 stories differ_
 
 ### TagOverflow
 
-_Components · max 0.4% pixels, 2/8 stories differ_
+_Components · max 0.5% pixels, 2/8 stories differ_
 
 - **API** TagOverflow · class prefix c4p-- → cds--
 - **API** TagOverflow · package @carbon/ibm-products → @carbon/react

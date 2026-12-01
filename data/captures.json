@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T23:22:23.646Z",
+ "generatedAt": "2026-12-01T12:42:01.172Z",
  "count": 621,
  "stories": [
   {
@@ -4375,7 +4375,7 @@
    "name": "Default",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:09.353Z",
+   "capturedAt": "2026-12-01T12:39:12.514Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4412,7 +4412,7 @@
    "name": "Range With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:09.739Z",
+   "capturedAt": "2026-12-01T12:39:13.016Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -4449,7 +4449,7 @@
    "name": "Range With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:10.355Z",
+   "capturedAt": "2026-12-01T12:39:13.686Z",
    "error": null,
    "elements": {
     "before": 201,
@@ -4560,7 +4560,7 @@
    "name": "Single With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:11.718Z",
+   "capturedAt": "2026-12-01T12:39:15.160Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4597,7 +4597,7 @@
    "name": "Single With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:12.492Z",
+   "capturedAt": "2026-12-01T12:39:15.849Z",
    "error": null,
    "elements": {
     "before": 186,
@@ -4671,7 +4671,7 @@
    "name": "With AI Label",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:14.572Z",
+   "capturedAt": "2026-12-01T12:39:17.829Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -5226,16 +5226,16 @@
    "name": "Drag And Drop Upload Container Example Application",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:11.774Z",
+   "capturedAt": "2026-12-01T12:39:32.158Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 0,
+    "diffPixels": 177,
     "totalPixels": 77268,
-    "ratio": 0,
+    "ratio": 0.00229,
     "size": {
      "before": [
       411,
@@ -5263,16 +5263,16 @@
    "name": "Drag And Drop Upload Single Container Example Application",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:12.388Z",
+   "capturedAt": "2026-12-01T12:39:32.309Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 0,
+    "diffPixels": 177,
     "totalPixels": 78772,
-    "ratio": 0,
+    "ratio": 0.00225,
     "size": {
      "before": [
       419,
@@ -5300,16 +5300,16 @@
    "name": "File Uploader Drop Container",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:13.281Z",
+   "capturedAt": "2026-12-01T12:39:32.608Z",
    "error": null,
    "elements": {
     "before": 5,
     "v12": 5
    },
    "pixel": {
-    "diffPixels": 0,
+    "diffPixels": 177,
     "totalPixels": 45184,
-    "ratio": 0,
+    "ratio": 0.00392,
     "size": {
      "before": [
       353,
@@ -5337,16 +5337,16 @@
    "name": "File Uploader Item",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:13.990Z",
+   "capturedAt": "2026-12-01T12:39:33.087Z",
    "error": null,
    "elements": {
     "before": 14,
     "v12": 14
    },
    "pixel": {
-    "diffPixels": 0,
+    "diffPixels": 32,
     "totalPixels": 36144,
-    "ratio": 0,
+    "ratio": 0.00089,
     "size": {
      "before": [
       502,
@@ -5633,7 +5633,7 @@
    "name": "Range With Calendar",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:30.518Z",
+   "capturedAt": "2026-12-01T12:39:38.705Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -5707,7 +5707,7 @@
    "name": "Single",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:31.139Z",
+   "capturedAt": "2026-12-01T12:39:39.213Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -5929,7 +5929,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:36.371Z",
+   "capturedAt": "2026-12-01T12:39:43.356Z",
    "error": null,
    "elements": {
     "before": 251,
@@ -6817,7 +6817,7 @@
    "name": "Default",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:45.265Z",
+   "capturedAt": "2026-12-01T12:39:52.510Z",
    "error": null,
    "elements": {
     "before": 252,
@@ -6854,7 +6854,7 @@
    "name": "With AI Label",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:23:47.468Z",
+   "capturedAt": "2026-12-01T12:39:55.059Z",
    "error": null,
    "elements": {
     "before": 750,
@@ -20396,16 +20396,16 @@
    "name": "User Avatars With Overflow Count",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:25:23.296Z",
+   "capturedAt": "2026-12-01T12:41:33.972Z",
    "error": null,
    "elements": {
     "before": 115,
     "v12": 113
    },
    "pixel": {
-    "diffPixels": 568,
+    "diffPixels": 492,
     "totalPixels": 157696,
-    "ratio": 0.0036,
+    "ratio": 0.00312,
     "size": {
      "before": [
       1232,
@@ -20433,16 +20433,16 @@
    "name": "User Avatars With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:25:23.554Z",
+   "capturedAt": "2026-12-01T12:41:34.279Z",
    "error": null,
    "elements": {
     "before": 161,
     "v12": 159
    },
    "pixel": {
-    "diffPixels": 570,
+    "diffPixels": 775,
     "totalPixels": 157696,
-    "ratio": 0.00361,
+    "ratio": 0.00491,
     "size": {
      "before": [
       1232,
@@ -21136,7 +21136,7 @@
    "name": "ViewStack navigation",
    "component": "Carousel",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:18.463Z",
+   "capturedAt": "2026-12-01T12:41:44.603Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -21802,16 +21802,16 @@
    "name": "Date Time Format",
    "component": "Date Time Format",
    "match": "name",
-   "capturedAt": "2026-11-26T23:25:39.980Z",
+   "capturedAt": "2026-12-01T12:41:52.576Z",
    "error": null,
    "elements": {
     "before": 81,
     "v12": 82
    },
    "pixel": {
-    "diffPixels": 1880,
+    "diffPixels": 1850,
     "totalPixels": 739840,
-    "ratio": 0.00254,
+    "ratio": 0.0025,
     "size": {
      "before": [
       1280,
