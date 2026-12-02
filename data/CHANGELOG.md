@@ -1,6 +1,6 @@
 # Carbon React V11 → V12 changelog
 
-Generated 2026-12-02T14:35:31.100Z from the live V11 and V12 Storybooks. Values are computed styles.
+Generated 2026-12-02T20:29:58.117Z from the live V11 and V12 Storybooks. Values are computed styles.
 
 Components: 31 unchanged · 4 new · 38 changed · 26 migrated · 15 inherited · 4 removed
 
