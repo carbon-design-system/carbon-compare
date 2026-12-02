@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:31:04.466Z",
+ "generatedAt": "2026-12-02T14:35:28.461Z",
  "count": 621,
  "stories": [
   {
@@ -1896,16 +1896,16 @@
    "name": "Allow Custom Value",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:43.997Z",
+   "capturedAt": "2026-12-02T14:32:24.551Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 943,
+    "diffPixels": 299,
     "totalPixels": 38180,
-    "ratio": 0.0247,
+    "ratio": 0.00783,
     "size": {
      "before": [
       332,
@@ -1933,16 +1933,16 @@
    "name": "Autocomplete With Typeahead",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:44.024Z",
+   "capturedAt": "2026-12-02T14:32:24.792Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 894,
+    "diffPixels": 192,
     "totalPixels": 38180,
-    "ratio": 0.02342,
+    "ratio": 0.00503,
     "size": {
      "before": [
       332,
@@ -1970,16 +1970,16 @@
    "name": "Controlled",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:44.497Z",
+   "capturedAt": "2026-12-02T14:32:25.186Z",
    "error": null,
    "elements": {
     "before": 15,
     "v12": 15
    },
    "pixel": {
-    "diffPixels": 6543,
+    "diffPixels": 1871,
     "totalPixels": 201392,
-    "ratio": 0.03249,
+    "ratio": 0.00929,
     "size": {
      "before": [
       1228,
@@ -2007,16 +2007,16 @@
    "name": "Default",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:44.585Z",
+   "capturedAt": "2026-12-02T14:32:25.469Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 1327,
+    "diffPixels": 236,
     "totalPixels": 43492,
-    "ratio": 0.03051,
+    "ratio": 0.00543,
     "size": {
      "before": [
       332,
@@ -2044,16 +2044,16 @@
    "name": "Experimental Auto Align",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:44.707Z",
+   "capturedAt": "2026-12-02T14:32:25.579Z",
    "error": null,
    "elements": {
     "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 1327,
+    "diffPixels": 236,
     "totalPixels": 49680,
-    "ratio": 0.02671,
+    "ratio": 0.00475,
     "size": {
      "before": [
       432,
@@ -2118,16 +2118,16 @@
    "name": "With AI Label",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:46.891Z",
+   "capturedAt": "2026-12-02T14:32:28.125Z",
    "error": null,
    "elements": {
     "before": 45,
     "v12": 45
    },
    "pixel": {
-    "diffPixels": 1783,
+    "diffPixels": 702,
     "totalPixels": 43492,
-    "ratio": 0.041,
+    "ratio": 0.01614,
     "size": {
      "before": [
       332,
@@ -2155,16 +2155,16 @@
    "name": "With Layer",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-11-26T23:22:48.126Z",
+   "capturedAt": "2026-12-02T14:32:29.787Z",
    "error": null,
    "elements": {
     "before": 27,
     "v12": 27
    },
    "pixel": {
-    "diffPixels": 13524,
+    "diffPixels": 1310,
     "totalPixels": 1024000,
-    "ratio": 0.01321,
+    "ratio": 0.00128,
     "size": {
      "before": [
       1280,
@@ -4375,7 +4375,7 @@
    "name": "Default",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:12.514Z",
+   "capturedAt": "2026-12-02T14:32:59.376Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4412,7 +4412,7 @@
    "name": "Range With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:13.016Z",
+   "capturedAt": "2026-12-02T14:32:59.941Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -4449,7 +4449,7 @@
    "name": "Range With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:13.686Z",
+   "capturedAt": "2026-12-02T14:33:00.637Z",
    "error": null,
    "elements": {
     "before": 201,
@@ -4560,7 +4560,7 @@
    "name": "Single With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:15.160Z",
+   "capturedAt": "2026-12-02T14:33:02.113Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4597,7 +4597,7 @@
    "name": "Single With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:15.849Z",
+   "capturedAt": "2026-12-02T14:33:02.476Z",
    "error": null,
    "elements": {
     "before": 186,
@@ -4671,7 +4671,7 @@
    "name": "With AI Label",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:17.829Z",
+   "capturedAt": "2026-12-02T14:33:04.780Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -5633,7 +5633,7 @@
    "name": "Range With Calendar",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:38.705Z",
+   "capturedAt": "2026-12-02T14:33:23.590Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -5707,7 +5707,7 @@
    "name": "Single",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:39.213Z",
+   "capturedAt": "2026-12-02T14:33:24.285Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -5929,7 +5929,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:43.356Z",
+   "capturedAt": "2026-12-02T14:33:30.845Z",
    "error": null,
    "elements": {
     "before": 251,
@@ -6817,7 +6817,7 @@
    "name": "Default",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:52.510Z",
+   "capturedAt": "2026-12-02T14:33:42.855Z",
    "error": null,
    "elements": {
     "before": 252,
@@ -6854,7 +6854,7 @@
    "name": "With AI Label",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:55.059Z",
+   "capturedAt": "2026-12-02T14:33:45.939Z",
    "error": null,
    "elements": {
     "before": 750,
@@ -13662,7 +13662,7 @@
    "name": "Read Only",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-25T15:26:54.977Z",
+   "capturedAt": "2026-12-02T14:34:45.054Z",
    "error": null,
    "elements": {
     "before": 9,

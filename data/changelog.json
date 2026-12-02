@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:31:06.432Z",
+ "generatedAt": "2026-12-02T14:35:31.082Z",
  "counts": {
   "components": 118,
   "unchanged": 31,
@@ -9,7 +9,7 @@
   "inherited": 15,
   "removed": 4,
   "storiesCompared": 621,
-  "changes": 1387
+  "changes": 1385
  },
  "tokens": {
   "added": [
@@ -2538,8 +2538,8 @@
    "base": "v11",
    "migratedFrom": null,
    "pixel": {
-    "max": 0.041,
-    "mean": 0.02401,
+    "max": 0.01614,
+    "mean": 0.00623,
     "storiesChanged": 7,
     "storiesCompared": 8
    },
@@ -2554,9 +2554,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1783,
+      "diffPixels": 702,
       "totalPixels": 43492,
-      "ratio": 0.041,
+      "ratio": 0.01614,
       "size": {
        "before": [
         332,
@@ -2576,7 +2576,7 @@
       "height": 131
      },
      "baseLayout": "padded",
-     "changes": 6
+     "changes": 8
     },
     {
      "id": "components-combobox--controlled",
@@ -2588,9 +2588,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 6543,
+      "diffPixels": 1871,
       "totalPixels": 201392,
-      "ratio": 0.03249,
+      "ratio": 0.00929,
       "size": {
        "before": [
         1228,
@@ -2613,6 +2613,40 @@
      "changes": 13
     },
     {
+     "id": "components-combobox--allow-custom-value",
+     "base": "v11",
+     "baseId": "components-combobox--allow-custom-value",
+     "v11Id": "components-combobox--allow-custom-value",
+     "name": "Allow Custom Value",
+     "title": "Components/ComboBox",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 299,
+      "totalPixels": 38180,
+      "ratio": 0.00783,
+      "size": {
+       "before": [
+        332,
+        115
+       ],
+       "v12": [
+        332,
+        115
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 28,
+      "width": 332,
+      "height": 115
+     },
+     "baseLayout": "padded",
+     "changes": 9
+    },
+    {
      "id": "components-combobox--default",
      "base": "v11",
      "baseId": "components-combobox--default",
@@ -2622,9 +2656,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1327,
+      "diffPixels": 236,
       "totalPixels": 43492,
-      "ratio": 0.03051,
+      "ratio": 0.00543,
       "size": {
        "before": [
         332,
@@ -2644,7 +2678,41 @@
       "height": 131
      },
      "baseLayout": "padded",
-     "changes": 6
+     "changes": 9
+    },
+    {
+     "id": "components-combobox--autocomplete-with-typeahead",
+     "base": "v11",
+     "baseId": "components-combobox--autocomplete-with-typeahead",
+     "v11Id": "components-combobox--autocomplete-with-typeahead",
+     "name": "Autocomplete With Typeahead",
+     "title": "Components/ComboBox",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 192,
+      "totalPixels": 38180,
+      "ratio": 0.00503,
+      "size": {
+       "before": [
+        332,
+        115
+       ],
+       "v12": [
+        332,
+        115
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 28,
+      "width": 332,
+      "height": 115
+     },
+     "baseLayout": "padded",
+     "changes": 9
     },
     {
      "id": "components-combobox--experimental-auto-align",
@@ -2656,9 +2724,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1327,
+      "diffPixels": 236,
       "totalPixels": 49680,
-      "ratio": 0.02671,
+      "ratio": 0.00475,
       "size": {
        "before": [
         432,
@@ -2681,74 +2749,6 @@
      "changes": 9
     },
     {
-     "id": "components-combobox--allow-custom-value",
-     "base": "v11",
-     "baseId": "components-combobox--allow-custom-value",
-     "v11Id": "components-combobox--allow-custom-value",
-     "name": "Allow Custom Value",
-     "title": "Components/ComboBox",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 943,
-      "totalPixels": 38180,
-      "ratio": 0.0247,
-      "size": {
-       "before": [
-        332,
-        115
-       ],
-       "v12": [
-        332,
-        115
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 28,
-      "width": 332,
-      "height": 115
-     },
-     "baseLayout": "padded",
-     "changes": 6
-    },
-    {
-     "id": "components-combobox--autocomplete-with-typeahead",
-     "base": "v11",
-     "baseId": "components-combobox--autocomplete-with-typeahead",
-     "v11Id": "components-combobox--autocomplete-with-typeahead",
-     "name": "Autocomplete With Typeahead",
-     "title": "Components/ComboBox",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 894,
-      "totalPixels": 38180,
-      "ratio": 0.02342,
-      "size": {
-       "before": [
-        332,
-        115
-       ],
-       "v12": [
-        332,
-        115
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 28,
-      "width": 332,
-      "height": 115
-     },
-     "baseLayout": "padded",
-     "changes": 6
-    },
-    {
      "id": "components-combobox--with-layer",
      "base": "v11",
      "baseId": "components-combobox--with-layer",
@@ -2758,9 +2758,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 13524,
+      "diffPixels": 1310,
       "totalPixels": 1024000,
-      "ratio": 0.01321,
+      "ratio": 0.00128,
       "size": {
        "before": [
         1280,
@@ -2780,7 +2780,7 @@
       "height": 800
      },
      "baseLayout": "padded",
-     "changes": 18
+     "changes": 27
     },
     {
      "id": "components-combobox--floating-styles",
@@ -2821,6 +2821,37 @@
    "changes": [
     {
      "type": "Visual",
+     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
+     "variants": [
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
+      "cds--autoalign cds--combo-box cds--list-box"
+     ],
+     "prop": "background-color",
+     "from": "#f4f4f4",
+     "to": "transparent",
+     "note": null,
+     "fromToken": {
+      "token": "$field"
+     },
+     "toToken": {
+      "token": "$field"
+     },
+     "stories": [
+      "components-combobox--allow-custom-value",
+      "components-combobox--autocomplete-with-typeahead",
+      "components-combobox--controlled",
+      "components-combobox--default",
+      "components-combobox--experimental-auto-align",
+      "components-combobox--floating-styles",
+      "components-combobox--with-ai-label",
+      "components-combobox--with-layer"
+     ],
+     "elements": 9,
+     "inherited": false,
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-color #f4f4f4 → transparent"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--text-input",
      "variants": [
       "cds--text-input",
@@ -2851,6 +2882,91 @@
       "TextInput"
      ],
      "text": "ComboBox · .cds--text-input · border-radius 0px → 4px (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
+     "variants": [
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
+      "cds--autoalign cds--combo-box cds--list-box"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "4px",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$border-radius-04",
+      "sass": true
+     },
+     "stories": [
+      "components-combobox--allow-custom-value",
+      "components-combobox--autocomplete-with-typeahead",
+      "components-combobox--controlled",
+      "components-combobox--default",
+      "components-combobox--experimental-auto-align",
+      "components-combobox--floating-styles",
+      "components-combobox--with-ai-label",
+      "components-combobox--with-layer"
+     ],
+     "elements": 10,
+     "inherited": false,
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · border-radius 0px → 4px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
+     "variants": [
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
+      "cds--autoalign cds--combo-box cds--list-box"
+     ],
+     "prop": "border-top/right/left",
+     "from": "none",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-combobox--allow-custom-value",
+      "components-combobox--autocomplete-with-typeahead",
+      "components-combobox--controlled",
+      "components-combobox--default",
+      "components-combobox--experimental-auto-align",
+      "components-combobox--floating-styles",
+      "components-combobox--with-ai-label",
+      "components-combobox--with-layer"
+     ],
+     "elements": 10,
+     "inherited": false,
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · border-top/right/left none → 1px solid transparent"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
+     "variants": [
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
+      "cds--autoalign cds--combo-box cds--list-box"
+     ],
+     "prop": "background-image",
+     "from": "none",
+     "to": "linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%)",
+     "note": "now drawn with gradients",
+     "fromToken": null,
+     "toToken": {
+      "token": "$field"
+     },
+     "stories": [
+      "components-combobox--allow-custom-value",
+      "components-combobox--autocomplete-with-typeahead",
+      "components-combobox--controlled",
+      "components-combobox--default",
+      "components-combobox--experimental-auto-align",
+      "components-combobox--floating-styles",
+      "components-combobox--with-layer"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients)"
     },
     {
      "type": "Visual",
@@ -2887,54 +3003,6 @@
       "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
       "cds--autoalign cds--combo-box cds--list-box"
      ],
-     "prop": "background-color",
-     "from": "#f4f4f4",
-     "to": "transparent",
-     "note": null,
-     "fromToken": {
-      "token": "$field"
-     },
-     "toToken": {
-      "token": "$field"
-     },
-     "stories": [
-      "components-combobox--experimental-auto-align",
-      "components-combobox--floating-styles"
-     ],
-     "elements": 2,
-     "inherited": false,
-     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-color #f4f4f4 → transparent"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
-     "variants": [
-      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
-      "cds--autoalign cds--combo-box cds--list-box"
-     ],
-     "prop": "background-image",
-     "from": "none",
-     "to": "linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%)",
-     "note": "now drawn with gradients",
-     "fromToken": null,
-     "toToken": {
-      "token": "$field"
-     },
-     "stories": [
-      "components-combobox--experimental-auto-align",
-      "components-combobox--floating-styles"
-     ],
-     "elements": 2,
-     "inherited": false,
-     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
-     "variants": [
-      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
-      "cds--autoalign cds--combo-box cds--list-box"
-     ],
      "prop": "border-bottom",
      "from": "1px solid #8d8d8d",
      "to": "1px solid transparent",
@@ -2944,10 +3012,15 @@
      },
      "toToken": null,
      "stories": [
+      "components-combobox--allow-custom-value",
+      "components-combobox--autocomplete-with-typeahead",
+      "components-combobox--controlled",
+      "components-combobox--default",
       "components-combobox--experimental-auto-align",
-      "components-combobox--floating-styles"
+      "components-combobox--floating-styles",
+      "components-combobox--with-layer"
      ],
-     "elements": 2,
+     "elements": 9,
      "inherited": false,
      "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · border-bottom 1px solid #8d8d8d → 1px solid transparent"
     },
@@ -2955,46 +3028,58 @@
      "type": "Visual",
      "element": ".cds--autoalign.cds--combo-box.cds--list-box",
      "variants": [
-      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
-      "cds--autoalign cds--combo-box cds--list-box"
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md"
      ],
-     "prop": "border-radius",
-     "from": "0px",
-     "to": "4px",
+     "prop": "background-color",
+     "from": "#ffffff",
+     "to": "transparent",
      "note": null,
      "fromToken": null,
-     "toToken": {
-      "token": "$border-radius-04",
-      "sass": true
-     },
+     "toToken": null,
      "stories": [
-      "components-combobox--experimental-auto-align",
-      "components-combobox--floating-styles"
+      "components-combobox--with-layer"
      ],
-     "elements": 2,
+     "elements": 1,
      "inherited": false,
-     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · border-radius 0px → 4px"
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-color #ffffff → transparent"
     },
     {
      "type": "Visual",
      "element": ".cds--autoalign.cds--combo-box.cds--list-box",
      "variants": [
-      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md",
-      "cds--autoalign cds--combo-box cds--list-box"
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md"
      ],
-     "prop": "border-top/right/left",
-     "from": "none",
-     "to": "1px solid transparent",
+     "prop": "background-image",
+     "from": "linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%)",
+     "to": "linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%)",
      "note": null,
      "fromToken": null,
      "toToken": null,
      "stories": [
-      "components-combobox--experimental-auto-align",
-      "components-combobox--floating-styles"
+      "components-combobox--with-ai-label"
      ],
-     "elements": 2,
+     "elements": 1,
      "inherited": false,
-     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · border-top/right/left none → 1px solid transparent"
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--combo-box.cds--list-box",
+     "variants": [
+      "cds--autoalign cds--combo-box cds--layout--size-md cds--list-box cds--list-box--md"
+     ],
+     "prop": "background-image",
+     "from": "none",
+     "to": "linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%)",
+     "note": "now drawn with gradients",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-combobox--with-layer"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients)"
     },
     {
      "type": "Visual",
@@ -3100,72 +3185,6 @@
     },
     {
      "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--primary"
-     ],
-     "prop": "width",
-     "from": "135.28px",
-     "to": "125.97px",
-     "note": "-9.31px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-combobox--controlled"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "ComboBox · .cds--btn · width 135.28px → 125.97px (-9.31px) (inherited from Button)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--primary"
-     ],
-     "prop": "width",
-     "from": "135.28px",
-     "to": "153.92px",
-     "note": "+18.64px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-combobox--controlled"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "ComboBox · .cds--btn · width 135.28px → 153.92px (+18.64px) (inherited from Button)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--primary"
-     ],
-     "prop": "width",
-     "from": "135.28px",
-     "to": "154.77px",
-     "note": "+19.49px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-combobox--controlled"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "ComboBox · .cds--btn · width 135.28px → 154.77px (+19.49px) (inherited from Button)"
-    },
-    {
-     "type": "Layout",
      "element": ".cds--text-input",
      "variants": [
       "cds--text-input"
@@ -3207,42 +3226,6 @@
       "TextInput"
      ],
      "text": "ComboBox · .cds--text-input · width 400px → 398px (-2px) (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--autoalign.cds--combo-box.cds--layout--size-md.cds--list-box.cds--list-box--md",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-combobox--allow-custom-value",
-      "components-combobox--autocomplete-with-typeahead",
-      "components-combobox--controlled",
-      "components-combobox--default",
-      "components-combobox--with-ai-label",
-      "components-combobox--with-layer"
-     ],
-     "elements": 8,
-     "inherited": false,
-     "text": "ComboBox · .cds--autoalign.cds--combo-box.cds--layout--size-md.cds--list-box.cds--list-box--md element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--combo-box.cds--list-box",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-combobox--allow-custom-value",
-      "components-combobox--autocomplete-with-typeahead",
-      "components-combobox--controlled",
-      "components-combobox--default",
-      "components-combobox--with-ai-label",
-      "components-combobox--with-layer"
-     ],
-     "elements": 8,
-     "inherited": false,
-     "text": "ComboBox · .cds--combo-box.cds--list-box element removed"
     },
     {
      "type": "Story",
@@ -13628,9 +13611,9 @@
      "elements": 1,
      "inherited": true,
      "sources": [
-      "Dropdown"
+      "ComboBox"
      ],
-     "text": "Fluid Components · .cds--autoalign.cds--combo-box.cds--list-box · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%) (inherited from Dropdown)"
+     "text": "Fluid Components · .cds--autoalign.cds--combo-box.cds--list-box · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%) (inherited from ComboBox)"
     },
     {
      "type": "Visual",
@@ -16066,9 +16049,9 @@
      "elements": 1,
      "inherited": true,
      "sources": [
-      "Dropdown"
+      "ComboBox"
      ],
-     "text": "Form · .cds--autoalign.cds--combo-box.cds--list-box · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%) (inherited from Dropdown)"
+     "text": "Form · .cds--autoalign.cds--combo-box.cds--list-box · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%) (inherited from ComboBox)"
     },
     {
      "type": "Visual",
@@ -20487,9 +20470,9 @@
      "elements": 2,
      "inherited": true,
      "sources": [
-      "Dropdown"
+      "ComboBox"
      ],
-     "text": "Modal · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Dropdown)"
+     "text": "Modal · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from ComboBox)"
     },
     {
      "type": "Visual",
