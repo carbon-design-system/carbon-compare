@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:26:38.695Z",
+ "generatedAt": "2026-12-03T23:59:03.629Z",
  "count": 621,
  "stories": [
   {
@@ -9,7 +9,7 @@
    "name": "Controlled",
    "component": "Accordion",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:14.973Z",
+   "capturedAt": "2026-12-03T23:50:51.931Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -46,7 +46,7 @@
    "name": "Default",
    "component": "Accordion",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:14.996Z",
+   "capturedAt": "2026-12-03T23:50:51.953Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -83,7 +83,7 @@
    "name": "Skeleton",
    "component": "Accordion",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:15.011Z",
+   "capturedAt": "2026-12-03T23:50:51.953Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -120,7 +120,7 @@
    "name": "With Layer",
    "component": "Accordion",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:15.015Z",
+   "capturedAt": "2026-12-03T23:50:51.971Z",
    "error": null,
    "elements": {
     "before": 78,
@@ -157,7 +157,7 @@
    "name": "Default",
    "component": "AILabel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:15.015Z",
+   "capturedAt": "2026-12-03T23:50:51.979Z",
    "error": null,
    "elements": {
     "before": 35,
@@ -194,7 +194,7 @@
    "name": "Inline",
    "component": "AILabel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:15.021Z",
+   "capturedAt": "2026-12-03T23:50:51.986Z",
    "error": null,
    "elements": {
     "before": 35,
@@ -231,7 +231,7 @@
    "name": "Inline With Content",
    "component": "AILabel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:22.193Z",
+   "capturedAt": "2026-12-03T23:50:57.345Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -268,7 +268,7 @@
    "name": "Default",
    "component": "AspectRatio",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:22.197Z",
+   "capturedAt": "2026-12-03T23:50:57.349Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -305,7 +305,7 @@
    "name": "Breadcrumb With Overflow Menu",
    "component": "Breadcrumb",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:22.603Z",
+   "capturedAt": "2026-12-03T23:50:57.358Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -342,7 +342,7 @@
    "name": "Breadcrumb With Overflow Menu Size Small",
    "component": "Breadcrumb",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:22.640Z",
+   "capturedAt": "2026-12-03T23:50:57.513Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -379,7 +379,7 @@
    "name": "Breadcrumb With Overflow Visual Snapshots",
    "component": "Breadcrumb",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:22.689Z",
+   "capturedAt": "2026-12-03T23:50:57.684Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -416,7 +416,7 @@
    "name": "Default",
    "component": "Breadcrumb",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:23.494Z",
+   "capturedAt": "2026-12-03T23:50:58.375Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -453,7 +453,7 @@
    "name": "Skeleton",
    "component": "Breadcrumb",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:25.815Z",
+   "capturedAt": "2026-12-03T23:51:00.464Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -490,7 +490,7 @@
    "name": "Danger",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:26.331Z",
+   "capturedAt": "2026-12-03T23:51:00.580Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -527,7 +527,7 @@
    "name": "Danger Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:26.473Z",
+   "capturedAt": "2026-12-03T23:51:00.748Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -564,7 +564,7 @@
    "name": "Danger Tertiary",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:26.662Z",
+   "capturedAt": "2026-12-03T23:51:00.765Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -601,7 +601,7 @@
    "name": "Default",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:26.733Z",
+   "capturedAt": "2026-12-03T23:51:01.045Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -638,7 +638,7 @@
    "name": "Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:26.825Z",
+   "capturedAt": "2026-12-03T23:51:01.266Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -675,7 +675,7 @@
    "name": "Icon Button",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:28.871Z",
+   "capturedAt": "2026-12-03T23:51:02.981Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -712,7 +712,7 @@
    "name": "Icon Button With Badge",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:29.575Z",
+   "capturedAt": "2026-12-03T23:51:03.794Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -749,7 +749,7 @@
    "name": "Radius",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:30.413Z",
+   "capturedAt": "2026-12-03T23:51:03.794Z",
    "error": null,
    "elements": {
     "before": 77,
@@ -786,7 +786,7 @@
    "name": "Secondary",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:30.444Z",
+   "capturedAt": "2026-12-03T23:51:03.794Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -823,7 +823,7 @@
    "name": "Skeleton",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:30.480Z",
+   "capturedAt": "2026-12-03T23:51:04.402Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -860,7 +860,7 @@
    "name": "Tertiary",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:30.527Z",
+   "capturedAt": "2026-12-03T23:51:04.564Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -897,7 +897,7 @@
    "name": "Default",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:31.766Z",
+   "capturedAt": "2026-12-03T23:51:05.672Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -934,7 +934,7 @@
    "name": "Fluid",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:32.631Z",
+   "capturedAt": "2026-12-03T23:51:06.446Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -971,7 +971,7 @@
    "name": "Fluid Four Narrow",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:34.471Z",
+   "capturedAt": "2026-12-03T23:51:06.725Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -1008,7 +1008,7 @@
    "name": "Fluid Four Wide",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:34.504Z",
+   "capturedAt": "2026-12-03T23:51:07.545Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -1045,7 +1045,7 @@
    "name": "Fluid Four Wide Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:34.808Z",
+   "capturedAt": "2026-12-03T23:51:07.640Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -1082,7 +1082,7 @@
    "name": "Fluid One Narrow",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:34.816Z",
+   "capturedAt": "2026-12-03T23:51:08.234Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -1119,7 +1119,7 @@
    "name": "Fluid One Wide",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:35.341Z",
+   "capturedAt": "2026-12-03T23:51:08.451Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -1156,7 +1156,7 @@
    "name": "Fluid One Wide Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:35.451Z",
+   "capturedAt": "2026-12-03T23:51:09.046Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -1193,7 +1193,7 @@
    "name": "Fluid Three Narrow",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:37.263Z",
+   "capturedAt": "2026-12-03T23:51:09.489Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -1230,7 +1230,7 @@
    "name": "Fluid Three Wide",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:37.320Z",
+   "capturedAt": "2026-12-03T23:51:10.089Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -1267,7 +1267,7 @@
    "name": "Fluid Three Wide Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:37.572Z",
+   "capturedAt": "2026-12-03T23:51:10.183Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -1304,7 +1304,7 @@
    "name": "Fluid Two Narrow",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:37.733Z",
+   "capturedAt": "2026-12-03T23:51:10.809Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -1341,7 +1341,7 @@
    "name": "Fluid Two Wide",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:37.969Z",
+   "capturedAt": "2026-12-03T23:51:10.892Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -1378,7 +1378,7 @@
    "name": "Fluid Two Wide Ghost",
    "component": "Button",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:38.125Z",
+   "capturedAt": "2026-12-03T23:51:11.547Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -1415,7 +1415,7 @@
    "name": "Default",
    "component": "Checkbox",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:39.768Z",
+   "capturedAt": "2026-12-03T23:51:11.966Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -1452,7 +1452,7 @@
    "name": "Horizontal",
    "component": "Checkbox",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:39.858Z",
+   "capturedAt": "2026-12-03T23:51:12.564Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -1489,7 +1489,7 @@
    "name": "Single",
    "component": "Checkbox",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:40.171Z",
+   "capturedAt": "2026-12-03T23:51:12.662Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -1526,7 +1526,7 @@
    "name": "Skeleton",
    "component": "Checkbox",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:40.291Z",
+   "capturedAt": "2026-12-03T23:51:13.226Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -1563,7 +1563,7 @@
    "name": "With AI Label",
    "component": "Checkbox",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:40.881Z",
+   "capturedAt": "2026-12-03T23:51:13.313Z",
    "error": null,
    "elements": {
     "before": 248,
@@ -1600,7 +1600,7 @@
    "name": "Default",
    "component": "ClassPrefix",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:41.122Z",
+   "capturedAt": "2026-12-03T23:51:14.147Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -1637,7 +1637,7 @@
    "name": "Inline",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:42.799Z",
+   "capturedAt": "2026-12-03T23:51:14.744Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -1674,7 +1674,7 @@
    "name": "Inline With Layer",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:42.971Z",
+   "capturedAt": "2026-12-03T23:51:15.195Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -1711,7 +1711,7 @@
    "name": "Multiline",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:43.120Z",
+   "capturedAt": "2026-12-03T23:51:15.318Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -1748,7 +1748,7 @@
    "name": "Multiline With Layer",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:43.194Z",
+   "capturedAt": "2026-12-03T23:51:15.876Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -1785,7 +1785,7 @@
    "name": "Singleline",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:44.022Z",
+   "capturedAt": "2026-12-03T23:51:17.090Z",
    "error": null,
    "elements": {
     "before": 12,
@@ -1822,7 +1822,7 @@
    "name": "Singleline With Layer",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:46.341Z",
+   "capturedAt": "2026-12-03T23:51:17.781Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -1859,7 +1859,7 @@
    "name": "Skeleton",
    "component": "CodeSnippet",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:46.567Z",
+   "capturedAt": "2026-12-03T23:51:18.195Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -1896,7 +1896,7 @@
    "name": "Allow Custom Value",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:24.551Z",
+   "capturedAt": "2026-12-03T23:51:18.377Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -1933,7 +1933,7 @@
    "name": "Autocomplete With Typeahead",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:24.792Z",
+   "capturedAt": "2026-12-03T23:51:18.718Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -1970,7 +1970,7 @@
    "name": "Controlled",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:25.186Z",
+   "capturedAt": "2026-12-03T23:51:19.585Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -2007,7 +2007,7 @@
    "name": "Default",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:25.469Z",
+   "capturedAt": "2026-12-03T23:51:20.243Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -2044,7 +2044,7 @@
    "name": "Experimental Auto Align",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:25.579Z",
+   "capturedAt": "2026-12-03T23:51:20.889Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -2081,7 +2081,7 @@
    "name": "🚀 Floating Styles",
    "component": "ComboBox",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T12:28:54.761Z",
+   "capturedAt": "2026-12-03T23:51:21.132Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -2118,7 +2118,7 @@
    "name": "With AI Label",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:28.125Z",
+   "capturedAt": "2026-12-03T23:51:21.647Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -2155,7 +2155,7 @@
    "name": "With Layer",
    "component": "ComboBox",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:29.787Z",
+   "capturedAt": "2026-12-03T23:51:21.649Z",
    "error": null,
    "elements": {
     "before": 27,
@@ -2192,7 +2192,7 @@
    "name": "Default",
    "component": "ComboButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:50.953Z",
+   "capturedAt": "2026-12-03T23:51:23.032Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -2229,7 +2229,7 @@
    "name": "Experimental Auto Align",
    "component": "ComboButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:51.389Z",
+   "capturedAt": "2026-12-03T23:51:23.069Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -2266,7 +2266,7 @@
    "name": "🚀 Floating Styles",
    "component": "ComboButton",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:10:53.338Z",
+   "capturedAt": "2026-12-03T23:51:24.339Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -2303,7 +2303,7 @@
    "name": "With Danger",
    "component": "ComboButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:53.895Z",
+   "capturedAt": "2026-12-03T23:51:24.482Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -2340,7 +2340,7 @@
    "name": "With Icons",
    "component": "ComboButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:54.047Z",
+   "capturedAt": "2026-12-03T23:51:24.767Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -2377,7 +2377,7 @@
    "name": "Default",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:54.164Z",
+   "capturedAt": "2026-12-03T23:51:25.033Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -2414,7 +2414,7 @@
    "name": "Full Width",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:54.597Z",
+   "capturedAt": "2026-12-03T23:51:26.712Z",
    "error": null,
    "elements": {
     "before": 43,
@@ -2451,7 +2451,7 @@
    "name": "Passive Modal",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:55.144Z",
+   "capturedAt": "2026-12-03T23:51:26.729Z",
    "error": null,
    "elements": {
     "before": 22,
@@ -2488,7 +2488,7 @@
    "name": "With AI Label",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:56.627Z",
+   "capturedAt": "2026-12-03T23:51:27.293Z",
    "error": null,
    "elements": {
     "before": 80,
@@ -2525,7 +2525,7 @@
    "name": "With Inline Loading",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:10:57.384Z",
+   "capturedAt": "2026-12-03T23:51:28.089Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -2562,7 +2562,7 @@
    "name": "With Scrolling Content",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:06.816Z",
+   "capturedAt": "2026-12-03T23:51:28.095Z",
    "error": null,
    "elements": {
     "before": 54,
@@ -2599,7 +2599,7 @@
    "name": "With State Manager",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:00.380Z",
+   "capturedAt": "2026-12-03T23:51:31.029Z",
    "error": null,
    "elements": {
     "before": 38,
@@ -2636,7 +2636,7 @@
    "name": "enable-dialog-element",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:00.821Z",
+   "capturedAt": "2026-12-03T23:51:31.865Z",
    "error": null,
    "elements": {
     "before": 38,
@@ -2673,7 +2673,7 @@
    "name": "enable-focus-wrap-without-sentinels",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:01.116Z",
+   "capturedAt": "2026-12-03T23:51:32.604Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -2710,7 +2710,7 @@
    "name": "enable-presence",
    "component": "ComposedModal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:04.213Z",
+   "capturedAt": "2026-12-03T23:51:34.025Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -2747,7 +2747,7 @@
    "name": "Default",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:04.214Z",
+   "capturedAt": "2026-12-03T23:51:34.238Z",
    "error": null,
    "elements": {
     "before": 109,
@@ -2784,7 +2784,7 @@
    "name": "Disclosed",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:04.339Z",
+   "capturedAt": "2026-12-03T23:51:34.379Z",
    "error": null,
    "elements": {
     "before": 31,
@@ -2821,7 +2821,7 @@
    "name": "Usage Examples",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:06.320Z",
+   "capturedAt": "2026-12-03T23:51:37.348Z",
    "error": null,
    "elements": {
     "before": 84,
@@ -2858,7 +2858,7 @@
    "name": "With Actions",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:07.911Z",
+   "capturedAt": "2026-12-03T23:51:38.360Z",
    "error": null,
    "elements": {
     "before": 48,
@@ -2895,7 +2895,7 @@
    "name": "With Expandable Search",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:07.920Z",
+   "capturedAt": "2026-12-03T23:51:39.155Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -2932,7 +2932,7 @@
    "name": "With Icons",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:08.085Z",
+   "capturedAt": "2026-12-03T23:51:39.756Z",
    "error": null,
    "elements": {
     "before": 20,
@@ -2969,7 +2969,7 @@
    "name": "With Interactive Items",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:09.658Z",
+   "capturedAt": "2026-12-03T23:51:39.773Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -3006,7 +3006,7 @@
    "name": "With Interactive Items And Actions",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:09.674Z",
+   "capturedAt": "2026-12-03T23:51:40.005Z",
    "error": null,
    "elements": {
     "before": 48,
@@ -3043,7 +3043,7 @@
    "name": "With Layer",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:11.022Z",
+   "capturedAt": "2026-12-03T23:51:41.684Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -3080,7 +3080,7 @@
    "name": "With List Title Decorators",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:11.704Z",
+   "capturedAt": "2026-12-03T23:51:41.833Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -3117,7 +3117,7 @@
    "name": "With Persistent Search",
    "component": "ContainedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:12.300Z",
+   "capturedAt": "2026-12-03T23:51:42.645Z",
    "error": null,
    "elements": {
     "before": 22,
@@ -3154,7 +3154,7 @@
    "name": "Default",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:12.840Z",
+   "capturedAt": "2026-12-03T23:51:42.781Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -3191,7 +3191,7 @@
    "name": "Icon Only",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:13.187Z",
+   "capturedAt": "2026-12-03T23:51:42.866Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -3228,7 +3228,7 @@
    "name": "Icon Only With Layer",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:13.741Z",
+   "capturedAt": "2026-12-03T23:51:43.583Z",
    "error": null,
    "elements": {
     "before": 87,
@@ -3265,7 +3265,7 @@
    "name": "Low Contrast",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:14.335Z",
+   "capturedAt": "2026-12-03T23:51:44.661Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -3302,7 +3302,7 @@
    "name": "Low Contrast Icon Only",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:15.243Z",
+   "capturedAt": "2026-12-03T23:51:45.388Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -3339,7 +3339,7 @@
    "name": "With Layer",
    "component": "ContentSwitcher",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:16.280Z",
+   "capturedAt": "2026-12-03T23:51:45.812Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -3376,7 +3376,7 @@
    "name": "Default",
    "component": "CopyButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:16.318Z",
+   "capturedAt": "2026-12-03T23:51:45.814Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -3413,7 +3413,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:16.856Z",
+   "capturedAt": "2026-12-03T23:51:45.911Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -3450,7 +3450,7 @@
    "name": "XL With Two Lines",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:17.477Z",
+   "capturedAt": "2026-12-03T23:51:46.755Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -3487,7 +3487,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:17.557Z",
+   "capturedAt": "2026-12-03T23:51:47.509Z",
    "error": null,
    "elements": {
     "before": 105,
@@ -3524,7 +3524,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:18.281Z",
+   "capturedAt": "2026-12-03T23:51:48.177Z",
    "error": null,
    "elements": {
     "before": 147,
@@ -3561,7 +3561,7 @@
    "name": "Batch Expansion",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:19.466Z",
+   "capturedAt": "2026-12-03T23:51:48.725Z",
    "error": null,
    "elements": {
     "before": 65,
@@ -3598,7 +3598,7 @@
    "name": "Batch Expansion Multiple Tables",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:20.378Z",
+   "capturedAt": "2026-12-03T23:51:48.918Z",
    "error": null,
    "elements": {
     "before": 129,
@@ -3635,7 +3635,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:20.770Z",
+   "capturedAt": "2026-12-03T23:51:49.439Z",
    "error": null,
    "elements": {
     "before": 63,
@@ -3672,7 +3672,7 @@
    "name": "Sticky Header",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:21.475Z",
+   "capturedAt": "2026-12-03T23:51:50.507Z",
    "error": null,
    "elements": {
     "before": 64,
@@ -3709,7 +3709,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:25.614Z",
+   "capturedAt": "2026-12-03T23:51:55.417Z",
    "error": null,
    "elements": {
     "before": 84,
@@ -3746,7 +3746,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:25.616Z",
+   "capturedAt": "2026-12-03T23:51:55.661Z",
    "error": null,
    "elements": {
     "before": 87,
@@ -3783,7 +3783,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:26.711Z",
+   "capturedAt": "2026-12-03T23:51:55.866Z",
    "error": null,
    "elements": {
     "before": 75,
@@ -3820,7 +3820,7 @@
    "name": "With Radio Selection",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:27.291Z",
+   "capturedAt": "2026-12-03T23:51:56.586Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -3857,7 +3857,7 @@
    "name": "With Selection And Sorting",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:27.756Z",
+   "capturedAt": "2026-12-03T23:51:57.509Z",
    "error": null,
    "elements": {
     "before": 105,
@@ -3894,7 +3894,7 @@
    "name": "Skeleton",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:29.423Z",
+   "capturedAt": "2026-12-03T23:51:59.074Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -3931,7 +3931,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:31.190Z",
+   "capturedAt": "2026-12-03T23:52:01.385Z",
    "error": null,
    "elements": {
     "before": 56,
@@ -3968,7 +3968,7 @@
    "name": "Default",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:32.353Z",
+   "capturedAt": "2026-12-03T23:52:01.801Z",
    "error": null,
    "elements": {
     "before": 44,
@@ -4005,7 +4005,7 @@
    "name": "Persistent Toolbar",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:32.748Z",
+   "capturedAt": "2026-12-03T23:52:02.512Z",
    "error": null,
    "elements": {
     "before": 44,
@@ -4042,7 +4042,7 @@
    "name": "Small Persistent Toolbar",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:32.890Z",
+   "capturedAt": "2026-12-03T23:52:02.643Z",
    "error": null,
    "elements": {
     "before": 44,
@@ -4079,7 +4079,7 @@
    "name": "With Overflow Menu",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:33.336Z",
+   "capturedAt": "2026-12-03T23:52:03.027Z",
    "error": null,
    "elements": {
     "before": 104,
@@ -4116,7 +4116,7 @@
    "name": "AI Label With Expansion",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:34.426Z",
+   "capturedAt": "2026-12-03T23:52:04.128Z",
    "error": null,
    "elements": {
     "before": 173,
@@ -4153,7 +4153,7 @@
    "name": "AI Label With Radio Selection",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:36.928Z",
+   "capturedAt": "2026-12-03T23:52:06.796Z",
    "error": null,
    "elements": {
     "before": 170,
@@ -4190,7 +4190,7 @@
    "name": "AI Label With Selection",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:38.124Z",
+   "capturedAt": "2026-12-03T23:52:08.131Z",
    "error": null,
    "elements": {
     "before": 183,
@@ -4227,7 +4227,7 @@
    "name": "AI Label With Selection And Expansion",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:38.770Z",
+   "capturedAt": "2026-12-03T23:52:08.727Z",
    "error": null,
    "elements": {
     "before": 222,
@@ -4264,7 +4264,7 @@
    "name": "Column AI Label Sort",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:39.731Z",
+   "capturedAt": "2026-12-03T23:52:09.162Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -4301,7 +4301,7 @@
    "name": "Column AI Label With Selection And Expansion",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:40.292Z",
+   "capturedAt": "2026-12-03T23:52:10.158Z",
    "error": null,
    "elements": {
     "before": 154,
@@ -4338,7 +4338,7 @@
    "name": "Full Table AI",
    "component": "DataTable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:41.657Z",
+   "capturedAt": "2026-12-03T23:52:11.108Z",
    "error": null,
    "elements": {
     "before": 91,
@@ -4375,7 +4375,7 @@
    "name": "Default",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:50.766Z",
+   "capturedAt": "2026-12-03T23:52:13.075Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4412,7 +4412,7 @@
    "name": "Range With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:51.077Z",
+   "capturedAt": "2026-12-03T23:52:14.887Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -4449,7 +4449,7 @@
    "name": "Range With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:51.716Z",
+   "capturedAt": "2026-12-03T23:52:15.686Z",
    "error": null,
    "elements": {
     "before": 201,
@@ -4486,7 +4486,7 @@
    "name": "Simple",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:47.779Z",
+   "capturedAt": "2026-12-03T23:52:16.417Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -4523,7 +4523,7 @@
    "name": "Simple With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:48.147Z",
+   "capturedAt": "2026-12-03T23:52:17.657Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -4560,7 +4560,7 @@
    "name": "Single With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:52.826Z",
+   "capturedAt": "2026-12-03T23:52:17.952Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4597,7 +4597,7 @@
    "name": "Single With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:53.243Z",
+   "capturedAt": "2026-12-03T23:52:20.156Z",
    "error": null,
    "elements": {
     "before": 186,
@@ -4634,7 +4634,7 @@
    "name": "Skeleton",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:53.097Z",
+   "capturedAt": "2026-12-03T23:52:21.757Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -4671,7 +4671,7 @@
    "name": "With AI Label",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:28:55.222Z",
+   "capturedAt": "2026-12-03T23:52:23.411Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -4708,7 +4708,7 @@
    "name": "Default",
    "component": "DefinitionTooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:57.623Z",
+   "capturedAt": "2026-12-03T23:52:25.694Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -4745,7 +4745,7 @@
    "name": "With Large Text",
    "component": "DefinitionTooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:11:57.664Z",
+   "capturedAt": "2026-12-03T23:52:26.064Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -4782,7 +4782,7 @@
    "name": "Default",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:34.262Z",
+   "capturedAt": "2026-12-03T23:52:28.415Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -4819,7 +4819,7 @@
    "name": "Experimental Auto Align",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:34.784Z",
+   "capturedAt": "2026-12-03T23:52:29.020Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -4856,7 +4856,7 @@
    "name": "🚀 Floating Styles",
    "component": "Dropdown",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T12:29:35.049Z",
+   "capturedAt": "2026-12-03T23:52:29.021Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -4893,7 +4893,7 @@
    "name": "Inline",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:35.372Z",
+   "capturedAt": "2026-12-03T23:52:31.589Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -4930,7 +4930,7 @@
    "name": "Inline With Layer",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:35.977Z",
+   "capturedAt": "2026-12-03T23:52:32.950Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -4967,7 +4967,7 @@
    "name": "Skeleton",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:05.414Z",
+   "capturedAt": "2026-12-03T23:52:32.994Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -5004,7 +5004,7 @@
    "name": "Test Invalid Text No Overlap",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:37.289Z",
+   "capturedAt": "2026-12-03T23:52:33.238Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -5041,7 +5041,7 @@
    "name": "With AI Label",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:38.085Z",
+   "capturedAt": "2026-12-03T23:52:34.690Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -5078,7 +5078,7 @@
    "name": "With Layer",
    "component": "Dropdown",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:39.388Z",
+   "capturedAt": "2026-12-03T23:52:36.268Z",
    "error": null,
    "elements": {
     "before": 27,
@@ -5115,7 +5115,7 @@
    "name": "Default",
    "component": "ErrorBoundary",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:09.561Z",
+   "capturedAt": "2026-12-03T23:52:36.424Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -5152,7 +5152,7 @@
    "name": "with custom context",
    "component": "ErrorBoundary",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:10.120Z",
+   "capturedAt": "2026-12-03T23:52:36.637Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -5189,7 +5189,7 @@
    "name": "Default",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:10.738Z",
+   "capturedAt": "2026-12-03T23:52:37.465Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5226,7 +5226,7 @@
    "name": "Drag And Drop Upload Container Example Application",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:32.158Z",
+   "capturedAt": "2026-12-03T23:52:38.909Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5263,7 +5263,7 @@
    "name": "Drag And Drop Upload Single Container Example Application",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:32.309Z",
+   "capturedAt": "2026-12-03T23:52:39.590Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5300,7 +5300,7 @@
    "name": "File Uploader Drop Container",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:32.608Z",
+   "capturedAt": "2026-12-03T23:52:40.103Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -5337,7 +5337,7 @@
    "name": "File Uploader Item",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:39:33.087Z",
+   "capturedAt": "2026-12-03T23:52:40.154Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -5374,7 +5374,7 @@
    "name": "Skeleton",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:14.739Z",
+   "capturedAt": "2026-12-03T23:52:41.093Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -5411,7 +5411,7 @@
    "name": "Controlled File State",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:15.274Z",
+   "capturedAt": "2026-12-03T23:52:41.766Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -5448,7 +5448,7 @@
    "name": "Enhanced Callbacks",
    "component": "FileUploader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:15.606Z",
+   "capturedAt": "2026-12-03T23:52:42.272Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -5485,7 +5485,7 @@
    "name": "Condensed",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:43.035Z",
+   "capturedAt": "2026-12-03T23:52:42.747Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5522,7 +5522,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:43.347Z",
+   "capturedAt": "2026-12-03T23:52:43.164Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5559,7 +5559,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:17.219Z",
+   "capturedAt": "2026-12-03T23:52:43.482Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -5596,7 +5596,7 @@
    "name": "With AI Label",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:43.922Z",
+   "capturedAt": "2026-12-03T23:52:44.202Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -5633,7 +5633,7 @@
    "name": "Range With Calendar",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:10.856Z",
+   "capturedAt": "2026-12-03T23:52:45.208Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -5670,7 +5670,7 @@
    "name": "Simple",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:19.297Z",
+   "capturedAt": "2026-12-03T23:52:45.448Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -5707,7 +5707,7 @@
    "name": "Single",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:11.398Z",
+   "capturedAt": "2026-12-03T23:52:46.078Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -5744,7 +5744,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:20.402Z",
+   "capturedAt": "2026-12-03T23:52:46.336Z",
    "error": null,
    "elements": {
     "before": 27,
@@ -5781,7 +5781,7 @@
    "name": "Condensed",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:46.042Z",
+   "capturedAt": "2026-12-03T23:52:46.689Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5818,7 +5818,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:46.986Z",
+   "capturedAt": "2026-12-03T23:52:47.364Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -5855,7 +5855,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:22.736Z",
+   "capturedAt": "2026-12-03T23:52:48.670Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -5892,7 +5892,7 @@
    "name": "With AI Label",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:47.362Z",
+   "capturedAt": "2026-12-03T23:52:50.187Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -5929,7 +5929,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:15.735Z",
+   "capturedAt": "2026-12-03T23:52:50.912Z",
    "error": null,
    "elements": {
     "before": 251,
@@ -5966,7 +5966,7 @@
    "name": "Condensed",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:48.548Z",
+   "capturedAt": "2026-12-03T23:52:50.996Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -6003,7 +6003,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:48.764Z",
+   "capturedAt": "2026-12-03T23:52:52.281Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -6040,7 +6040,7 @@
    "name": "Filterable",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:50.289Z",
+   "capturedAt": "2026-12-03T23:52:53.687Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -6077,7 +6077,7 @@
    "name": "Filterable With Layer",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:51.874Z",
+   "capturedAt": "2026-12-03T23:52:54.747Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -6114,7 +6114,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:29.957Z",
+   "capturedAt": "2026-12-03T23:52:54.779Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -6151,7 +6151,7 @@
    "name": "With AI Label",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:29:53.273Z",
+   "capturedAt": "2026-12-03T23:52:55.220Z",
    "error": null,
    "elements": {
     "before": 50,
@@ -6188,7 +6188,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:30.439Z",
+   "capturedAt": "2026-12-03T23:52:55.797Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -6225,7 +6225,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:32.475Z",
+   "capturedAt": "2026-12-03T23:52:56.687Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -6262,7 +6262,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:33.707Z",
+   "capturedAt": "2026-12-03T23:52:57.807Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -6299,7 +6299,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:33.792Z",
+   "capturedAt": "2026-12-03T23:52:58.000Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -6336,7 +6336,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:34.610Z",
+   "capturedAt": "2026-12-03T23:52:58.745Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -6373,7 +6373,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:35.255Z",
+   "capturedAt": "2026-12-03T23:52:59.453Z",
    "error": null,
    "elements": {
     "before": 20,
@@ -6410,7 +6410,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:36.626Z",
+   "capturedAt": "2026-12-03T23:53:00.198Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -6447,7 +6447,7 @@
    "name": "With AI Label",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:37.593Z",
+   "capturedAt": "2026-12-03T23:53:01.473Z",
    "error": null,
    "elements": {
     "before": 49,
@@ -6484,7 +6484,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:37.832Z",
+   "capturedAt": "2026-12-03T23:53:01.620Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -6521,7 +6521,7 @@
    "name": "Default With Layers",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:38.719Z",
+   "capturedAt": "2026-12-03T23:53:02.355Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -6558,7 +6558,7 @@
    "name": "Default With Toggletip",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:39.294Z",
+   "capturedAt": "2026-12-03T23:53:03.066Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -6595,7 +6595,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:40.305Z",
+   "capturedAt": "2026-12-03T23:53:03.649Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -6632,7 +6632,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:41.201Z",
+   "capturedAt": "2026-12-03T23:53:04.719Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -6669,7 +6669,7 @@
    "name": "Default With Toggletip",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:41.348Z",
+   "capturedAt": "2026-12-03T23:53:05.132Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -6706,7 +6706,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:42.209Z",
+   "capturedAt": "2026-12-03T23:53:05.568Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -6743,7 +6743,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:42.575Z",
+   "capturedAt": "2026-12-03T23:53:05.924Z",
    "error": null,
    "elements": {
     "before": 71,
@@ -6780,7 +6780,7 @@
    "name": "Skeleton",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:43.407Z",
+   "capturedAt": "2026-12-03T23:53:06.551Z",
    "error": null,
    "elements": {
     "before": 31,
@@ -6817,7 +6817,7 @@
    "name": "Default",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:24.616Z",
+   "capturedAt": "2026-12-03T23:53:07.436Z",
    "error": null,
    "elements": {
     "before": 252,
@@ -6854,7 +6854,7 @@
    "name": "With AI Label",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:26.362Z",
+   "capturedAt": "2026-12-03T23:53:07.898Z",
    "error": null,
    "elements": {
     "before": 750,
@@ -6891,7 +6891,7 @@
    "name": "Default",
    "component": "FormGroup",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:22.565Z",
+   "capturedAt": "2026-12-03T23:53:08.987Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -6928,7 +6928,7 @@
    "name": "Default",
    "component": "FormLabel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:46.409Z",
+   "capturedAt": "2026-12-03T23:53:09.185Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -6965,7 +6965,7 @@
    "name": "With Toggletip",
    "component": "FormLabel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:48.661Z",
+   "capturedAt": "2026-12-03T23:53:11.493Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -7002,7 +7002,7 @@
    "name": "Custom Level",
    "component": "Heading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:49.808Z",
+   "capturedAt": "2026-12-03T23:53:12.164Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -7039,7 +7039,7 @@
    "name": "Default",
    "component": "Heading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:49.891Z",
+   "capturedAt": "2026-12-03T23:53:12.274Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -7076,7 +7076,7 @@
    "name": "Default",
    "component": "IconButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:50.217Z",
+   "capturedAt": "2026-12-03T23:53:12.509Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -7113,7 +7113,7 @@
    "name": "With Badge Indicator",
    "component": "IconButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:52.948Z",
+   "capturedAt": "2026-12-03T23:53:15.053Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -7150,7 +7150,7 @@
    "name": "Default",
    "component": "IdPrefix",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:53.887Z",
+   "capturedAt": "2026-12-03T23:53:15.512Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -7187,7 +7187,7 @@
    "name": "Default",
    "component": "InlineLoading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:53.933Z",
+   "capturedAt": "2026-12-03T23:53:15.675Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -7224,7 +7224,7 @@
    "name": "Ux Example",
    "component": "InlineLoading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:54.021Z",
+   "capturedAt": "2026-12-03T23:53:15.773Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7261,7 +7261,7 @@
    "name": "Custom Level",
    "component": "Layer",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:56.628Z",
+   "capturedAt": "2026-12-03T23:53:17.841Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -7298,7 +7298,7 @@
    "name": "Default",
    "component": "Layer",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:56.865Z",
+   "capturedAt": "2026-12-03T23:53:18.417Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -7335,7 +7335,7 @@
    "name": "Use Layer",
    "component": "Layer",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:57.628Z",
+   "capturedAt": "2026-12-03T23:53:18.633Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -7372,7 +7372,7 @@
    "name": "With Background",
    "component": "Layer",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:57.629Z",
+   "capturedAt": "2026-12-03T23:53:18.673Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -7409,7 +7409,7 @@
    "name": "Default",
    "component": "Link",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:59.959Z",
+   "capturedAt": "2026-12-03T23:53:20.778Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -7446,7 +7446,7 @@
    "name": "Inline",
    "component": "Link",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:00.039Z",
+   "capturedAt": "2026-12-03T23:53:21.296Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -7483,7 +7483,7 @@
    "name": "Paired With Icon",
    "component": "Link",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:00.774Z",
+   "capturedAt": "2026-12-03T23:53:21.460Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -7520,7 +7520,7 @@
    "name": "Default",
    "component": "Loading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:00.799Z",
+   "capturedAt": "2026-12-03T23:53:21.567Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7557,7 +7557,7 @@
    "name": "Overlay Loading",
    "component": "Loading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:02.022Z",
+   "capturedAt": "2026-12-03T23:53:23.025Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -7594,7 +7594,7 @@
    "name": "Overlay Loading Behind Modal",
    "component": "Loading",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:03.032Z",
+   "capturedAt": "2026-12-03T23:53:23.634Z",
    "error": null,
    "elements": {
     "before": 25,
@@ -7631,7 +7631,7 @@
    "name": "Default",
    "component": "Menu",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:03.099Z",
+   "capturedAt": "2026-12-03T23:53:24.116Z",
    "error": null,
    "elements": {
     "before": 77,
@@ -7668,7 +7668,7 @@
    "name": "Default",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:03.723Z",
+   "capturedAt": "2026-12-03T23:53:24.172Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7705,7 +7705,7 @@
    "name": "Experimental Auto Align",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:04.199Z",
+   "capturedAt": "2026-12-03T23:53:24.519Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7742,7 +7742,7 @@
    "name": "With Danger",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:05.827Z",
+   "capturedAt": "2026-12-03T23:53:26.446Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7779,7 +7779,7 @@
    "name": "With Dividers",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:06.399Z",
+   "capturedAt": "2026-12-03T23:53:26.463Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7816,7 +7816,7 @@
    "name": "With Icons",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:07.058Z",
+   "capturedAt": "2026-12-03T23:53:27.525Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7853,7 +7853,7 @@
    "name": "With Menu Alignment",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:07.330Z",
+   "capturedAt": "2026-12-03T23:53:27.590Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -7890,7 +7890,7 @@
    "name": "With Nested Menu",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:07.400Z",
+   "capturedAt": "2026-12-03T23:53:27.741Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7927,7 +7927,7 @@
    "name": "Floating Styles",
    "component": "MenuButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:08.402Z",
+   "capturedAt": "2026-12-03T23:53:27.926Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -7964,7 +7964,7 @@
    "name": "Danger Modal",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:09.761Z",
+   "capturedAt": "2026-12-03T23:53:29.888Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -8001,7 +8001,7 @@
    "name": "Default",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:17.286Z",
+   "capturedAt": "2026-12-03T23:53:29.952Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -8038,7 +8038,7 @@
    "name": "Full Width",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:10.225Z",
+   "capturedAt": "2026-12-03T23:53:30.531Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -8075,7 +8075,7 @@
    "name": "Passive Modal",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:10.957Z",
+   "capturedAt": "2026-12-03T23:53:30.932Z",
    "error": null,
    "elements": {
     "before": 20,
@@ -8112,7 +8112,7 @@
    "name": "With AI Label",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:12.108Z",
+   "capturedAt": "2026-12-03T23:53:31.651Z",
    "error": null,
    "elements": {
     "before": 79,
@@ -8149,7 +8149,7 @@
    "name": "With Inline Loading",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:12.190Z",
+   "capturedAt": "2026-12-03T23:53:32.086Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -8186,7 +8186,7 @@
    "name": "With Scrolling Content",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:19.825Z",
+   "capturedAt": "2026-12-03T23:53:35.507Z",
    "error": null,
    "elements": {
     "before": 53,
@@ -8223,7 +8223,7 @@
    "name": "With State Manager",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:15.851Z",
+   "capturedAt": "2026-12-03T23:53:35.753Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -8260,7 +8260,7 @@
    "name": "enable-dialog-element",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:16.630Z",
+   "capturedAt": "2026-12-03T23:53:36.788Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -8297,7 +8297,7 @@
    "name": "enable-focus-wrap-without-sentinels",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:18.719Z",
+   "capturedAt": "2026-12-03T23:53:37.603Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -8334,7 +8334,7 @@
    "name": "enable-presence",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:19.457Z",
+   "capturedAt": "2026-12-03T23:53:38.729Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -8371,7 +8371,7 @@
    "name": "Controlled",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:24.724Z",
+   "capturedAt": "2026-12-03T23:53:39.067Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -8408,7 +8408,7 @@
    "name": "Default",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:25.314Z",
+   "capturedAt": "2026-12-03T23:53:40.643Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8445,7 +8445,7 @@
    "name": "Experimental Auto Align",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:26.826Z",
+   "capturedAt": "2026-12-03T23:53:41.775Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8482,7 +8482,7 @@
    "name": "Filterable",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:27.794Z",
+   "capturedAt": "2026-12-03T23:53:42.482Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8519,7 +8519,7 @@
    "name": "Filterable With AI Label",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:29.226Z",
+   "capturedAt": "2026-12-03T23:53:42.593Z",
    "error": null,
    "elements": {
     "before": 46,
@@ -8556,7 +8556,7 @@
    "name": "Filterable With Custom Search",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:29.748Z",
+   "capturedAt": "2026-12-03T23:53:42.608Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8593,7 +8593,7 @@
    "name": "Filterable With Layer",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:30.107Z",
+   "capturedAt": "2026-12-03T23:53:43.012Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -8630,7 +8630,7 @@
    "name": "Filterable With Select All",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:31.670Z",
+   "capturedAt": "2026-12-03T23:53:43.508Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8667,7 +8667,7 @@
    "name": "Select All",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:32.373Z",
+   "capturedAt": "2026-12-03T23:53:45.192Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8704,7 +8704,7 @@
    "name": "Select All With Dynamic Items",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:33.035Z",
+   "capturedAt": "2026-12-03T23:53:45.437Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -8741,7 +8741,7 @@
    "name": "With AI Label",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:33.898Z",
+   "capturedAt": "2026-12-03T23:53:45.438Z",
    "error": null,
    "elements": {
     "before": 46,
@@ -8778,7 +8778,7 @@
    "name": "With Initial Selected Items",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:33.469Z",
+   "capturedAt": "2026-12-03T23:53:45.524Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -8815,7 +8815,7 @@
    "name": "With Layer Multi Select",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:35.021Z",
+   "capturedAt": "2026-12-03T23:53:46.292Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -8852,7 +8852,7 @@
    "name": "Floating Styles",
    "component": "MultiSelect",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:35.164Z",
+   "capturedAt": "2026-12-03T23:53:46.342Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -8889,7 +8889,7 @@
    "name": "Default",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:29.334Z",
+   "capturedAt": "2026-12-03T23:53:47.902Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -8926,7 +8926,7 @@
    "name": "Inline",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:29.838Z",
+   "capturedAt": "2026-12-03T23:53:48.409Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -8963,7 +8963,7 @@
    "name": "Focus Wrap Without Sentinels",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:29.890Z",
+   "capturedAt": "2026-12-03T23:53:48.499Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -9000,7 +9000,7 @@
    "name": "Default",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:30.245Z",
+   "capturedAt": "2026-12-03T23:53:48.727Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -9037,7 +9037,7 @@
    "name": "With Interactive Elements",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:31.671Z",
+   "capturedAt": "2026-12-03T23:53:49.169Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9074,7 +9074,7 @@
    "name": "Default",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:32.652Z",
+   "capturedAt": "2026-12-03T23:53:49.668Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -9111,7 +9111,7 @@
    "name": "Default",
    "component": "Notifications",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:32.761Z",
+   "capturedAt": "2026-12-03T23:53:51.215Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -9148,7 +9148,7 @@
    "name": "Default",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:33.600Z",
+   "capturedAt": "2026-12-03T23:53:51.547Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -9185,7 +9185,7 @@
    "name": "Skeleton",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:33.604Z",
+   "capturedAt": "2026-12-03T23:53:52.040Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -9222,7 +9222,7 @@
    "name": "With AI Label",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:33.829Z",
+   "capturedAt": "2026-12-03T23:53:52.240Z",
    "error": null,
    "elements": {
     "before": 48,
@@ -9259,7 +9259,7 @@
    "name": "With Type Of Custom Validation",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:34.786Z",
+   "capturedAt": "2026-12-03T23:53:52.248Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -9296,7 +9296,7 @@
    "name": "With Type Of Text",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:36.085Z",
+   "capturedAt": "2026-12-03T23:53:52.982Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -9333,7 +9333,7 @@
    "name": "With Type Of Text Controlled",
    "component": "NumberInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:36.238Z",
+   "capturedAt": "2026-12-03T23:53:54.453Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -9370,7 +9370,7 @@
    "name": "Floating",
    "component": "Onboarding",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:38.591Z",
+   "capturedAt": "2026-12-03T23:53:55.008Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -9407,16 +9407,16 @@
    "name": "Tooltip",
    "component": "Onboarding",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:30:38.904Z",
+   "capturedAt": "2026-12-03T23:53:55.282Z",
    "error": null,
    "elements": {
     "before": 24,
     "v12": 24
    },
    "pixel": {
-    "diffPixels": 43123,
+    "diffPixels": 7053,
     "totalPixels": 332788,
-    "ratio": 0.12958,
+    "ratio": 0.02119,
     "size": {
      "before": [
       1228,
@@ -9444,7 +9444,7 @@
    "name": "Default",
    "component": "OrderedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:37.279Z",
+   "capturedAt": "2026-12-03T23:53:55.876Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -9481,7 +9481,7 @@
    "name": "Native List Styles",
    "component": "OrderedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:37.373Z",
+   "capturedAt": "2026-12-03T23:53:55.877Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -9518,7 +9518,7 @@
    "name": "Nested",
    "component": "OrderedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:37.772Z",
+   "capturedAt": "2026-12-03T23:53:56.648Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -9555,7 +9555,7 @@
    "name": "🚀 Auto Align",
    "component": "OverflowMenu",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:13:38.669Z",
+   "capturedAt": "2026-12-03T23:53:57.953Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9592,7 +9592,7 @@
    "name": "Default",
    "component": "OverflowMenu",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:39.972Z",
+   "capturedAt": "2026-12-03T23:53:58.490Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9629,7 +9629,7 @@
    "name": "🚀 Floating Styles",
    "component": "OverflowMenu",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:13:40.214Z",
+   "capturedAt": "2026-12-03T23:53:58.534Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9666,7 +9666,7 @@
    "name": "🚀 Nested",
    "component": "OverflowMenu",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:13:40.373Z",
+   "capturedAt": "2026-12-03T23:53:59.100Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9703,7 +9703,7 @@
    "name": "Render Custom Icon",
    "component": "OverflowMenu",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:41.327Z",
+   "capturedAt": "2026-12-03T23:53:59.109Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -9740,7 +9740,7 @@
    "name": "🚀 With Menu Alignment",
    "component": "OverflowMenu",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:13:41.545Z",
+   "capturedAt": "2026-12-03T23:53:59.576Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -9777,7 +9777,7 @@
    "name": "Compact",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:48.530Z",
+   "capturedAt": "2026-12-03T23:54:02.733Z",
    "error": null,
    "elements": {
     "before": 177,
@@ -9814,7 +9814,7 @@
    "name": "Content With Contextual Actions",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:44.889Z",
+   "capturedAt": "2026-12-03T23:54:02.857Z",
    "error": null,
    "elements": {
     "before": 83,
@@ -9851,7 +9851,7 @@
    "name": "Content With Contextual Actions And Page Actions",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:45.242Z",
+   "capturedAt": "2026-12-03T23:54:03.638Z",
    "error": null,
    "elements": {
     "before": 117,
@@ -9888,7 +9888,7 @@
    "name": "Content With Hero Image",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:45.501Z",
+   "capturedAt": "2026-12-03T23:54:03.924Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -9925,7 +9925,7 @@
    "name": "Content With Icon",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:45.993Z",
+   "capturedAt": "2026-12-03T23:54:03.924Z",
    "error": null,
    "elements": {
     "before": 73,
@@ -9962,7 +9962,7 @@
    "name": "Custom Render With Callbacks",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:48.690Z",
+   "capturedAt": "2026-12-03T23:54:05.951Z",
    "error": null,
    "elements": {
     "before": 158,
@@ -9999,7 +9999,7 @@
    "name": "Default",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:50.805Z",
+   "capturedAt": "2026-12-03T23:54:07.683Z",
    "error": null,
    "elements": {
     "before": 198,
@@ -10036,7 +10036,7 @@
    "name": "Tab Bar With Tabs And Tags",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:51.155Z",
+   "capturedAt": "2026-12-03T23:54:08.247Z",
    "error": null,
    "elements": {
     "before": 235,
@@ -10073,7 +10073,7 @@
    "name": "With Disabled Sticky Tab Bar",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:29:51.313Z",
+   "capturedAt": "2026-12-03T23:54:08.815Z",
    "error": null,
    "elements": {
     "before": 198,
@@ -10110,7 +10110,7 @@
    "name": "Default",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:51.707Z",
+   "capturedAt": "2026-12-03T23:54:09.939Z",
    "error": null,
    "elements": {
     "before": 51,
@@ -10147,7 +10147,7 @@
    "name": "Multiple Pagination components",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:52.857Z",
+   "capturedAt": "2026-12-03T23:54:10.542Z",
    "error": null,
    "elements": {
     "before": 101,
@@ -10184,7 +10184,7 @@
    "name": "Unknown pages and items",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:55.819Z",
+   "capturedAt": "2026-12-03T23:54:13.361Z",
    "error": null,
    "elements": {
     "before": 33,
@@ -10221,7 +10221,7 @@
    "name": "Pagination with custom page sizes label",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:55.972Z",
+   "capturedAt": "2026-12-03T23:54:14.324Z",
    "error": null,
    "elements": {
     "before": 51,
@@ -10258,7 +10258,7 @@
    "name": "Tooltip Hover",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:58.350Z",
+   "capturedAt": "2026-12-03T23:54:15.517Z",
    "error": null,
    "elements": {
     "before": 52,
@@ -10295,7 +10295,7 @@
    "name": "With custom page select (renderPageSelect)",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:58.861Z",
+   "capturedAt": "2026-12-03T23:54:15.596Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -10332,7 +10332,7 @@
    "name": "Without page sizes and render page select",
    "component": "Pagination",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:59.079Z",
+   "capturedAt": "2026-12-03T23:54:16.526Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -10369,7 +10369,7 @@
    "name": "Default",
    "component": "PaginationNav",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:59.547Z",
+   "capturedAt": "2026-12-03T23:54:16.578Z",
    "error": null,
    "elements": {
     "before": 63,
@@ -10406,7 +10406,7 @@
    "name": "Default",
    "component": "PasswordInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:59.796Z",
+   "capturedAt": "2026-12-03T23:54:16.945Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -10443,7 +10443,7 @@
    "name": "Default",
    "component": "Popover",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:59.867Z",
+   "capturedAt": "2026-12-03T23:54:17.716Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -10480,7 +10480,7 @@
    "name": "Experimental Auto Align",
    "component": "Popover",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:02.121Z",
+   "capturedAt": "2026-12-03T23:54:18.725Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -10517,7 +10517,7 @@
    "name": "Experimental Auto Align Boundary",
    "component": "Popover",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:02.440Z",
+   "capturedAt": "2026-12-03T23:54:18.865Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -10554,7 +10554,7 @@
    "name": "🚀 Floating Styles",
    "component": "Popover",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:14:02.783Z",
+   "capturedAt": "2026-12-03T23:54:19.491Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -10591,7 +10591,7 @@
    "name": "Tab Tip",
    "component": "Popover",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:03.322Z",
+   "capturedAt": "2026-12-03T23:54:20.122Z",
    "error": null,
    "elements": {
     "before": 91,
@@ -10628,7 +10628,7 @@
    "name": "Tab Tip Experimental Auto Align",
    "component": "Popover",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:03.659Z",
+   "capturedAt": "2026-12-03T23:54:20.347Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -10665,7 +10665,7 @@
    "name": "Default",
    "component": "ProgressBar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:04.131Z",
+   "capturedAt": "2026-12-03T23:54:20.680Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -10702,7 +10702,7 @@
    "name": "Determinate",
    "component": "ProgressBar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:05.335Z",
+   "capturedAt": "2026-12-03T23:54:21.373Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -10739,7 +10739,7 @@
    "name": "Indeterminate",
    "component": "ProgressBar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:06.035Z",
+   "capturedAt": "2026-12-03T23:54:21.720Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -10776,7 +10776,7 @@
    "name": "With Layer",
    "component": "ProgressBar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:06.556Z",
+   "capturedAt": "2026-12-03T23:54:22.746Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -10813,7 +10813,7 @@
    "name": "Default",
    "component": "ProgressIndicator",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:06.816Z",
+   "capturedAt": "2026-12-03T23:54:23.279Z",
    "error": null,
    "elements": {
     "before": 40,
@@ -10850,7 +10850,7 @@
    "name": "Interactive",
    "component": "ProgressIndicator",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:07.089Z",
+   "capturedAt": "2026-12-03T23:54:23.527Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -10887,7 +10887,7 @@
    "name": "Skeleton",
    "component": "ProgressIndicator",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:07.803Z",
+   "capturedAt": "2026-12-03T23:54:24.098Z",
    "error": null,
    "elements": {
     "before": 22,
@@ -10924,7 +10924,7 @@
    "name": "Default",
    "component": "RadioButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:08.826Z",
+   "capturedAt": "2026-12-03T23:54:24.490Z",
    "error": null,
    "elements": {
     "before": 22,
@@ -10961,7 +10961,7 @@
    "name": "Skeleton",
    "component": "RadioButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:09.526Z",
+   "capturedAt": "2026-12-03T23:54:24.993Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -10998,7 +10998,7 @@
    "name": "Vertical",
    "component": "RadioButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:10.063Z",
+   "capturedAt": "2026-12-03T23:54:26.364Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -11035,7 +11035,7 @@
    "name": "With AI Label",
    "component": "RadioButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:10.705Z",
+   "capturedAt": "2026-12-03T23:54:26.496Z",
    "error": null,
    "elements": {
     "before": 237,
@@ -11072,7 +11072,7 @@
    "name": "Default",
    "component": "Search",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:10.907Z",
+   "capturedAt": "2026-12-03T23:54:26.760Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -11109,7 +11109,7 @@
    "name": "Expandable",
    "component": "Search",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:11.023Z",
+   "capturedAt": "2026-12-03T23:54:26.938Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -11146,7 +11146,7 @@
    "name": "Expandable With Layer",
    "component": "Search",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:11.999Z",
+   "capturedAt": "2026-12-03T23:54:27.409Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -11183,7 +11183,7 @@
    "name": "Skeleton",
    "component": "Search",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:12.939Z",
+   "capturedAt": "2026-12-03T23:54:27.751Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -11220,7 +11220,7 @@
    "name": "With Layer",
    "component": "Search",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:12.965Z",
+   "capturedAt": "2026-12-03T23:54:29.189Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -11257,7 +11257,7 @@
    "name": "Default",
    "component": "Select",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:14.588Z",
+   "capturedAt": "2026-12-03T23:54:30.519Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -11294,7 +11294,7 @@
    "name": "Inline",
    "component": "Select",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:14.609Z",
+   "capturedAt": "2026-12-03T23:54:30.574Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -11331,7 +11331,7 @@
    "name": "Skeleton",
    "component": "Select",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:15.362Z",
+   "capturedAt": "2026-12-03T23:54:30.652Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -11368,7 +11368,7 @@
    "name": "With AI Label",
    "component": "Select",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:16.163Z",
+   "capturedAt": "2026-12-03T23:54:31.325Z",
    "error": null,
    "elements": {
     "before": 49,
@@ -11405,7 +11405,7 @@
    "name": "With Layer",
    "component": "Select",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:16.945Z",
+   "capturedAt": "2026-12-03T23:54:31.740Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -11442,7 +11442,7 @@
    "name": "AI Skeleton Icon",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:17.945Z",
+   "capturedAt": "2026-12-03T23:54:33.401Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -11479,7 +11479,7 @@
    "name": "AI Skeleton Placeholder",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:18.346Z",
+   "capturedAt": "2026-12-03T23:54:34.281Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -11516,7 +11516,7 @@
    "name": "AI Skeleton Text",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:18.438Z",
+   "capturedAt": "2026-12-03T23:54:34.282Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -11553,7 +11553,7 @@
    "name": "Default",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:19.106Z",
+   "capturedAt": "2026-12-03T23:54:34.327Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -11590,7 +11590,7 @@
    "name": "Default",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:19.719Z",
+   "capturedAt": "2026-12-03T23:54:34.826Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -11627,7 +11627,7 @@
    "name": "Default",
    "component": "Skeleton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:20.852Z",
+   "capturedAt": "2026-12-03T23:54:35.342Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -11664,7 +11664,7 @@
    "name": "Controlled Slider",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:21.128Z",
+   "capturedAt": "2026-12-03T23:54:36.282Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -11701,7 +11701,7 @@
    "name": "Controlled Slider With Layer",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:21.203Z",
+   "capturedAt": "2026-12-03T23:54:36.904Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -11738,7 +11738,7 @@
    "name": "Default",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:21.312Z",
+   "capturedAt": "2026-12-03T23:54:36.904Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -11775,7 +11775,7 @@
    "name": "Skeleton",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:21.972Z",
+   "capturedAt": "2026-12-03T23:54:37.168Z",
    "error": null,
    "elements": {
     "before": 15,
@@ -11812,7 +11812,7 @@
    "name": "Slider With Custom Value Label",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:22.607Z",
+   "capturedAt": "2026-12-03T23:54:37.782Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -11849,7 +11849,7 @@
    "name": "Slider With Hidden Inputs",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:23.960Z",
+   "capturedAt": "2026-12-03T23:54:38.232Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -11886,7 +11886,7 @@
    "name": "Two Handle Skeleton",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:24.649Z",
+   "capturedAt": "2026-12-03T23:54:39.562Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -11923,7 +11923,7 @@
    "name": "Two Handle Slider",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:24.996Z",
+   "capturedAt": "2026-12-03T23:54:39.915Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -11960,7 +11960,7 @@
    "name": "Two Handle Slider With Hidden Inputs",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:25.044Z",
+   "capturedAt": "2026-12-03T23:54:39.978Z",
    "error": null,
    "elements": {
     "before": 34,
@@ -11997,7 +11997,7 @@
    "name": "With Layer",
    "component": "Slider",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:26.007Z",
+   "capturedAt": "2026-12-03T23:54:40.730Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -12034,7 +12034,7 @@
    "name": "Default",
    "component": "StructuredList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:26.068Z",
+   "capturedAt": "2026-12-03T23:54:40.810Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -12071,7 +12071,7 @@
    "name": "Initial Selection",
    "component": "StructuredList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:27.399Z",
+   "capturedAt": "2026-12-03T23:54:41.326Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -12108,7 +12108,7 @@
    "name": "Selection",
    "component": "StructuredList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:27.524Z",
+   "capturedAt": "2026-12-03T23:54:42.283Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -12145,7 +12145,7 @@
    "name": "Skeleton",
    "component": "StructuredList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:28.939Z",
+   "capturedAt": "2026-12-03T23:54:43.522Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -12182,7 +12182,7 @@
    "name": "With Background Layer",
    "component": "StructuredList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:29.032Z",
+   "capturedAt": "2026-12-03T23:54:43.541Z",
    "error": null,
    "elements": {
     "before": 108,
@@ -12219,7 +12219,7 @@
    "name": "Contained",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:29.658Z",
+   "capturedAt": "2026-12-03T23:54:44.072Z",
    "error": null,
    "elements": {
     "before": 55,
@@ -12256,7 +12256,7 @@
    "name": "Contained Full Width",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:31.307Z",
+   "capturedAt": "2026-12-03T23:54:45.283Z",
    "error": null,
    "elements": {
     "before": 75,
@@ -12293,7 +12293,7 @@
    "name": "Contained With Icons",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:31.397Z",
+   "capturedAt": "2026-12-03T23:54:45.582Z",
    "error": null,
    "elements": {
     "before": 60,
@@ -12330,7 +12330,7 @@
    "name": "Contained With Secondary Labels",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:32.236Z",
+   "capturedAt": "2026-12-03T23:54:45.792Z",
    "error": null,
    "elements": {
     "before": 60,
@@ -12367,7 +12367,7 @@
    "name": "Contained With Secondary Labels And Icons",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:32.755Z",
+   "capturedAt": "2026-12-03T23:54:46.470Z",
    "error": null,
    "elements": {
     "before": 65,
@@ -12404,7 +12404,7 @@
    "name": "Default",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:34.322Z",
+   "capturedAt": "2026-12-03T23:54:48.265Z",
    "error": null,
    "elements": {
     "before": 31,
@@ -12441,7 +12441,7 @@
    "name": "Dismissable",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:35.284Z",
+   "capturedAt": "2026-12-03T23:54:49.274Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -12478,7 +12478,7 @@
    "name": "Dismissable Contained",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:35.806Z",
+   "capturedAt": "2026-12-03T23:54:49.541Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -12515,7 +12515,7 @@
    "name": "Dismissable With Icons",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:35.815Z",
+   "capturedAt": "2026-12-03T23:54:49.555Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -12552,7 +12552,7 @@
    "name": "Icon 20 Only",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:36.574Z",
+   "capturedAt": "2026-12-03T23:54:50.009Z",
    "error": null,
    "elements": {
     "before": 55,
@@ -12589,7 +12589,7 @@
    "name": "Icon 20 Only Visual Snapshots",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:37.173Z",
+   "capturedAt": "2026-12-03T23:54:50.710Z",
    "error": null,
    "elements": {
     "before": 56,
@@ -12626,7 +12626,7 @@
    "name": "Icon Only",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:37.697Z",
+   "capturedAt": "2026-12-03T23:54:51.360Z",
    "error": null,
    "elements": {
     "before": 55,
@@ -12663,7 +12663,7 @@
    "name": "Icon Only Visual Snapshots",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:38.914Z",
+   "capturedAt": "2026-12-03T23:54:52.364Z",
    "error": null,
    "elements": {
     "before": 56,
@@ -12700,7 +12700,7 @@
    "name": "Manual",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:39.846Z",
+   "capturedAt": "2026-12-03T23:54:52.763Z",
    "error": null,
    "elements": {
     "before": 54,
@@ -12737,7 +12737,7 @@
    "name": "Skeleton",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:40.011Z",
+   "capturedAt": "2026-12-03T23:54:53.169Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -12774,7 +12774,7 @@
    "name": "Vertical",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:40.095Z",
+   "capturedAt": "2026-12-03T23:54:53.240Z",
    "error": null,
    "elements": {
     "before": 108,
@@ -12811,7 +12811,7 @@
    "name": "With Icons",
    "component": "Tabs",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:40.602Z",
+   "capturedAt": "2026-12-03T23:54:53.673Z",
    "error": null,
    "elements": {
     "before": 59,
@@ -12848,7 +12848,7 @@
    "name": "Dismissible",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:40.984Z",
+   "capturedAt": "2026-12-03T23:54:54.173Z",
    "error": null,
    "elements": {
     "before": 134,
@@ -12885,7 +12885,7 @@
    "name": "Operational",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:42.255Z",
+   "capturedAt": "2026-12-03T23:54:55.316Z",
    "error": null,
    "elements": {
     "before": 63,
@@ -12922,7 +12922,7 @@
    "name": "Read Only",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:42.826Z",
+   "capturedAt": "2026-12-03T23:54:56.120Z",
    "error": null,
    "elements": {
     "before": 31,
@@ -12959,7 +12959,7 @@
    "name": "Selectable",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:43.943Z",
+   "capturedAt": "2026-12-03T23:54:56.130Z",
    "error": null,
    "elements": {
     "before": 19,
@@ -12996,7 +12996,7 @@
    "name": "Skeleton",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:44.886Z",
+   "capturedAt": "2026-12-03T23:54:57.351Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -13033,7 +13033,7 @@
    "name": "With AI Label",
    "component": "Tag",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:14:45.060Z",
+   "capturedAt": "2026-12-03T23:54:57.954Z",
    "error": null,
    "elements": {
     "before": 167,
@@ -13070,7 +13070,7 @@
    "name": "Default",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:17.407Z",
+   "capturedAt": "2026-12-03T23:54:59.974Z",
    "error": null,
    "elements": {
     "before": 163,
@@ -13107,7 +13107,7 @@
    "name": "Narrow Tearsheet",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:17.474Z",
+   "capturedAt": "2026-12-03T23:55:00.391Z",
    "error": null,
    "elements": {
     "before": 163,
@@ -13144,7 +13144,7 @@
    "name": "Stacking Narrow Tearsheets",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:15.721Z",
+   "capturedAt": "2026-12-03T23:55:00.444Z",
    "error": null,
    "elements": {
     "before": 80,
@@ -13181,7 +13181,7 @@
    "name": "Stacking Tearsheet",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:16.355Z",
+   "capturedAt": "2026-12-03T23:55:00.990Z",
    "error": null,
    "elements": {
     "before": 81,
@@ -13218,7 +13218,7 @@
    "name": "Stacking With Different Sizes",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:16.445Z",
+   "capturedAt": "2026-12-03T23:55:01.676Z",
    "error": null,
    "elements": {
     "before": 81,
@@ -13255,7 +13255,7 @@
    "name": "With Custom Footer Actions",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:18.055Z",
+   "capturedAt": "2026-12-03T23:55:02.766Z",
    "error": null,
    "elements": {
     "before": 111,
@@ -13292,7 +13292,7 @@
    "name": "With Influencer",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:28.668Z",
+   "capturedAt": "2026-12-03T23:55:09.906Z",
    "error": null,
    "elements": {
     "before": 185,
@@ -13329,7 +13329,7 @@
    "name": "With Steps",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:27.380Z",
+   "capturedAt": "2026-12-03T23:55:11.082Z",
    "error": null,
    "elements": {
     "before": 91,
@@ -13366,7 +13366,7 @@
    "name": "With Steps And Horizontal Progress Indicator",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:27.733Z",
+   "capturedAt": "2026-12-03T23:55:11.286Z",
    "error": null,
    "elements": {
     "before": 89,
@@ -13403,7 +13403,7 @@
    "name": "With Tabs",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:34.746Z",
+   "capturedAt": "2026-12-03T23:55:16.758Z",
    "error": null,
    "elements": {
     "before": 119,
@@ -13440,7 +13440,7 @@
    "name": "Default",
    "component": "TextArea",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:06.424Z",
+   "capturedAt": "2026-12-03T23:55:18.776Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -13477,7 +13477,7 @@
    "name": "Skeleton",
    "component": "TextArea",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:06.646Z",
+   "capturedAt": "2026-12-03T23:55:19.055Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -13514,7 +13514,7 @@
    "name": "With AI Label",
    "component": "TextArea",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:06.656Z",
+   "capturedAt": "2026-12-03T23:55:19.216Z",
    "error": null,
    "elements": {
     "before": 43,
@@ -13551,7 +13551,7 @@
    "name": "With Layer",
    "component": "TextArea",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:06.961Z",
+   "capturedAt": "2026-12-03T23:55:19.756Z",
    "error": null,
    "elements": {
     "before": 24,
@@ -13588,7 +13588,7 @@
    "name": "Default",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:10.488Z",
+   "capturedAt": "2026-12-03T23:55:22.242Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -13625,7 +13625,7 @@
    "name": "Inline",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:10.611Z",
+   "capturedAt": "2026-12-03T23:55:22.242Z",
    "error": null,
    "elements": {
     "before": 11,
@@ -13662,7 +13662,7 @@
    "name": "Read Only",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:34:45.054Z",
+   "capturedAt": "2026-12-03T23:55:22.601Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -13699,7 +13699,7 @@
    "name": "Skeleton",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:11.509Z",
+   "capturedAt": "2026-12-03T23:55:23.128Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -13736,7 +13736,7 @@
    "name": "Test Invalid Text No Overlap",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:11.672Z",
+   "capturedAt": "2026-12-03T23:55:23.845Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -13773,7 +13773,7 @@
    "name": "With AI Label",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:14.159Z",
+   "capturedAt": "2026-12-03T23:55:25.444Z",
    "error": null,
    "elements": {
     "before": 44,
@@ -13810,7 +13810,7 @@
    "name": "With Layer",
    "component": "TextInput",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:14.612Z",
+   "capturedAt": "2026-12-03T23:55:25.595Z",
    "error": null,
    "elements": {
     "before": 27,
@@ -13847,7 +13847,7 @@
    "name": "Default",
    "component": "Theme",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:31:40.730Z",
+   "capturedAt": "2026-12-03T23:55:25.637Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -13884,7 +13884,7 @@
    "name": "usePrefersDarkScheme",
    "component": "Theme",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:15.048Z",
+   "capturedAt": "2026-12-03T23:55:26.443Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -13921,7 +13921,7 @@
    "name": "useTheme",
    "component": "Theme",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:15.471Z",
+   "capturedAt": "2026-12-03T23:55:26.698Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -13958,7 +13958,7 @@
    "name": "With Layer",
    "component": "Theme",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:16.094Z",
+   "capturedAt": "2026-12-03T23:55:27.434Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -13995,7 +13995,7 @@
    "name": "Clickable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:17.901Z",
+   "capturedAt": "2026-12-03T23:55:28.626Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -14032,7 +14032,7 @@
    "name": "Clickable With Custom Icon",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:18.212Z",
+   "capturedAt": "2026-12-03T23:55:28.918Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -14069,7 +14069,7 @@
    "name": "Clickable With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:18.258Z",
+   "capturedAt": "2026-12-03T23:55:29.511Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -14106,7 +14106,7 @@
    "name": "Default",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:19.067Z",
+   "capturedAt": "2026-12-03T23:55:29.512Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -14143,7 +14143,7 @@
    "name": "Default With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:19.688Z",
+   "capturedAt": "2026-12-03T23:55:29.704Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -14180,7 +14180,7 @@
    "name": "Expandable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:20.631Z",
+   "capturedAt": "2026-12-03T23:55:31.276Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -14217,7 +14217,7 @@
    "name": "Expandable With Interactive",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:21.137Z",
+   "capturedAt": "2026-12-03T23:55:31.891Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -14254,7 +14254,7 @@
    "name": "Expandable With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:21.733Z",
+   "capturedAt": "2026-12-03T23:55:31.892Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -14291,7 +14291,7 @@
    "name": "Multi Select",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:21.911Z",
+   "capturedAt": "2026-12-03T23:55:32.501Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -14328,7 +14328,7 @@
    "name": "Radio",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:22.335Z",
+   "capturedAt": "2026-12-03T23:55:32.795Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -14365,7 +14365,7 @@
    "name": "Radio With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:23.103Z",
+   "capturedAt": "2026-12-03T23:55:32.954Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -14402,7 +14402,7 @@
    "name": "Selectable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:23.721Z",
+   "capturedAt": "2026-12-03T23:55:34.063Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -14439,7 +14439,7 @@
    "name": "With AI Label",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:25.012Z",
+   "capturedAt": "2026-12-03T23:55:34.880Z",
    "error": null,
    "elements": {
     "before": 328,
@@ -14476,7 +14476,7 @@
    "name": "Clickable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:25.089Z",
+   "capturedAt": "2026-12-03T23:55:35.312Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -14513,7 +14513,7 @@
    "name": "Clickable With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:25.692Z",
+   "capturedAt": "2026-12-03T23:55:35.590Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -14550,7 +14550,7 @@
    "name": "Expandable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:25.915Z",
+   "capturedAt": "2026-12-03T23:55:36.048Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -14587,7 +14587,7 @@
    "name": "Expandable With Interactive",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:26.911Z",
+   "capturedAt": "2026-12-03T23:55:36.930Z",
    "error": null,
    "elements": {
     "before": 14,
@@ -14624,7 +14624,7 @@
    "name": "Expandable With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:28.027Z",
+   "capturedAt": "2026-12-03T23:55:37.247Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -14661,7 +14661,7 @@
    "name": "Multi Select",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:28.114Z",
+   "capturedAt": "2026-12-03T23:55:38.327Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -14698,7 +14698,7 @@
    "name": "Radio",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:29.091Z",
+   "capturedAt": "2026-12-03T23:55:39.243Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -14735,7 +14735,7 @@
    "name": "Radio With Layer",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:29.268Z",
+   "capturedAt": "2026-12-03T23:55:39.413Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -14772,7 +14772,7 @@
    "name": "Selectable",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:31.099Z",
+   "capturedAt": "2026-12-03T23:55:40.958Z",
    "error": null,
    "elements": {
     "before": 4,
@@ -14809,7 +14809,7 @@
    "name": "With AI Label",
    "component": "Tile",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:31.228Z",
+   "capturedAt": "2026-12-03T23:55:41.459Z",
    "error": null,
    "elements": {
     "before": 126,
@@ -14846,7 +14846,7 @@
    "name": "Default",
    "component": "TimePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:32.270Z",
+   "capturedAt": "2026-12-03T23:55:41.968Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -14883,7 +14883,7 @@
    "name": "With Layer",
    "component": "TimePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:32.650Z",
+   "capturedAt": "2026-12-03T23:55:42.601Z",
    "error": null,
    "elements": {
     "before": 48,
@@ -14920,7 +14920,7 @@
    "name": "Default",
    "component": "Toggle",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:33.652Z",
+   "capturedAt": "2026-12-03T23:55:42.942Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -14957,7 +14957,7 @@
    "name": "Skeleton",
    "component": "Toggle",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:34.402Z",
+   "capturedAt": "2026-12-03T23:55:44.005Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -14994,7 +14994,7 @@
    "name": "Small Toggle",
    "component": "Toggle",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:34.625Z",
+   "capturedAt": "2026-12-03T23:55:44.242Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -15031,7 +15031,7 @@
    "name": "With Accessible Labels",
    "component": "Toggle",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:36.262Z",
+   "capturedAt": "2026-12-03T23:55:45.496Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -15068,7 +15068,7 @@
    "name": "Toggle",
    "component": "Toggle",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:37.674Z",
+   "capturedAt": "2026-12-03T23:55:46.547Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -15105,7 +15105,7 @@
    "name": "Default",
    "component": "Toggletip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:38.297Z",
+   "capturedAt": "2026-12-03T23:55:46.723Z",
    "error": null,
    "elements": {
     "before": 12,
@@ -15142,7 +15142,7 @@
    "name": "Experimental Auto Align",
    "component": "Toggletip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:38.403Z",
+   "capturedAt": "2026-12-03T23:55:47.786Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -15179,7 +15179,7 @@
    "name": "🚀 Floating Styles",
    "component": "Toggletip",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:15:38.444Z",
+   "capturedAt": "2026-12-03T23:55:47.888Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -15216,7 +15216,7 @@
    "name": "Alignment",
    "component": "Tooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:39.191Z",
+   "capturedAt": "2026-12-03T23:55:48.305Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -15253,7 +15253,7 @@
    "name": "Default",
    "component": "Tooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:40.087Z",
+   "capturedAt": "2026-12-03T23:55:49.095Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -15290,7 +15290,7 @@
    "name": "Duration",
    "component": "Tooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:40.928Z",
+   "capturedAt": "2026-12-03T23:55:49.378Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -15327,7 +15327,7 @@
    "name": "Experimental Auto Align",
    "component": "Tooltip",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:41.638Z",
+   "capturedAt": "2026-12-03T23:55:49.759Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -15364,7 +15364,7 @@
    "name": "🚀 Floating Styles",
    "component": "Tooltip",
    "match": "flag-graduated",
-   "capturedAt": "2026-11-20T04:15:41.813Z",
+   "capturedAt": "2026-12-03T23:55:50.524Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -15401,7 +15401,7 @@
    "name": "Default",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:42.514Z",
+   "capturedAt": "2026-12-03T23:55:51.353Z",
    "error": null,
    "elements": {
     "before": 119,
@@ -15438,7 +15438,7 @@
    "name": "With Complex Nesting",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:42.962Z",
+   "capturedAt": "2026-12-03T23:55:51.359Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -15475,7 +15475,7 @@
    "name": "With Controlled Expansion",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:43.014Z",
+   "capturedAt": "2026-12-03T23:55:51.660Z",
    "error": null,
    "elements": {
     "before": 114,
@@ -15512,7 +15512,7 @@
    "name": "With Icons",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:44.069Z",
+   "capturedAt": "2026-12-03T23:55:52.166Z",
    "error": null,
    "elements": {
     "before": 134,
@@ -15549,7 +15549,7 @@
    "name": "With Links",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:44.889Z",
+   "capturedAt": "2026-12-03T23:55:52.587Z",
    "error": null,
    "elements": {
     "before": 119,
@@ -15586,7 +15586,7 @@
    "name": "Default",
    "component": "TreeView",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:45.622Z",
+   "capturedAt": "2026-12-03T23:55:53.523Z",
    "error": null,
    "elements": {
     "before": 138,
@@ -15623,7 +15623,7 @@
    "name": "Header with Actions and Right Panel",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:46.789Z",
+   "capturedAt": "2026-12-03T23:55:54.417Z",
    "error": null,
    "elements": {
     "before": 53,
@@ -15660,7 +15660,7 @@
    "name": "Header with Actions and Switcher",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:46.882Z",
+   "capturedAt": "2026-12-03T23:55:55.163Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -15697,7 +15697,7 @@
    "name": "Header with Navigation",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:48.222Z",
+   "capturedAt": "2026-12-03T23:55:55.796Z",
    "error": null,
    "elements": {
     "before": 76,
@@ -15734,7 +15734,7 @@
    "name": "Header with Navigation, Actions and Side Nav",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:48.228Z",
+   "capturedAt": "2026-12-03T23:55:55.826Z",
    "error": null,
    "elements": {
     "before": 150,
@@ -15771,7 +15771,7 @@
    "name": "Header with Navigation and Actions",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:48.926Z",
+   "capturedAt": "2026-12-03T23:55:56.395Z",
    "error": null,
    "elements": {
     "before": 95,
@@ -15808,7 +15808,7 @@
    "name": "Header with Side Nav",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:52.175Z",
+   "capturedAt": "2026-12-03T23:56:00.747Z",
    "error": null,
    "elements": {
     "before": 89,
@@ -15845,7 +15845,7 @@
    "name": "Fixed Side Nav",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:53.866Z",
+   "capturedAt": "2026-12-03T23:56:00.819Z",
    "error": null,
    "elements": {
     "before": 82,
@@ -15882,7 +15882,7 @@
    "name": "Fixed Side Nav with Divider",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:53.868Z",
+   "capturedAt": "2026-12-03T23:56:01.329Z",
    "error": null,
    "elements": {
     "before": 83,
@@ -15919,7 +15919,7 @@
    "name": "Fixed Side Nav with Icons",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:54.720Z",
+   "capturedAt": "2026-12-03T23:56:02.438Z",
    "error": null,
    "elements": {
     "before": 87,
@@ -15956,7 +15956,7 @@
    "name": "Fixed Side Nav with Mixed Buttons and Links",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:55.934Z",
+   "capturedAt": "2026-12-03T23:56:03.410Z",
    "error": null,
    "elements": {
     "before": 60,
@@ -15993,7 +15993,7 @@
    "name": "Side Nav Rail with Header",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:56.127Z",
+   "capturedAt": "2026-12-03T23:56:03.860Z",
    "error": null,
    "elements": {
     "before": 131,
@@ -16030,7 +16030,7 @@
    "name": "Side Nav with Large Side Nav Items",
    "component": "UI Shell",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:15:58.280Z",
+   "capturedAt": "2026-12-03T23:56:07.455Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -16067,7 +16067,7 @@
    "name": "Default",
    "component": "UnorderedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:00.428Z",
+   "capturedAt": "2026-12-03T23:56:08.227Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -16104,7 +16104,7 @@
    "name": "nested",
    "component": "UnorderedList",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:01.292Z",
+   "capturedAt": "2026-12-03T23:56:08.327Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -16141,7 +16141,7 @@
    "name": "Auto Columns",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:01.705Z",
+   "capturedAt": "2026-12-03T23:56:09.268Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16178,7 +16178,7 @@
    "name": "Condensed",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:02.574Z",
+   "capturedAt": "2026-12-03T23:56:09.562Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16215,7 +16215,7 @@
    "name": "Condensed Columns",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:03.080Z",
+   "capturedAt": "2026-12-03T23:56:10.495Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -16252,7 +16252,7 @@
    "name": "Default",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:03.952Z",
+   "capturedAt": "2026-12-03T23:56:11.344Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16289,7 +16289,7 @@
    "name": "Full Width",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:04.023Z",
+   "capturedAt": "2026-12-03T23:56:11.345Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16326,7 +16326,7 @@
    "name": "Mixed Gutter Modes",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:05.209Z",
+   "capturedAt": "2026-12-03T23:56:12.181Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -16363,7 +16363,7 @@
    "name": "Narrow",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:05.368Z",
+   "capturedAt": "2026-12-03T23:56:12.194Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16400,7 +16400,7 @@
    "name": "Narrow Columns",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:06.019Z",
+   "capturedAt": "2026-12-03T23:56:12.411Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -16437,7 +16437,7 @@
    "name": "Offset",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:06.640Z",
+   "capturedAt": "2026-12-03T23:56:13.223Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16474,7 +16474,7 @@
    "name": "Responsive Grid",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:07.341Z",
+   "capturedAt": "2026-12-03T23:56:14.077Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16511,7 +16511,7 @@
    "name": "With Row Gap",
    "component": "FlexGrid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:07.345Z",
+   "capturedAt": "2026-12-03T23:56:14.103Z",
    "error": null,
    "elements": {
     "before": 12,
@@ -16548,7 +16548,7 @@
    "name": "Condensed",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:08.249Z",
+   "capturedAt": "2026-12-03T23:56:14.700Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16585,7 +16585,7 @@
    "name": "Default",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:08.425Z",
+   "capturedAt": "2026-12-03T23:56:14.842Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16622,7 +16622,7 @@
    "name": "Full Width",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:09.165Z",
+   "capturedAt": "2026-12-03T23:56:15.012Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16659,7 +16659,7 @@
    "name": "Grid Start End",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:09.436Z",
+   "capturedAt": "2026-12-03T23:56:15.763Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -16696,7 +16696,7 @@
    "name": "Mixed Gutter Modes",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:10.065Z",
+   "capturedAt": "2026-12-03T23:56:16.546Z",
    "error": null,
    "elements": {
     "before": 44,
@@ -16733,7 +16733,7 @@
    "name": "Narrow",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:10.278Z",
+   "capturedAt": "2026-12-03T23:56:16.613Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16770,7 +16770,7 @@
    "name": "Offset",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:11.147Z",
+   "capturedAt": "2026-12-03T23:56:17.376Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16807,7 +16807,7 @@
    "name": "Responsive",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:11.205Z",
+   "capturedAt": "2026-12-03T23:56:17.413Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -16844,7 +16844,7 @@
    "name": "Subgrid",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:11.954Z",
+   "capturedAt": "2026-12-03T23:56:17.491Z",
    "error": null,
    "elements": {
     "before": 51,
@@ -16881,7 +16881,7 @@
    "name": "Subgrid With Row Gap",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:12.482Z",
+   "capturedAt": "2026-12-03T23:56:18.276Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -16918,7 +16918,7 @@
    "name": "With Grid Settings",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:13.070Z",
+   "capturedAt": "2026-12-03T23:56:19.233Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -16955,7 +16955,7 @@
    "name": "With Row Gap",
    "component": "Grid",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:13.208Z",
+   "capturedAt": "2026-12-03T23:56:19.344Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -16992,7 +16992,7 @@
    "name": "IBM Plex Mono",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:13.938Z",
+   "capturedAt": "2026-12-03T23:56:19.972Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17029,7 +17029,7 @@
    "name": "IBM Plex Sans",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:14.142Z",
+   "capturedAt": "2026-12-03T23:56:19.972Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17066,7 +17066,7 @@
    "name": "IBM Plex Sans Arabic",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:15.312Z",
+   "capturedAt": "2026-12-03T23:56:20.346Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17103,7 +17103,7 @@
    "name": "IBM Plex Sans Devanagari",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:15.755Z",
+   "capturedAt": "2026-12-03T23:56:21.065Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17140,7 +17140,7 @@
    "name": "IBM Plex Sans Hebrew",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:16.064Z",
+   "capturedAt": "2026-12-03T23:56:21.867Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17177,7 +17177,7 @@
    "name": "IBM Plex Sans Thai",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:16.193Z",
+   "capturedAt": "2026-12-03T23:56:21.944Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17214,7 +17214,7 @@
    "name": "IBM Plex Sans Thai Looped",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:16.856Z",
+   "capturedAt": "2026-12-03T23:56:22.651Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17251,7 +17251,7 @@
    "name": "IBM Plex Serif",
    "component": "IBM Plex",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:16.909Z",
+   "capturedAt": "2026-12-03T23:56:22.653Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17288,7 +17288,7 @@
    "name": "Default",
    "component": "Icons",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:18.317Z",
+   "capturedAt": "2026-12-03T23:56:23.161Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17325,7 +17325,7 @@
    "name": "With Relative Size",
    "component": "Icons",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:18.665Z",
+   "capturedAt": "2026-12-03T23:56:23.758Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17362,7 +17362,7 @@
    "name": "Empty State in a UI",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:18.801Z",
+   "capturedAt": "2026-12-03T23:56:24.609Z",
    "error": null,
    "elements": {
     "before": 107,
@@ -17399,7 +17399,7 @@
    "name": "Empty State unit with isometric illustration",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:19.272Z",
+   "capturedAt": "2026-12-03T23:56:24.663Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -17436,7 +17436,7 @@
    "name": "Empty State unit with pictogram illustration",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:19.539Z",
+   "capturedAt": "2026-12-03T23:56:25.318Z",
    "error": null,
    "elements": {
     "before": 8,
@@ -17473,7 +17473,7 @@
    "name": "Hide At Breakpoint",
    "component": "HideAtBreakpoint",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:19.587Z",
+   "capturedAt": "2026-12-03T23:56:25.464Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17510,7 +17510,7 @@
    "name": "Specific Element",
    "component": "useContextMenu",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:21.520Z",
+   "capturedAt": "2026-12-03T23:56:25.884Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -17547,7 +17547,7 @@
    "name": "Use Context Menu",
    "component": "useContextMenu",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:21.817Z",
+   "capturedAt": "2026-12-03T23:56:26.332Z",
    "error": null,
    "elements": {
     "before": 80,
@@ -17584,7 +17584,7 @@
    "name": "Default",
    "component": "Stack",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:22.728Z",
+   "capturedAt": "2026-12-03T23:56:27.872Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -17621,7 +17621,7 @@
    "name": "Horizontal",
    "component": "Stack",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:22.936Z",
+   "capturedAt": "2026-12-03T23:56:28.458Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -17658,7 +17658,7 @@
    "name": "Clickable",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:23.537Z",
+   "capturedAt": "2026-12-03T23:56:28.461Z",
    "error": null,
    "elements": {
     "before": 59,
@@ -17695,7 +17695,7 @@
    "name": "Default",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:24.638Z",
+   "capturedAt": "2026-12-03T23:56:28.748Z",
    "error": null,
    "elements": {
     "before": 54,
@@ -17732,7 +17732,7 @@
    "name": "Disabled",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:25.820Z",
+   "capturedAt": "2026-12-03T23:56:30.197Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -17769,7 +17769,7 @@
    "name": "Minimal",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:25.836Z",
+   "capturedAt": "2026-12-03T23:56:30.698Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -17806,7 +17806,7 @@
    "name": "With AI Label",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:25.852Z",
+   "capturedAt": "2026-12-03T23:56:30.819Z",
    "error": null,
    "elements": {
     "before": 90,
@@ -17843,7 +17843,7 @@
    "name": "With Densities",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:26.332Z",
+   "capturedAt": "2026-12-03T23:56:31.218Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -17880,7 +17880,7 @@
    "name": "With Flush Body",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:29.190Z",
+   "capturedAt": "2026-12-03T23:56:33.344Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -17917,7 +17917,7 @@
    "name": "With Header Actions",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:30:45.363Z",
+   "capturedAt": "2026-12-03T23:56:33.816Z",
    "error": null,
    "elements": {
     "before": 249,
@@ -17954,7 +17954,7 @@
    "name": "With Header Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:29.491Z",
+   "capturedAt": "2026-12-03T23:56:33.994Z",
    "error": null,
    "elements": {
     "before": 70,
@@ -17991,7 +17991,7 @@
    "name": "With Horizontal Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:29.995Z",
+   "capturedAt": "2026-12-03T23:56:34.706Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -18028,7 +18028,7 @@
    "name": "With Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:30.507Z",
+   "capturedAt": "2026-12-03T23:56:35.479Z",
    "error": null,
    "elements": {
     "before": 113,
@@ -18065,7 +18065,7 @@
    "name": "With Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:30.700Z",
+   "capturedAt": "2026-12-03T23:56:35.600Z",
    "error": null,
    "elements": {
     "before": 38,
@@ -18102,7 +18102,7 @@
    "name": "With Title Leading Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:32.947Z",
+   "capturedAt": "2026-12-03T23:56:36.852Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -18139,7 +18139,7 @@
    "name": "With Title Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:34.603Z",
+   "capturedAt": "2026-12-03T23:56:38.879Z",
    "error": null,
    "elements": {
     "before": 100,
@@ -18176,7 +18176,7 @@
    "name": "With Title Trailing Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:35.281Z",
+   "capturedAt": "2026-12-03T23:56:40.101Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -18213,7 +18213,7 @@
    "name": "With Truncated Title",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:35.823Z",
+   "capturedAt": "2026-12-03T23:56:40.987Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -18250,7 +18250,7 @@
    "name": "With Video",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:36.564Z",
+   "capturedAt": "2026-12-03T23:56:40.988Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -18287,7 +18287,7 @@
    "name": "Default",
    "component": "preview__ChatButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:37.914Z",
+   "capturedAt": "2026-12-03T23:56:42.158Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -18324,7 +18324,7 @@
    "name": "Skeleton",
    "component": "preview__ChatButton",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:37.919Z",
+   "capturedAt": "2026-12-03T23:56:42.608Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -18361,7 +18361,7 @@
    "name": "Default",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:39.017Z",
+   "capturedAt": "2026-12-03T23:56:43.552Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -18398,7 +18398,7 @@
    "name": "Range With Calendar",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:39.116Z",
+   "capturedAt": "2026-12-03T23:56:44.423Z",
    "error": null,
    "elements": {
     "before": 12,
@@ -18435,7 +18435,7 @@
    "name": "Range With Calendar With Layer",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:40.468Z",
+   "capturedAt": "2026-12-03T23:56:44.423Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -18472,7 +18472,7 @@
    "name": "Simple",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:40.971Z",
+   "capturedAt": "2026-12-03T23:56:45.203Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -18509,7 +18509,7 @@
    "name": "Simple With Layer",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:41.254Z",
+   "capturedAt": "2026-12-03T23:56:45.517Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -18546,7 +18546,7 @@
    "name": "Single With Calendar",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:43.494Z",
+   "capturedAt": "2026-12-03T23:56:46.786Z",
    "error": null,
    "elements": {
     "before": 7,
@@ -18583,7 +18583,7 @@
    "name": "Single With Calendar With Layer",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:43.555Z",
+   "capturedAt": "2026-12-03T23:56:47.801Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -18620,7 +18620,7 @@
    "name": "Skeleton",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:44.701Z",
+   "capturedAt": "2026-12-03T23:56:48.371Z",
    "error": null,
    "elements": {
     "before": 13,
@@ -18657,7 +18657,7 @@
    "name": "With AI Label",
    "component": "preview__DatePicker",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:44.856Z",
+   "capturedAt": "2026-12-03T23:56:48.871Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -18694,7 +18694,7 @@
    "name": "Danger Dialog",
    "component": "preview__Dialog",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:46.324Z",
+   "capturedAt": "2026-12-03T23:56:49.888Z",
    "error": null,
    "elements": {
     "before": 20,
@@ -18731,7 +18731,7 @@
    "name": "Modal",
    "component": "preview__Dialog",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:46.406Z",
+   "capturedAt": "2026-12-03T23:56:50.102Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -18768,7 +18768,7 @@
    "name": "Non Modal",
    "component": "preview__Dialog",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:47.523Z",
+   "capturedAt": "2026-12-03T23:56:50.579Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -18805,7 +18805,7 @@
    "name": "Passive Dialog",
    "component": "preview__Dialog",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:47.936Z",
+   "capturedAt": "2026-12-03T23:56:51.902Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -18842,7 +18842,7 @@
    "name": "With Scrolling Content",
    "component": "preview__Dialog",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:48.542Z",
+   "capturedAt": "2026-12-03T23:56:52.590Z",
    "error": null,
    "elements": {
     "before": 52,
@@ -18879,7 +18879,7 @@
    "name": "Default",
    "component": "preview__Layout",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:49.033Z",
+   "capturedAt": "2026-12-03T23:56:52.696Z",
    "error": null,
    "elements": {
     "before": 61,
@@ -18916,7 +18916,7 @@
    "name": "Overflow Menu V 2",
    "component": "preview__OverflowMenuV2",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:50.272Z",
+   "capturedAt": "2026-12-03T23:56:53.359Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -18953,7 +18953,7 @@
    "name": "Default",
    "component": "preview_Text",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:50.801Z",
+   "capturedAt": "2026-12-03T23:56:54.648Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -18990,7 +18990,7 @@
    "name": "Layout And Text",
    "component": "preview_Text",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:51.634Z",
+   "capturedAt": "2026-12-03T23:56:54.822Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -19027,7 +19027,7 @@
    "name": "Set Text Direction",
    "component": "preview_Text",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:51.675Z",
+   "capturedAt": "2026-12-03T23:56:55.401Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -19064,7 +19064,7 @@
    "name": "Usage Examples",
    "component": "preview_Text",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:26.661Z",
+   "capturedAt": "2026-12-03T23:56:57.093Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -19101,7 +19101,7 @@
    "name": "Default",
    "component": "StatusIndicators",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:53.798Z",
+   "capturedAt": "2026-12-03T23:56:57.557Z",
    "error": null,
    "elements": {
     "before": 25,
@@ -19138,7 +19138,7 @@
    "name": "Default With Size 20",
    "component": "StatusIndicators",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:54.176Z",
+   "capturedAt": "2026-12-03T23:56:57.618Z",
    "error": null,
    "elements": {
     "before": 25,
@@ -19175,7 +19175,7 @@
    "name": "Default",
    "component": "StatusIndicators",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:54.692Z",
+   "capturedAt": "2026-12-03T23:56:57.812Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -19212,7 +19212,7 @@
    "name": "Default With Text Size 14",
    "component": "StatusIndicators",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:54.741Z",
+   "capturedAt": "2026-12-03T23:56:58.255Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -19249,7 +19249,7 @@
    "name": "Default",
    "component": "OverflowHandler",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:56.363Z",
+   "capturedAt": "2026-12-03T23:56:58.914Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -19286,7 +19286,7 @@
    "name": "With Actions",
    "component": "ConditionBuilder",
    "match": "name",
-   "capturedAt": "2026-11-20T04:16:57.423Z",
+   "capturedAt": "2026-12-03T23:57:00.212Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -19323,7 +19323,7 @@
    "name": "With Disabled Properties",
    "component": "ConditionBuilder",
    "match": "name",
-   "capturedAt": "2026-11-20T04:16:58.080Z",
+   "capturedAt": "2026-12-03T23:57:00.483Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -19360,7 +19360,7 @@
    "name": "With Dynamic Options",
    "component": "ConditionBuilder",
    "match": "name",
-   "capturedAt": "2026-11-20T04:16:58.270Z",
+   "capturedAt": "2026-12-03T23:57:00.557Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -19397,7 +19397,7 @@
    "name": "With Initial State",
    "component": "ConditionBuilder",
    "match": "name",
-   "capturedAt": "2026-11-20T04:16:59.265Z",
+   "capturedAt": "2026-12-03T23:57:00.646Z",
    "error": null,
    "elements": {
     "before": 119,
@@ -19434,7 +19434,7 @@
    "name": "Custom Blur Function",
    "component": "EditInPlace",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:02.820Z",
+   "capturedAt": "2026-12-03T23:57:01.063Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -19471,7 +19471,7 @@
    "name": "Default",
    "component": "EditInPlace",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:02.854Z",
+   "capturedAt": "2026-12-03T23:57:01.765Z",
    "error": null,
    "elements": {
     "before": 10,
@@ -19508,7 +19508,7 @@
    "name": "Invalid",
    "component": "EditInPlace",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:02.973Z",
+   "capturedAt": "2026-12-03T23:57:04.889Z",
    "error": null,
    "elements": {
     "before": 12,
@@ -19545,7 +19545,7 @@
    "name": "Read Only",
    "component": "EditInPlace",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:03.344Z",
+   "capturedAt": "2026-12-03T23:57:05.519Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -19582,7 +19582,7 @@
    "name": "Default",
    "component": "FullPageError",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:03.984Z",
+   "capturedAt": "2026-12-03T23:57:05.833Z",
    "error": null,
    "elements": {
     "before": 86,
@@ -19619,7 +19619,7 @@
    "name": "Full Screen",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:07.029Z",
+   "capturedAt": "2026-12-03T23:57:06.062Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -19656,7 +19656,7 @@
    "name": "Full Screen With Multiple Steps",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:07.108Z",
+   "capturedAt": "2026-12-03T23:57:06.426Z",
    "error": null,
    "elements": {
     "before": 71,
@@ -19693,7 +19693,7 @@
    "name": "Modal",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:07.167Z",
+   "capturedAt": "2026-12-03T23:57:06.934Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -19730,7 +19730,7 @@
    "name": "Modal With Multiple Steps",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:07.596Z",
+   "capturedAt": "2026-12-03T23:57:09.103Z",
    "error": null,
    "elements": {
     "before": 84,
@@ -19767,16 +19767,16 @@
    "name": "With Asynchronous Action Callback",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:07.701Z",
+   "capturedAt": "2026-12-03T23:57:09.727Z",
    "error": null,
    "elements": {
     "before": 84,
     "v12": 85
    },
    "pixel": {
-    "diffPixels": 5328,
+    "diffPixels": 6402,
     "totalPixels": 1024000,
-    "ratio": 0.0052,
+    "ratio": 0.00625,
     "size": {
      "before": [
       1280,
@@ -19804,7 +19804,7 @@
    "name": "With Custom Action Buttons",
    "component": "InterstitialScreen",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:11.150Z",
+   "capturedAt": "2026-12-03T23:57:10.803Z",
    "error": null,
    "elements": {
     "before": 84,
@@ -19841,7 +19841,7 @@
    "name": "Default",
    "component": "NotificationsPanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:11.677Z",
+   "capturedAt": "2026-12-03T23:57:11.598Z",
    "error": null,
    "elements": {
     "before": 299,
@@ -19878,7 +19878,7 @@
    "name": "Multi-step panel",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:12.997Z",
+   "capturedAt": "2026-12-03T23:57:12.963Z",
    "error": null,
    "elements": {
     "before": 34,
@@ -19915,7 +19915,7 @@
    "name": "Slide in",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:35.683Z",
+   "capturedAt": "2026-12-03T23:57:14.990Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -19952,16 +19952,16 @@
    "name": "Slide over",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:36.040Z",
+   "capturedAt": "2026-12-03T23:57:15.672Z",
    "error": null,
    "elements": {
     "before": 75,
     "v12": 75
    },
    "pixel": {
-    "diffPixels": 94295,
+    "diffPixels": 94421,
     "totalPixels": 1024000,
-    "ratio": 0.09208,
+    "ratio": 0.09221,
     "size": {
      "before": [
       1280,
@@ -19989,7 +19989,7 @@
    "name": "Specify element to have initial focus",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:36.768Z",
+   "capturedAt": "2026-12-03T23:57:16.634Z",
    "error": null,
    "elements": {
     "before": 73,
@@ -20026,7 +20026,7 @@
    "name": "With action toolbar",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:36.657Z",
+   "capturedAt": "2026-12-03T23:57:17.232Z",
    "error": null,
    "elements": {
     "before": 90,
@@ -20063,7 +20063,7 @@
    "name": "With AI Label",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:36.881Z",
+   "capturedAt": "2026-12-03T23:57:19.361Z",
    "error": null,
    "elements": {
     "before": 84,
@@ -20100,7 +20100,7 @@
    "name": "With static title",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:39.171Z",
+   "capturedAt": "2026-12-03T23:57:22.551Z",
    "error": null,
    "elements": {
     "before": 75,
@@ -20137,7 +20137,7 @@
    "name": "Without title",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-11-20T12:32:46.981Z",
+   "capturedAt": "2026-12-03T23:57:23.513Z",
    "error": null,
    "elements": {
     "before": 72,
@@ -20174,7 +20174,7 @@
    "name": "Custom Components With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-24T08:26:44.020Z",
+   "capturedAt": "2026-12-03T23:57:24.390Z",
    "error": null,
    "elements": {
     "before": 88,
@@ -20211,7 +20211,7 @@
    "name": "Interactive Tags",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-24T08:26:44.500Z",
+   "capturedAt": "2026-12-03T23:57:25.112Z",
    "error": null,
    "elements": {
     "before": 155,
@@ -20248,7 +20248,7 @@
    "name": "Multiline Tags",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-24T08:26:45.232Z",
+   "capturedAt": "2026-12-03T23:57:26.016Z",
    "error": null,
    "elements": {
     "before": 113,
@@ -20285,7 +20285,7 @@
    "name": "Tags With Overflow Count",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-25T15:27:41.681Z",
+   "capturedAt": "2026-12-03T23:57:27.295Z",
    "error": null,
    "elements": {
     "before": 58,
@@ -20322,7 +20322,7 @@
    "name": "Tags With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-24T08:26:48.066Z",
+   "capturedAt": "2026-12-03T23:57:29.744Z",
    "error": null,
    "elements": {
     "before": 113,
@@ -20359,7 +20359,7 @@
    "name": "Tags With Truncation",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-11-24T08:26:48.532Z",
+   "capturedAt": "2026-12-03T23:57:30.704Z",
    "error": null,
    "elements": {
     "before": 64,
@@ -20396,16 +20396,16 @@
    "name": "User Avatars With Overflow Count",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:31:03.935Z",
+   "capturedAt": "2026-12-03T23:57:32.827Z",
    "error": null,
    "elements": {
     "before": 115,
     "v12": 113
    },
    "pixel": {
-    "diffPixels": 486,
+    "diffPixels": 457,
     "totalPixels": 157696,
-    "ratio": 0.00308,
+    "ratio": 0.0029,
     "size": {
      "before": [
       1232,
@@ -20433,16 +20433,16 @@
    "name": "User Avatars With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-03T11:31:04.092Z",
+   "capturedAt": "2026-12-03T23:57:34.260Z",
    "error": null,
    "elements": {
     "before": 161,
     "v12": 159
    },
    "pixel": {
-    "diffPixels": 746,
+    "diffPixels": 658,
     "totalPixels": 157696,
-    "ratio": 0.00473,
+    "ratio": 0.00417,
     "size": {
      "before": [
       1232,
@@ -20470,7 +20470,7 @@
    "name": "Default",
    "component": "UserAvatar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:34.538Z",
+   "capturedAt": "2026-12-03T23:57:36.460Z",
    "error": null,
    "elements": {
     "before": 36,
@@ -20507,7 +20507,7 @@
    "name": "WithImage",
    "component": "UserAvatar",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:17:35.681Z",
+   "capturedAt": "2026-12-03T23:57:36.530Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -20544,7 +20544,7 @@
    "name": "Standard",
    "component": "About Modal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:37.287Z",
+   "capturedAt": "2026-12-03T23:57:36.715Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -20581,7 +20581,7 @@
    "name": "With Additional Content",
    "component": "About Modal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:37.926Z",
+   "capturedAt": "2026-12-03T23:57:38.391Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -20618,7 +20618,7 @@
    "name": "Default",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:38.011Z",
+   "capturedAt": "2026-12-03T23:57:40.005Z",
    "error": null,
    "elements": {
     "before": 122,
@@ -20655,7 +20655,7 @@
    "name": "Non-Hierarchical with Peek Inside Item",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T12:32:55.967Z",
+   "capturedAt": "2026-12-03T23:57:40.548Z",
    "error": null,
    "elements": {
     "before": 363,
@@ -20692,7 +20692,7 @@
    "name": "With Column Actions",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:40.013Z",
+   "capturedAt": "2026-12-03T23:57:40.557Z",
    "error": null,
    "elements": {
     "before": 132,
@@ -20729,7 +20729,7 @@
    "name": "With DataTable",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:41.354Z",
+   "capturedAt": "2026-12-03T23:57:41.076Z",
    "error": null,
    "elements": {
     "before": 134,
@@ -20766,7 +20766,7 @@
    "name": "With Global Actions",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T12:32:56.445Z",
+   "capturedAt": "2026-12-03T23:57:43.875Z",
    "error": null,
    "elements": {
     "before": 140,
@@ -20803,7 +20803,7 @@
    "name": "With Hierarchy",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:43.839Z",
+   "capturedAt": "2026-12-03T23:57:45.522Z",
    "error": null,
    "elements": {
     "before": 108,
@@ -20840,7 +20840,7 @@
    "name": "With Hierarchy (No Select All)",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:52.327Z",
+   "capturedAt": "2026-12-03T23:57:53.264Z",
    "error": null,
    "elements": {
     "before": 107,
@@ -20877,7 +20877,7 @@
    "name": "With Modifiers",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T12:33:01.943Z",
+   "capturedAt": "2026-12-03T23:57:56.463Z",
    "error": null,
    "elements": {
     "before": 321,
@@ -20914,7 +20914,7 @@
    "name": "With Modifiers and Bulk Actions",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T12:33:01.497Z",
+   "capturedAt": "2026-12-03T23:57:57.262Z",
    "error": null,
    "elements": {
     "before": 321,
@@ -20951,7 +20951,7 @@
    "name": "With Scroll (progressive loading)",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:17:57.317Z",
+   "capturedAt": "2026-12-03T23:57:59.331Z",
    "error": null,
    "elements": {
     "before": 380,
@@ -20988,7 +20988,7 @@
    "name": "Default",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:01.316Z",
+   "capturedAt": "2026-12-03T23:58:01.074Z",
    "error": null,
    "elements": {
     "before": 101,
@@ -21025,7 +21025,7 @@
    "name": "With Hierarchy",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:06.603Z",
+   "capturedAt": "2026-12-03T23:58:08.088Z",
    "error": null,
    "elements": {
     "before": 109,
@@ -21062,7 +21062,7 @@
    "name": "With Hierarchy and Side Panel",
    "component": "Add and select",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:07.424Z",
+   "capturedAt": "2026-12-03T23:58:08.318Z",
    "error": null,
    "elements": {
     "before": 85,
@@ -21099,7 +21099,7 @@
    "name": "Carousel with navigation",
    "component": "Carousel",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:14.418Z",
+   "capturedAt": "2026-12-03T23:58:14.724Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -21136,7 +21136,7 @@
    "name": "ViewStack navigation",
    "component": "Carousel",
    "match": "name",
-   "capturedAt": "2026-12-01T12:41:44.603Z",
+   "capturedAt": "2026-12-03T23:58:18.151Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -21173,7 +21173,7 @@
    "name": "Coachmark Fixed",
    "component": "Coachmark",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:18.856Z",
+   "capturedAt": "2026-12-03T23:58:20.136Z",
    "error": null,
    "elements": {
     "before": 32,
@@ -21210,7 +21210,7 @@
    "name": "Coachmark Overlay",
    "component": "Coachmark",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:19.347Z",
+   "capturedAt": "2026-12-03T23:58:20.162Z",
    "error": null,
    "elements": {
     "before": 22,
@@ -21247,7 +21247,7 @@
    "name": "Coachmark Stack",
    "component": "Coachmark",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:19.914Z",
+   "capturedAt": "2026-12-03T23:58:20.758Z",
    "error": null,
    "elements": {
     "before": 88,
@@ -21284,7 +21284,7 @@
    "name": "Create Full Page",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:23.498Z",
+   "capturedAt": "2026-12-03T23:58:23.279Z",
    "error": null,
    "elements": {
     "before": 92,
@@ -21321,7 +21321,7 @@
    "name": "Create Full Page With Global Header",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:23.830Z",
+   "capturedAt": "2026-12-03T23:58:25.148Z",
    "error": null,
    "elements": {
     "before": 151,
@@ -21358,7 +21358,7 @@
    "name": "Create Full Page With Header",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:25.096Z",
+   "capturedAt": "2026-12-03T23:58:26.258Z",
    "error": null,
    "elements": {
     "before": 135,
@@ -21395,7 +21395,7 @@
    "name": "Create Full Page With Sections",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:25.399Z",
+   "capturedAt": "2026-12-03T23:58:26.506Z",
    "error": null,
    "elements": {
     "before": 117,
@@ -21432,7 +21432,7 @@
    "name": "Create Full Page With Step In Error State",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:30.389Z",
+   "capturedAt": "2026-12-03T23:58:31.119Z",
    "error": null,
    "elements": {
     "before": 57,
@@ -21469,7 +21469,7 @@
    "name": "Create Modal",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T12:33:21.087Z",
+   "capturedAt": "2026-12-03T23:58:32.252Z",
    "error": null,
    "elements": {
     "before": 45,
@@ -21506,7 +21506,7 @@
    "name": "With Form Validation",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:34.617Z",
+   "capturedAt": "2026-12-03T23:58:34.328Z",
    "error": null,
    "elements": {
     "before": 63,
@@ -21543,7 +21543,7 @@
    "name": "Default",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:35.695Z",
+   "capturedAt": "2026-12-03T23:58:35.205Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -21580,7 +21580,7 @@
    "name": "With Form Validation",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:35.698Z",
+   "capturedAt": "2026-12-03T23:58:35.922Z",
    "error": null,
    "elements": {
     "before": 5,
@@ -21617,7 +21617,7 @@
    "name": "Create tearsheet",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:37.000Z",
+   "capturedAt": "2026-12-03T23:58:37.057Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -21654,7 +21654,7 @@
    "name": "Create tearsheet with step in error state",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:37.703Z",
+   "capturedAt": "2026-12-03T23:58:37.116Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -21691,7 +21691,7 @@
    "name": "Create tearsheet with intro step",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:38.875Z",
+   "capturedAt": "2026-12-03T23:58:38.346Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -21728,7 +21728,7 @@
    "name": "Default",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:40.221Z",
+   "capturedAt": "2026-12-03T23:58:38.716Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -21765,7 +21765,7 @@
    "name": "With Form Validation",
    "component": "Create flows",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:40.511Z",
+   "capturedAt": "2026-12-03T23:58:39.342Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -21802,16 +21802,16 @@
    "name": "Date Time Format",
    "component": "Date Time Format",
    "match": "name",
-   "capturedAt": "2026-12-03T11:31:20.975Z",
+   "capturedAt": "2026-12-03T23:58:39.825Z",
    "error": null,
    "elements": {
     "before": 81,
     "v12": 82
    },
    "pixel": {
-    "diffPixels": 1850,
+    "diffPixels": 1898,
     "totalPixels": 739840,
-    "ratio": 0.0025,
+    "ratio": 0.00257,
     "size": {
      "before": [
       1280,
@@ -21839,7 +21839,7 @@
    "name": "Batch deletion",
    "component": "Delete and remove",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:41.112Z",
+   "capturedAt": "2026-12-03T23:58:40.663Z",
    "error": null,
    "elements": {
     "before": 39,
@@ -21876,7 +21876,7 @@
    "name": "High impact deletion",
    "component": "Delete and remove",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:41.644Z",
+   "capturedAt": "2026-12-03T23:58:41.357Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -21913,7 +21913,7 @@
    "name": "Deletion with connected items",
    "component": "Delete and remove",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:42.475Z",
+   "capturedAt": "2026-12-03T23:58:41.736Z",
    "error": null,
    "elements": {
     "before": 42,
@@ -21950,7 +21950,7 @@
    "name": "Low impact deletion",
    "component": "Delete and remove",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:44.046Z",
+   "capturedAt": "2026-12-03T23:58:42.654Z",
    "error": null,
    "elements": {
     "before": 2,
@@ -21987,7 +21987,7 @@
    "name": "Medium impact deletion",
    "component": "Delete and remove",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:44.395Z",
+   "capturedAt": "2026-12-03T23:58:42.719Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -22024,7 +22024,7 @@
    "name": "Standard",
    "component": "ExportModal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:44.919Z",
+   "capturedAt": "2026-12-03T23:58:44.315Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -22061,7 +22061,7 @@
    "name": "With extension validation",
    "component": "ExportModal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:45.433Z",
+   "capturedAt": "2026-12-03T23:58:44.655Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -22098,7 +22098,7 @@
    "name": "With preformatted extensions",
    "component": "ExportModal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:46.369Z",
+   "capturedAt": "2026-12-03T23:58:45.235Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -22135,7 +22135,7 @@
    "name": "Custom edit",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:47.627Z",
+   "capturedAt": "2026-12-03T23:58:46.071Z",
    "error": null,
    "elements": {
     "before": 50,
@@ -22172,7 +22172,7 @@
    "name": "Custom generate",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:48.274Z",
+   "capturedAt": "2026-12-03T23:58:46.346Z",
    "error": null,
    "elements": {
     "before": 49,
@@ -22209,7 +22209,7 @@
    "name": "Edit",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:48.584Z",
+   "capturedAt": "2026-12-03T23:58:47.906Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -22246,7 +22246,7 @@
    "name": "Edit with error",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:48.869Z",
+   "capturedAt": "2026-12-03T23:58:48.079Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -22283,7 +22283,7 @@
    "name": "Generate",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:49.661Z",
+   "capturedAt": "2026-12-03T23:58:48.591Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -22320,7 +22320,7 @@
    "name": "Generate with error",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:50.740Z",
+   "capturedAt": "2026-12-03T23:58:48.673Z",
    "error": null,
    "elements": {
     "before": 30,
@@ -22357,7 +22357,7 @@
    "name": "Instant generate",
    "component": "Generate an API Key",
    "match": "name",
-   "capturedAt": "2026-11-25T15:28:04.709Z",
+   "capturedAt": "2026-12-03T23:58:49.800Z",
    "error": null,
    "elements": {
     "before": 37,
@@ -22394,7 +22394,7 @@
    "name": "Default",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:52.146Z",
+   "capturedAt": "2026-12-03T23:58:50.221Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -22431,7 +22431,7 @@
    "name": "With disabled",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:52.294Z",
+   "capturedAt": "2026-12-03T23:58:51.253Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -22468,7 +22468,7 @@
    "name": "With media and pictogram",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:52.667Z",
+   "capturedAt": "2026-12-03T23:58:51.474Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -22505,7 +22505,7 @@
    "name": "With media and sequence",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:53.486Z",
+   "capturedAt": "2026-12-03T23:58:52.082Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -22542,7 +22542,7 @@
    "name": "With sequence",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:54.615Z",
+   "capturedAt": "2026-12-03T23:58:52.496Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -22579,7 +22579,7 @@
    "name": "Auto",
    "component": "Saving",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:55.185Z",
+   "capturedAt": "2026-12-03T23:58:52.965Z",
    "error": null,
    "elements": {
     "before": 6,
@@ -22616,7 +22616,7 @@
    "name": "Manual",
    "component": "Saving",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:55.881Z",
+   "capturedAt": "2026-12-03T23:58:53.862Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -22653,7 +22653,7 @@
    "name": "Default",
    "component": "Web Terminal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:56.040Z",
+   "capturedAt": "2026-12-03T23:58:54.563Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -22690,7 +22690,7 @@
    "name": "With actions",
    "component": "Web Terminal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:56.929Z",
+   "capturedAt": "2026-12-03T23:58:55.199Z",
    "error": null,
    "elements": {
     "before": 29,
@@ -22727,7 +22727,7 @@
    "name": "With documentation links",
    "component": "Web Terminal",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:57.196Z",
+   "capturedAt": "2026-12-03T23:58:55.546Z",
    "error": null,
    "elements": {
     "before": 27,
@@ -22764,7 +22764,7 @@
    "name": "Collapsible",
    "component": "Onboarding",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:58.782Z",
+   "capturedAt": "2026-12-03T23:58:55.961Z",
    "error": null,
    "elements": {
     "before": 64,
@@ -22801,7 +22801,7 @@
    "name": "Many Insights",
    "component": "Onboarding",
    "match": "name",
-   "capturedAt": "2026-11-20T04:18:59.111Z",
+   "capturedAt": "2026-12-03T23:58:56.467Z",
    "error": null,
    "elements": {
     "before": 64,
@@ -22838,7 +22838,7 @@
    "name": "Draggable Custom Div",
    "component": "makeDraggable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:18:59.316Z",
+   "capturedAt": "2026-12-03T23:58:57.753Z",
    "error": null,
    "elements": {
     "before": 1,
@@ -22875,7 +22875,7 @@
    "name": "Draggable Popover",
    "component": "makeDraggable",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:19:00.451Z",
+   "capturedAt": "2026-12-03T23:58:58.574Z",
    "error": null,
    "elements": {
     "before": 9,
@@ -22912,7 +22912,7 @@
    "name": "With expand",
    "component": "TruncatedText",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:19:00.971Z",
+   "capturedAt": "2026-12-03T23:58:59.378Z",
    "error": null,
    "elements": {
     "before": 3,
@@ -22949,7 +22949,7 @@
    "name": "With tooltip",
    "component": "TruncatedText",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:19:01.221Z",
+   "capturedAt": "2026-12-03T23:58:59.791Z",
    "error": null,
    "elements": {
     "before": 9,

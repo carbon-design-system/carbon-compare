@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:26:40.692Z",
+ "generatedAt": "2026-12-03T23:59:05.673Z",
  "counts": {
   "components": 119,
   "unchanged": 31,
@@ -17820,7 +17820,7 @@
    },
    "pixel": {
     "max": 0.00625,
-    "mean": 0.00379,
+    "mean": 0.00396,
     "storiesChanged": 4,
     "storiesCompared": 6
    },
@@ -17831,6 +17831,40 @@
      "baseId": "components-onboarding-interstitialscreen--modal-with-multiple-steps",
      "v11Id": null,
      "name": "Modal With Multiple Steps",
+     "title": "Components/InterstitialScreen",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 6402,
+      "totalPixels": 1024000,
+      "ratio": 0.00625,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "centered",
+     "changes": 25
+    },
+    {
+     "id": "components-interstitialscreen--with-asynchronous-action-callback",
+     "base": "ibmp",
+     "baseId": "components-onboarding-interstitialscreen--with-asynchronous-action-callback",
+     "v11Id": null,
+     "name": "With Asynchronous Action Callback",
      "title": "Components/InterstitialScreen",
      "captured": true,
      "error": null,
@@ -17906,40 +17940,6 @@
       "diffPixels": 5413,
       "totalPixels": 1024000,
       "ratio": 0.00529,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "centered",
-     "changes": 25
-    },
-    {
-     "id": "components-interstitialscreen--with-asynchronous-action-callback",
-     "base": "ibmp",
-     "baseId": "components-onboarding-interstitialscreen--with-asynchronous-action-callback",
-     "v11Id": null,
-     "name": "With Asynchronous Action Callback",
-     "title": "Components/InterstitialScreen",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 5328,
-      "totalPixels": 1024000,
-      "ratio": 0.0052,
       "size": {
        "before": [
         1280,
@@ -23947,7 +23947,7 @@
    },
    "pixel": {
     "max": 0.60122,
-    "mean": 0.21685,
+    "mean": 0.18975,
     "storiesChanged": 4,
     "storiesCompared": 4
    },
@@ -24030,9 +24030,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 43123,
+      "diffPixels": 7053,
       "totalPixels": 332788,
-      "ratio": 0.12958,
+      "ratio": 0.02119,
       "size": {
        "before": [
         1228,
@@ -28592,7 +28592,7 @@
    },
    "pixel": {
     "max": 0.10753,
-    "mean": 0.09386,
+    "mean": 0.09388,
     "storiesChanged": 8,
     "storiesCompared": 8
    },
@@ -28709,9 +28709,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 94295,
+      "diffPixels": 94421,
       "totalPixels": 1024000,
-      "ratio": 0.09208,
+      "ratio": 0.09221,
       "size": {
        "before": [
         1280,
@@ -32504,8 +32504,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00473,
-    "mean": 0.00109,
+    "max": 0.00417,
+    "mean": 0.00099,
     "storiesChanged": 2,
     "storiesCompared": 8
    },
@@ -32520,9 +32520,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 746,
+      "diffPixels": 658,
       "totalPixels": 157696,
-      "ratio": 0.00473,
+      "ratio": 0.00417,
       "size": {
        "before": [
         1232,
@@ -32554,9 +32554,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 486,
+      "diffPixels": 457,
       "totalPixels": 157696,
-      "ratio": 0.00308,
+      "ratio": 0.0029,
       "size": {
        "before": [
         1232,
@@ -46237,8 +46237,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.0025,
-    "mean": 0.0025,
+    "max": 0.00257,
+    "mean": 0.00257,
     "storiesChanged": 1,
     "storiesCompared": 1
    },
@@ -46253,9 +46253,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1850,
+      "diffPixels": 1898,
       "totalPixels": 739840,
-      "ratio": 0.0025,
+      "ratio": 0.00257,
       "size": {
        "before": [
         1280,
