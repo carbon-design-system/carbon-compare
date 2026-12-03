@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T20:29:55.561Z",
+ "generatedAt": "2026-12-03T11:31:29.379Z",
  "count": 621,
  "stories": [
   {
@@ -4375,7 +4375,7 @@
    "name": "Default",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:59.376Z",
+   "capturedAt": "2026-12-03T11:28:50.766Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4412,7 +4412,7 @@
    "name": "Range With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:32:59.941Z",
+   "capturedAt": "2026-12-03T11:28:51.077Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -4449,7 +4449,7 @@
    "name": "Range With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:00.637Z",
+   "capturedAt": "2026-12-03T11:28:51.716Z",
    "error": null,
    "elements": {
     "before": 201,
@@ -4560,7 +4560,7 @@
    "name": "Single With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:02.113Z",
+   "capturedAt": "2026-12-03T11:28:52.826Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4597,7 +4597,7 @@
    "name": "Single With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:02.476Z",
+   "capturedAt": "2026-12-03T11:28:53.243Z",
    "error": null,
    "elements": {
     "before": 186,
@@ -4671,7 +4671,7 @@
    "name": "With AI Label",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:04.780Z",
+   "capturedAt": "2026-12-03T11:28:55.222Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -5633,7 +5633,7 @@
    "name": "Range With Calendar",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:23.590Z",
+   "capturedAt": "2026-12-03T11:29:10.856Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -5707,7 +5707,7 @@
    "name": "Single",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:24.285Z",
+   "capturedAt": "2026-12-03T11:29:11.398Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -5929,7 +5929,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:30.845Z",
+   "capturedAt": "2026-12-03T11:29:15.735Z",
    "error": null,
    "elements": {
     "before": 251,
@@ -6817,7 +6817,7 @@
    "name": "Default",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:42.855Z",
+   "capturedAt": "2026-12-03T11:29:24.616Z",
    "error": null,
    "elements": {
     "before": 252,
@@ -6854,7 +6854,7 @@
    "name": "With AI Label",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-02T14:33:45.939Z",
+   "capturedAt": "2026-12-03T11:29:26.362Z",
    "error": null,
    "elements": {
     "before": 750,
@@ -6891,16 +6891,16 @@
    "name": "Default",
    "component": "FormGroup",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:12:45.077Z",
+   "capturedAt": "2026-12-03T11:29:22.565Z",
    "error": null,
    "elements": {
     "before": 39,
-    "v12": 39
+    "v12": 25
    },
    "pixel": {
-    "diffPixels": 430,
+    "diffPixels": 8721,
     "totalPixels": 161136,
-    "ratio": 0.00267,
+    "ratio": 0.05412,
     "size": {
      "before": [
       432,
@@ -9777,7 +9777,7 @@
    "name": "Compact",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:44.489Z",
+   "capturedAt": "2026-12-03T11:29:48.530Z",
    "error": null,
    "elements": {
     "before": 177,
@@ -9999,7 +9999,7 @@
    "name": "Default",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:50.485Z",
+   "capturedAt": "2026-12-03T11:29:50.805Z",
    "error": null,
    "elements": {
     "before": 198,
@@ -10036,7 +10036,7 @@
    "name": "Tab Bar With Tabs And Tags",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:50.747Z",
+   "capturedAt": "2026-12-03T11:29:51.155Z",
    "error": null,
    "elements": {
     "before": 235,
@@ -10073,7 +10073,7 @@
    "name": "With Disabled Sticky Tab Bar",
    "component": "PageHeader",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:13:50.752Z",
+   "capturedAt": "2026-12-03T11:29:51.313Z",
    "error": null,
    "elements": {
     "before": 198,
@@ -17917,16 +17917,16 @@
    "name": "With Header Actions",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-11-20T04:16:29.251Z",
+   "capturedAt": "2026-12-03T11:30:45.363Z",
    "error": null,
    "elements": {
     "before": 249,
     "v12": 249
    },
    "pixel": {
-    "diffPixels": 405,
+    "diffPixels": 106,
     "totalPixels": 552864,
-    "ratio": 0.00073,
+    "ratio": 0.00019,
     "size": {
      "before": [
       1248,
@@ -20396,16 +20396,16 @@
    "name": "User Avatars With Overflow Count",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:41:33.972Z",
+   "capturedAt": "2026-12-03T11:31:03.935Z",
    "error": null,
    "elements": {
     "before": 115,
     "v12": 113
    },
    "pixel": {
-    "diffPixels": 492,
+    "diffPixels": 486,
     "totalPixels": 157696,
-    "ratio": 0.00312,
+    "ratio": 0.00308,
     "size": {
      "before": [
       1232,
@@ -20433,16 +20433,16 @@
    "name": "User Avatars With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-01T12:41:34.279Z",
+   "capturedAt": "2026-12-03T11:31:04.092Z",
    "error": null,
    "elements": {
     "before": 161,
     "v12": 159
    },
    "pixel": {
-    "diffPixels": 775,
+    "diffPixels": 746,
     "totalPixels": 157696,
-    "ratio": 0.00491,
+    "ratio": 0.00473,
     "size": {
      "before": [
       1232,
@@ -21802,7 +21802,7 @@
    "name": "Date Time Format",
    "component": "Date Time Format",
    "match": "name",
-   "capturedAt": "2026-12-01T12:41:52.576Z",
+   "capturedAt": "2026-12-03T11:31:20.975Z",
    "error": null,
    "elements": {
     "before": 81,

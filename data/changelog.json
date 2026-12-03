@@ -1,18 +1,22 @@
 {
- "generatedAt": "2026-12-02T20:29:58.101Z",
+ "generatedAt": "2026-12-03T11:31:31.196Z",
  "counts": {
-  "components": 118,
+  "components": 119,
   "unchanged": 31,
   "new": 4,
   "changed": 38,
-  "migrated": 26,
+  "migrated": 27,
   "inherited": 15,
   "removed": 4,
   "storiesCompared": 621,
-  "changes": 1385
+  "changes": 1407
  },
  "tokens": {
   "added": [
+   {
+    "token": "--cds--side-panel__next--header-end-space",
+    "v12": "calc(2.5rem + 1rem)"
+   },
    {
     "token": "--cds-button-radius",
     "v12": "0px"
@@ -16545,13 +16549,18 @@
    "status": "inherited",
    "inheritsFrom": [
     "Button",
-    "TextInput"
+    "Checkbox",
+    "FormLabel",
+    "RadioButton",
+    "TextInput",
+    "Theme",
+    "preview__Layout"
    ],
    "base": "v11",
    "migratedFrom": null,
    "pixel": {
-    "max": 0.00267,
-    "mean": 0.00267,
+    "max": 0.05412,
+    "mean": 0.05412,
     "storiesChanged": 1,
     "storiesCompared": 1
    },
@@ -16566,9 +16575,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 430,
+      "diffPixels": 8721,
       "totalPixels": 161136,
-      "ratio": 0.00267,
+      "ratio": 0.05412,
       "size": {
        "before": [
         432,
@@ -16588,100 +16597,136 @@
       "height": 373
      },
      "baseLayout": "padded",
-     "changes": 11
+     "changes": 53
     }
    ],
    "notes": [],
    "changes": [
     {
      "type": "Visual",
-     "element": ".cds--text-input",
+     "element": ".cds--checkbox-wrapper.cds--form-item",
      "variants": [
-      "cds--text-input"
+      "cds--checkbox-wrapper cds--form-item"
      ],
-     "prop": "background-color",
-     "from": "#f4f4f4",
-     "to": "transparent",
+     "prop": "margin",
+     "from": "0px",
+     "to": "0px 0px 6px",
      "note": null,
-     "fromToken": {
-      "token": "$field"
-     },
-     "toToken": {
-      "token": "$field"
-     },
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--text-input",
-     "variants": [
-      "cds--text-input"
-     ],
-     "prop": "background-image",
-     "from": "none",
-     "to": "linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%)",
-     "note": "now drawn with gradients",
      "fromToken": null,
-     "toToken": {
-      "token": "$field"
-     },
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--text-input",
-     "variants": [
-      "cds--text-input"
-     ],
-     "prop": "border-bottom",
-     "from": "1px solid #8d8d8d",
-     "to": "1px solid transparent",
-     "note": null,
-     "fromToken": {
-      "token": "$border-strong"
-     },
      "toToken": null,
      "stories": [
       "components-formgroup--default"
      ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Checkbox"
+     ],
+     "text": "FormGroup · .cds--checkbox-wrapper.cds--form-item · margin 0px → 0px 0px 6px (inherited from Checkbox)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--stack-scale-3.cds--stack-vertical",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "preview__Layout"
+     ],
+     "text": "FormGroup · .cds--stack-scale-3.cds--stack-vertical element added (inherited from preview__Layout)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--checkbox",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "Checkbox"
+     ],
+     "text": "FormGroup · .cds--checkbox element added (inherited from Checkbox)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--checkbox-label",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 9,
+     "inherited": true,
+     "sources": [
+      "Checkbox"
+     ],
+     "text": "FormGroup · .cds--checkbox-label element added (inherited from Checkbox)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--checkbox-label-text",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "Checkbox"
+     ],
+     "text": "FormGroup · .cds--checkbox-label-text element added (inherited from Checkbox)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--checkbox-wrapper.cds--form-item",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "components-formgroup--default"
+     ],
      "elements": 2,
      "inherited": true,
      "sources": [
-      "TextInput"
+      "Checkbox"
      ],
-     "text": "FormGroup · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput)"
+     "text": "FormGroup · .cds--checkbox-wrapper.cds--form-item element added (inherited from Checkbox)"
     },
     {
-     "type": "Visual",
-     "element": ".cds--text-input",
-     "variants": [
-      "cds--text-input"
+     "type": "Structure",
+     "element": ".cds--stack-scale-7.cds--stack-vertical",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
      ],
-     "prop": "border-radius",
-     "from": "0px",
-     "to": "4px",
-     "note": null,
-     "fromToken": null,
-     "toToken": {
-      "token": "$border-radius-04",
-      "sass": true
-     },
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Theme",
+      "preview__Layout"
+     ],
+     "text": "FormGroup · .cds--stack-scale-7.cds--stack-vertical element removed (inherited from Theme, preview__Layout)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--form-item.cds--text-input-wrapper",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
      "stories": [
       "components-formgroup--default"
      ],
@@ -16690,24 +16735,206 @@
      "sources": [
       "TextInput"
      ],
-     "text": "FormGroup · .cds--text-input · border-radius 0px → 4px (inherited from TextInput)"
+     "text": "FormGroup · .cds--form-item.cds--text-input-wrapper element removed (inherited from TextInput)"
     },
     {
-     "type": "Visual",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--primary"
+     "type": "Structure",
+     "element": ".cds--text-input__label-wrapper",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
      ],
-     "prop": "border-radius",
-     "from": "0px",
-     "to": "999999px",
-     "note": "pill",
-     "fromToken": {
-      "token": "$button-radius-ss/se/ee/es"
-     },
-     "toToken": {
-      "token": "$button-radius-ss/se/ee/es"
-     },
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "FormGroup · .cds--text-input__label-wrapper element removed (inherited from TextInput)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--label",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "FormLabel"
+     ],
+     "text": "FormGroup · .cds--label element removed (inherited from FormLabel)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--text-input__field-outer-wrapper",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "FormGroup · .cds--text-input__field-outer-wrapper element removed (inherited from TextInput)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--text-input__field-wrapper",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "FormGroup · .cds--text-input__field-wrapper element removed (inherited from TextInput)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--text-input",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "FormGroup · .cds--text-input element removed (inherited from TextInput)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--text-input__counter-alert",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "FormGroup · .cds--text-input__counter-alert element removed (inherited from TextInput)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button-group.cds--radio-button-group--label-right",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button-group.cds--radio-button-group--label-right element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button-wrapper",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button-wrapper element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button__label",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button__label element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button__appearance",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 4,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button__appearance element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--radio-button__label-text",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "components-formgroup--default"
+     ],
+     "elements": 3,
+     "inherited": true,
+     "sources": [
+      "RadioButton"
+     ],
+     "text": "FormGroup · .cds--radio-button__label-text element removed (inherited from RadioButton)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--btn.cds--btn--primary",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
      "stories": [
       "components-formgroup--default"
      ],
@@ -16716,29 +16943,7 @@
      "sources": [
       "Button"
      ],
-     "text": "FormGroup · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--text-input",
-     "variants": [
-      "cds--text-input"
-     ],
-     "prop": "border-top/right/left",
-     "from": "none",
-     "to": "1px solid transparent",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput)"
+     "text": "FormGroup · .cds--btn.cds--btn--primary element removed (inherited from Button)"
     }
    ]
   },
@@ -32299,8 +32504,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00491,
-    "mean": 0.00111,
+    "max": 0.00473,
+    "mean": 0.00109,
     "storiesChanged": 2,
     "storiesCompared": 8
    },
@@ -32315,9 +32520,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 775,
+      "diffPixels": 746,
       "totalPixels": 157696,
-      "ratio": 0.00491,
+      "ratio": 0.00473,
       "size": {
        "before": [
         1232,
@@ -32349,9 +32554,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 492,
+      "diffPixels": 486,
       "totalPixels": 157696,
-      "ratio": 0.00312,
+      "ratio": 0.00308,
       "size": {
        "before": [
         1232,
@@ -49055,7 +49260,7 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.01595,
-    "mean": 0.0027,
+    "mean": 0.00267,
     "storiesChanged": 5,
     "storiesCompared": 17
    },
@@ -49299,40 +49504,6 @@
      "changes": 10
     },
     {
-     "id": "preview-preview-card--with-header-actions",
-     "base": "v11",
-     "baseId": "preview-preview-card--with-header-actions",
-     "v11Id": "preview-preview-card--with-header-actions",
-     "name": "With Header Actions",
-     "title": "Preview/preview__Card",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 405,
-      "totalPixels": 552864,
-      "ratio": 0.00073,
-      "size": {
-       "before": [
-        1248,
-        443
-       ],
-       "v12": [
-        1248,
-        443
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 16,
-      "y": 16,
-      "width": 1248,
-      "height": 443
-     },
-     "baseLayout": "fullscreen",
-     "changes": 25
-    },
-    {
      "id": "preview-preview-card--with-horizontal-media",
      "base": "v11",
      "baseId": "preview-preview-card--with-horizontal-media",
@@ -49365,6 +49536,40 @@
      },
      "baseLayout": "fullscreen",
      "changes": 11
+    },
+    {
+     "id": "preview-preview-card--with-header-actions",
+     "base": "v11",
+     "baseId": "preview-preview-card--with-header-actions",
+     "v11Id": "preview-preview-card--with-header-actions",
+     "name": "With Header Actions",
+     "title": "Preview/preview__Card",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 106,
+      "totalPixels": 552864,
+      "ratio": 0.00019,
+      "size": {
+       "before": [
+        1248,
+        443
+       ],
+       "v12": [
+        1248,
+        443
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 16,
+      "y": 16,
+      "width": 1248,
+      "height": 443
+     },
+     "baseLayout": "fullscreen",
+     "changes": 22
     },
     {
      "id": "preview-preview-card--disabled",
@@ -49716,7 +49921,7 @@
       "preview-preview-card--with-icon",
       "preview-preview-card--with-title-media"
      ],
-     "elements": 27,
+     "elements": 26,
      "inherited": true,
      "sources": [
       "Button"
@@ -50055,28 +50260,6 @@
     },
     {
      "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--sm cds--btn--tertiary cds--layout--size-sm"
-     ],
-     "prop": "height",
-     "from": "0px",
-     "to": "32px",
-     "note": "+32px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "preview-preview-card--with-header-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "preview__Card · .cds--btn · height 0px → 32px (+32px) (inherited from Button)"
-    },
-    {
-     "type": "Layout",
      "element": ".cds--card",
      "variants": [
       "cds--card cds--card--productive"
@@ -50118,28 +50301,6 @@
       "GetStartedCard"
      ],
      "text": "preview__Card · .cds--card · height 462.98px → 460.98px (-2px) (inherited from GetStartedCard)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--sm cds--btn--tertiary cds--layout--size-sm"
-     ],
-     "prop": "width",
-     "from": "0px",
-     "to": "121.97px",
-     "note": "+121.97px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "preview-preview-card--with-header-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "preview__Card · .cds--btn · width 0px → 121.97px (+121.97px) (inherited from Button)"
     },
     {
      "type": "Structure",
@@ -51924,6 +52085,132 @@
       "OverflowMenu"
      ],
      "text": "preview__OverflowMenuV2 · .cds--btn.cds--overflow-menu · border-radius 0px → 999999px (pill) (inherited from OverflowMenu)"
+    }
+   ]
+  },
+  {
+   "id": "preview-sidepanel",
+   "name": "preview__SidePanel",
+   "section": "Preview",
+   "status": "migrated",
+   "inheritsFrom": [],
+   "base": "ibmp",
+   "migratedFrom": {
+    "ibmpTitles": [
+     "Components/SidePanel"
+    ],
+    "matched": 0,
+    "unmatched": 8
+   },
+   "pixel": null,
+   "stories": [],
+   "notes": [],
+   "changes": [
+    {
+     "type": "API",
+     "prop": "package",
+     "element": null,
+     "from": "@carbon/ibm-products",
+     "to": "@carbon/react",
+     "stories": [],
+     "note": "IBM Products Storybook: Components/SidePanel",
+     "text": "preview__SidePanel · package @carbon/ibm-products → @carbon/react"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "Default",
+     "stories": [
+      "preview-preview-sidepanel--default"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: Default (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "Slide In Variant",
+     "stories": [
+      "preview-preview-sidepanel--slide-in-variant"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: Slide In Variant (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "Static Title",
+     "stories": [
+      "preview-preview-sidepanel--static-title"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: Static Title (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "With AI Label",
+     "stories": [
+      "preview-preview-sidepanel--with-ai-label"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: With AI Label (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "With Icon Header",
+     "stories": [
+      "preview-preview-sidepanel--with-icon-header"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: With Icon Header (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "With Nav Bar",
+     "stories": [
+      "preview-preview-sidepanel--with-nav-bar"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: With Nav Bar (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "With Toolbar",
+     "stories": [
+      "preview-preview-sidepanel--with-toolbar"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: With Toolbar (no IBM Products equivalent)"
+    },
+    {
+     "type": "Story",
+     "prop": "story added",
+     "element": null,
+     "from": "—",
+     "to": "Without Title",
+     "stories": [
+      "preview-preview-sidepanel--without-title"
+     ],
+     "note": "no IBM Products equivalent",
+     "text": "preview__SidePanel · story added: Without Title (no IBM Products equivalent)"
     }
    ]
   },

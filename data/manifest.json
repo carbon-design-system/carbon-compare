@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T20:29:49.096Z",
+ "generatedAt": "2026-12-03T11:28:11.775Z",
  "counts": {
   "v11Stories": 530,
-  "v12Stories": 659,
+  "v12Stories": 667,
   "ibmpStories": 236,
   "matched": 521,
   "migrated": 100
@@ -6495,6 +6495,49 @@
    ]
   },
   {
+   "component": "preview__SidePanel",
+   "v12Title": "Preview/preview__SidePanel",
+   "ibmpTitles": [
+    "Components/SidePanel"
+   ],
+   "tagged": false,
+   "matched": 0,
+   "unmatched": [
+    {
+     "id": "preview-preview-sidepanel--default",
+     "name": "Default"
+    },
+    {
+     "id": "preview-preview-sidepanel--slide-in-variant",
+     "name": "Slide In Variant"
+    },
+    {
+     "id": "preview-preview-sidepanel--static-title",
+     "name": "Static Title"
+    },
+    {
+     "id": "preview-preview-sidepanel--with-ai-label",
+     "name": "With AI Label"
+    },
+    {
+     "id": "preview-preview-sidepanel--with-icon-header",
+     "name": "With Icon Header"
+    },
+    {
+     "id": "preview-preview-sidepanel--with-nav-bar",
+     "name": "With Nav Bar"
+    },
+    {
+     "id": "preview-preview-sidepanel--with-toolbar",
+     "name": "With Toolbar"
+    },
+    {
+     "id": "preview-preview-sidepanel--without-title",
+     "name": "Without Title"
+    }
+   ]
+  },
+  {
    "component": "Saving",
    "v12Title": "Examples/Saving",
    "ibmpTitles": [
@@ -6677,6 +6720,7 @@
    "Getting Started/Changelog",
    "Preview/Onboarding/preview__Guidebanner",
    "Preview/preview__BigNumber",
+   "Preview/preview__SidePanel",
    "Utilities/Resizer",
    "Utilities/ScrollGradient",
    "Utilities/TruncatedText",
@@ -6807,6 +6851,46 @@
     "id": "preview-preview-bignumber--default",
     "title": "Preview/preview__BigNumber",
     "name": "Default"
+   },
+   {
+    "id": "preview-preview-sidepanel--default",
+    "title": "Preview/preview__SidePanel",
+    "name": "Default"
+   },
+   {
+    "id": "preview-preview-sidepanel--slide-in-variant",
+    "title": "Preview/preview__SidePanel",
+    "name": "Slide In Variant"
+   },
+   {
+    "id": "preview-preview-sidepanel--static-title",
+    "title": "Preview/preview__SidePanel",
+    "name": "Static Title"
+   },
+   {
+    "id": "preview-preview-sidepanel--with-ai-label",
+    "title": "Preview/preview__SidePanel",
+    "name": "With AI Label"
+   },
+   {
+    "id": "preview-preview-sidepanel--with-icon-header",
+    "title": "Preview/preview__SidePanel",
+    "name": "With Icon Header"
+   },
+   {
+    "id": "preview-preview-sidepanel--with-nav-bar",
+    "title": "Preview/preview__SidePanel",
+    "name": "With Nav Bar"
+   },
+   {
+    "id": "preview-preview-sidepanel--with-toolbar",
+    "title": "Preview/preview__SidePanel",
+    "name": "With Toolbar"
+   },
+   {
+    "id": "preview-preview-sidepanel--without-title",
+    "title": "Preview/preview__SidePanel",
+    "name": "Without Title"
    },
    {
     "id": "examples-getstartedcard--with-ai-label-and-actions",

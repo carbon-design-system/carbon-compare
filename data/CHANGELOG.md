@@ -1,11 +1,12 @@
 # Carbon React V11 → V12 changelog
 
-Generated 2026-12-02T20:29:58.117Z from the live V11 and V12 Storybooks. Values are computed styles.
+Generated 2026-12-03T11:31:31.208Z from the live V11 and V12 Storybooks. Values are computed styles.
 
-Components: 31 unchanged · 4 new · 38 changed · 26 migrated · 15 inherited · 4 removed
+Components: 31 unchanged · 4 new · 38 changed · 27 migrated · 15 inherited · 4 removed
 
 ## Tokens
 
+- added `--cds--side-panel__next--header-end-space`: calc(2.5rem + 1rem)
 - added `--cds-button-radius`: 0px
 - added `--cds-button-radius-ee`: .5rem
 - added `--cds-button-radius-es`: .5rem
@@ -938,10 +939,8 @@ _Preview · max 1.6% pixels, 5/17 stories differ_
 - **Layout** preview__Card · .cds--card · height 348.36px → 346.36px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 354.36px → 352.36px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 281.48px → 279.48px (-2px) (inherited from GetStartedCard)
-- **Layout** preview__Card · .cds--btn · height 0px → 32px (+32px) (inherited from Button)
 - **Layout** preview__Card · .cds--card · height 340.47px → 338.47px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 462.98px → 460.98px (-2px) (inherited from GetStartedCard)
-- **Layout** preview__Card · .cds--btn · width 0px → 121.97px (+121.97px) (inherited from Button)
 - **Structure** preview__Card · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--right.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip) _(2 stories)_
 - **Structure** preview__Card · .cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip) _(2 stories)_
 
@@ -975,14 +974,29 @@ _Components · max 1.7% pixels, 2/2 stories differ_
 
 ### FormGroup
 
-_Components · max 0.3% pixels, 1/1 stories differ_
+_Components · max 5.4% pixels, 1/1 stories differ_
 
-- **Visual** FormGroup · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput)
-- **Visual** FormGroup · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput)
-- **Visual** FormGroup · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput)
-- **Visual** FormGroup · .cds--text-input · border-radius 0px → 4px (inherited from TextInput)
-- **Visual** FormGroup · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
-- **Visual** FormGroup · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput)
+- **Visual** FormGroup · .cds--checkbox-wrapper.cds--form-item · margin 0px → 0px 0px 6px (inherited from Checkbox)
+- **Structure** FormGroup · .cds--stack-scale-3.cds--stack-vertical element added (inherited from preview__Layout)
+- **Structure** FormGroup · .cds--checkbox element added (inherited from Checkbox)
+- **Structure** FormGroup · .cds--checkbox-label element added (inherited from Checkbox)
+- **Structure** FormGroup · .cds--checkbox-label-text element added (inherited from Checkbox)
+- **Structure** FormGroup · .cds--checkbox-wrapper.cds--form-item element added (inherited from Checkbox)
+- **Structure** FormGroup · .cds--stack-scale-7.cds--stack-vertical element removed (inherited from Theme, preview__Layout)
+- **Structure** FormGroup · .cds--form-item.cds--text-input-wrapper element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--text-input__label-wrapper element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--label element removed (inherited from FormLabel)
+- **Structure** FormGroup · .cds--text-input__field-outer-wrapper element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--text-input__field-wrapper element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--text-input element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--text-input__counter-alert element removed (inherited from TextInput)
+- **Structure** FormGroup · .cds--radio-button-group.cds--radio-button-group--label-right element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--radio-button-wrapper element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--radio-button element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--radio-button__label element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--radio-button__appearance element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--radio-button__label-text element removed (inherited from RadioButton)
+- **Structure** FormGroup · .cds--btn.cds--btn--primary element removed (inherited from Button)
 
 ### FormLabel
 
@@ -1104,7 +1118,7 @@ _Preview · max 0.2% pixels, 1/4 stories differ_
 - **Visual** preview_Text · .cds--autoalign.cds--dropdown.cds--list-box · border-radius 0px → 4px (inherited from Dropdown)
 - **Visual** preview_Text · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
 
-## Migrated (26)
+## Migrated (27)
 
 ### ConditionBuilder
 
@@ -1737,6 +1751,20 @@ _Preview_
 
 - **API** preview__BigNumber · package @carbon/ibm-products → @carbon/react
 - **Story** preview__BigNumber · story added: Default (no IBM Products equivalent)
+
+### preview__SidePanel
+
+_Preview_
+
+- **API** preview__SidePanel · package @carbon/ibm-products → @carbon/react
+- **Story** preview__SidePanel · story added: Default (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: Slide In Variant (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: Static Title (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: With AI Label (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: With Icon Header (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: With Nav Bar (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: With Toolbar (no IBM Products equivalent)
+- **Story** preview__SidePanel · story added: Without Title (no IBM Products equivalent)
 
 ### makeDraggable
 
