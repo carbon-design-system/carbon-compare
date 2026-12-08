@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T00:41:42.257Z",
+ "generatedAt": "2026-12-08T00:41:03.853Z",
  "counts": {
   "v11Stories": 530,
-  "v12Stories": 667,
+  "v12Stories": 674,
   "ibmpStories": 236,
   "matched": 521,
-  "migrated": 100
+  "migrated": 101
  },
  "matched": [
   {
@@ -5962,6 +5962,16 @@
   },
   {
    "base": "ibmp",
+   "baseId": "patterns-prebuilt-patterns-empty-states-emptystate--default",
+   "v12": "examples-emptystate--default",
+   "title": "Examples/EmptyState",
+   "name": "Default",
+   "component": "EmptyState",
+   "match": "name",
+   "ibmpTitle": "Patterns/Prebuilt patterns/Empty states/EmptyState"
+  },
+  {
+   "base": "ibmp",
    "baseId": "patterns-export-modal--standard",
    "v12": "examples-exportmodal--standard",
    "title": "Examples/ExportModal",
@@ -6341,6 +6351,41 @@
    "tagged": false,
    "matched": 4,
    "unmatched": []
+  },
+  {
+   "component": "EmptyState",
+   "v12Title": "Examples/EmptyState",
+   "ibmpTitles": [
+    "Patterns/Prebuilt patterns/Empty states/EmptyState"
+   ],
+   "tagged": false,
+   "matched": 1,
+   "unmatched": [
+    {
+     "id": "examples-emptystate--error-empty-state",
+     "name": "Error empty state"
+    },
+    {
+     "id": "examples-emptystate--no-data-empty-state",
+     "name": "No data empty state"
+    },
+    {
+     "id": "examples-emptystate--no-tags-empty-state",
+     "name": "No tags empty state"
+    },
+    {
+     "id": "examples-emptystate--not-found-empty-state",
+     "name": "Not found empty state"
+    },
+    {
+     "id": "examples-emptystate--notifications-empty-state",
+     "name": "Notifications empty state"
+    },
+    {
+     "id": "examples-emptystate--unauthorized-empty-state",
+     "name": "Unauthorized empty state"
+    }
+   ]
   },
   {
    "component": "ExportModal",
@@ -6891,6 +6936,36 @@
     "id": "preview-preview-sidepanel--without-title",
     "title": "Preview/preview__SidePanel",
     "name": "Without Title"
+   },
+   {
+    "id": "examples-emptystate--error-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "Error empty state"
+   },
+   {
+    "id": "examples-emptystate--no-data-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "No data empty state"
+   },
+   {
+    "id": "examples-emptystate--no-tags-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "No tags empty state"
+   },
+   {
+    "id": "examples-emptystate--not-found-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "Not found empty state"
+   },
+   {
+    "id": "examples-emptystate--notifications-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "Notifications empty state"
+   },
+   {
+    "id": "examples-emptystate--unauthorized-empty-state",
+    "title": "Examples/EmptyState",
+    "name": "Unauthorized empty state"
    },
    {
     "id": "examples-getstartedcard--with-ai-label-and-actions",

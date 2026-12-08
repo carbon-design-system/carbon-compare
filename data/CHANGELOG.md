@@ -1,17 +1,21 @@
 # Carbon React V11 → V12 changelog
 
-Generated 2026-12-05T00:41:50.202Z from the live V11 and V12 Storybooks. Values are computed styles.
+Generated 2026-12-08T00:46:53.246Z from the live V11 and V12 Storybooks. Values are computed styles.
 
-Components: 31 unchanged · 4 new · 38 changed · 27 migrated · 15 inherited · 4 removed
+Components: 16 inherited · 4 new · 28 unchanged · 40 changed · 27 migrated · 4 removed
 
 ## Tokens
 
 - added `--cds--side-panel__next--header-end-space`: calc(2.5rem + 1rem)
+- added `--cds-button-icon-align-self`: flex-start
+- added `--cds-button-justify-content`: space-between
+- added `--cds-button-padding-inline`: calc(1rem - .0625rem)
 - added `--cds-button-radius`: 0px
 - added `--cds-button-radius-ee`: .5rem
 - added `--cds-button-radius-es`: .5rem
 - added `--cds-button-radius-se`: 0px
 - added `--cds-button-radius-ss`: 999999px
+- added `--cds-button-text-align`: start
 - changed `--cds-popover-border-radius`: 2px → .25rem
 
 ## Release notes (V12 Storybook: Getting Started/Changelog)
@@ -20,7 +24,7 @@ Components: 31 unchanged · 4 new · 38 changed · 27 migrated · 15 inherited �
 - **August 5, 2026**: A new preview DatePicker has been added to @carbon/react as preview__DatePicker. It is built on the Temporal API and a framework-agnostic state machine shared with @carbon/web-components, replacing the Flatpickr-based implementation. Stories and documentation can be found in the Components/Preview/preview__DatePicker section of Storybook.
 - **July 22, 2026**: Initial motion API has been added to @carbon/motion and @carbon/react packages. Stories along with documentation in the Overview page can be viewed in the Elements/Motion section of Storybook. The initial work covers definition of "surfaces" which are different motion animations we want to standardize (currently examples!) and new React wrapper components that implement the Motion library under the hood. There is an option to also utilize native CSS for the "reveal" surfaces.
 
-## Changed (38)
+## Changed (40)
 
 ### Breadcrumb
 
@@ -44,14 +48,25 @@ _Components · max 5.8% pixels, 3/5 stories differ_
 
 ### Button
 
-_Components · max 6.6% pixels, 7/25 stories differ_
+_Components · max 17.5% pixels, 10/25 stories differ_
 
+- **Visual** Button · .cds--btn · padding 14px 63px 14px 15px → 14px 15px _(13 stories)_
 - **Visual** Button · .cds--btn · border-radius 0px → 999999px (pill) _(9 stories)_
+- **Visual** Button · .cds--btn · padding 14px 63px 14px 15px → 14px 23px _(6 stories)_
+- **Visual** Button · .cds--btn · padding 14px 15px → 14px 23px _(3 stories)_
 - **Visual** Button · .cds--btn.cds--skeleton · border-radius 0px → 999999px (pill)
+- **Layout** Button · .cds--btn · width 123.97px → 91.97px (-32px) _(6 stories)_
+- **Layout** Button · .cds--btn · width 75.97px → 91.97px (+16px) _(3 stories)_
+- **Layout** Button · .cds--btn · width 96.33px → 64.33px (-32px)
+- **Layout** Button · .cds--btn · width 106.48px → 74.48px (-32px)
+- **Layout** Button · .cds--btn · width 172.25px → 140.25px (-32px)
+- **Layout** Button · .cds--btn · width 132.13px → 100.13px (-32px)
+- **Layout** Button · .cds--btn · width 110.64px → 78.64px (-32px)
+- **Layout** Button · .cds--btn · width 111.64px → 79.64px (-32px)
 
 ### ComboBox
 
-_Components · max 1.6% pixels, 7/8 stories differ_
+_Components · max 4.5% pixels, 7/8 stories differ_
 
 - **Visual** ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-color #f4f4f4 → transparent _(8 stories)_
 - **Visual** ComboBox · .cds--text-input · border-radius 0px → 4px (inherited from TextInput) _(8 stories)_
@@ -65,8 +80,13 @@ _Components · max 1.6% pixels, 7/8 stories differ_
 - **Visual** ComboBox · .cds--autoalign.cds--combo-box.cds--list-box · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients)
 - **Visual** ComboBox · .cds--text-input · border-bottom 1px solid transparent → none
 - **Visual** ComboBox · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** ComboBox · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
 - **Layout** ComboBox · .cds--text-input · height 40px → 38px (-2px) (inherited from TextInput) _(8 stories)_
 - **Layout** ComboBox · .cds--text-input · width 300px → 298px (-2px) (inherited from TextInput) _(6 stories)_
+- **Layout** ComboBox · .cds--btn · width 113.81px → 81.81px (-32px) (inherited from Button)
+- **Layout** ComboBox · .cds--btn · width 125.97px → 93.97px (-32px) (inherited from Button)
+- **Layout** ComboBox · .cds--btn · width 153.92px → 121.92px (-32px) (inherited from Button)
+- **Layout** ComboBox · .cds--btn · width 154.77px → 122.77px (-32px) (inherited from Button)
 - **Layout** ComboBox · .cds--text-input · width 1196px → 1194px (-2px) (inherited from TextInput)
 - **Layout** ComboBox · .cds--text-input · width 400px → 398px (-2px) (inherited from TextInput)
 - **Story** ComboBox · story graduated from Feature Flag: components-combobox--floating-styles
@@ -74,13 +94,16 @@ _Components · max 1.6% pixels, 7/8 stories differ_
 
 ### ComboButton
 
-_Components · max 7.9% pixels, 5/5 stories differ_
+_Components · max 12.6% pixels, 5/5 stories differ_
 
 - **Visual** ComboButton · .cds--btn · border-radius 0px → 999999px 0px 0px 999999px (pill) (inherited from Button) _(5 stories)_
 - **Visual** ComboButton · .cds--btn.cds--combo-button__trigger · border-radius 0px → 0px 999999px 999999px 0px _(4 stories)_
+- **Visual** ComboButton · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(4 stories)_
 - **Visual** ComboButton · .cds--btn · display inline-flex → block
-- **Visual** ComboButton · .cds--btn · padding 0px → 14px 63px 14px 15px (inherited from Button)
-- **Layout** ComboButton · .cds--btn · width 48px → 172.25px (+124.25px) (inherited from Button)
+- **Visual** ComboButton · .cds--btn · padding 0px → 14px 23px (inherited from Button)
+- **Layout** ComboButton · .cds--btn · width 172.25px → 140.25px (-32px) (inherited from Button) _(3 stories)_
+- **Layout** ComboButton · .cds--btn · width 48px → 140.25px (+92.25px) (inherited from Button)
+- **Layout** ComboButton · .cds--btn · width 155.77px → 123.77px (-32px) (inherited from Button)
 - **Structure** ComboButton · .cds--combo-button__container.cds--combo-button__container--lg element added
 - **Structure** ComboButton · .cds--combo-button__primary-action element added
 - **Structure** ComboButton · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip)
@@ -98,9 +121,10 @@ _Components · max 7.9% pixels, 5/5 stories differ_
 
 ### ComposedModal
 
-_Components · max 3.5% pixels, 10/10 stories differ_
+_Components · max 11.7% pixels, 10/10 stories differ_
 
 - **Visual** ComposedModal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(10 stories)_
+- **Visual** ComposedModal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(10 stories)_
 - **Visual** ComposedModal · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(8 stories)_
 - **Visual** ComposedModal · .cds--modal-header · margin 0px 0px 8px → 0px 0px 16px (inherited from Modal) _(8 stories)_
 - **Visual** ComposedModal · .cds--modal-header · padding 16px 48px 0px 16px → 16px 64px 0px 16px (inherited from Modal) _(8 stories)_
@@ -109,6 +133,7 @@ _Components · max 3.5% pixels, 10/10 stories differ_
 - **Visual** ComposedModal · .cds--modal-container · border-radius 0px → 8px (inherited from Modal) _(7 stories)_
 - **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 0px 7px _(7 stories)_
 - **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 7px (inherited from Button) _(7 stories)_
+- **Visual** ComposedModal · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px _(7 stories)_
 - **Visual** ComposedModal · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(6 stories)_
 - **Visual** ComposedModal · .cds--select-input · background-color #ffffff → transparent (inherited from Select) _(6 stories)_
 - **Visual** ComposedModal · .cds--text-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(6 stories)_
@@ -132,6 +157,7 @@ _Components · max 3.5% pixels, 10/10 stories differ_
 - **Visual** ComposedModal · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
 - **Visual** ComposedModal · .cds--autoalign.cds--list-box.cds--multi-select · border-top/right/left none → 1px solid transparent (inherited from MultiSelect)
 - **Visual** ComposedModal · .cds--dialog.cds--modal-container · margin 193.031px 256px → 189.031px 256px (inherited from Modal, preview__Dialog)
+- **Layout** ComposedModal · .cds--btn · width 239.38px → 207.38px (-32px) (inherited from Button) _(10 stories)_
 - **Layout** ComposedModal · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(8 stories)_
 - **Layout** ComposedModal · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(8 stories)_
 - **Layout** ComposedModal · .cds--modal-container · height 413.94px → 421.94px (+8px) (inherited from Modal) _(3 stories)_
@@ -160,7 +186,7 @@ _Components · max 0.4% pixels, 1/11 stories differ_
 
 ### DataTable
 
-_Components · max 1.6% pixels, 1/26 stories differ_
+_Components · max 2.0% pixels, 7/26 stories differ_
 
 - **Visual** DataTable · .cds--search-input · background-color #f4f4f4 → transparent (inherited from Search) _(8 stories)_
 - **Visual** DataTable · .cds--search-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Search) _(8 stories)_
@@ -170,14 +196,22 @@ _Components · max 1.6% pixels, 1/26 stories differ_
 - **Visual** DataTable · .cds--popover · line-height 0px → 16px (inherited from Popover) _(8 stories)_
 - **Visual** DataTable · .cds--autoalign.cds--icon-tooltip.cds--popover-container.cds--tooltip · line-height 0px → 16px (inherited from IconButton) _(8 stories)_
 - **Visual** DataTable · .cds--btn.cds--overflow-menu · padding 8px 0px → 0px (inherited from OverflowMenu) _(8 stories)_
+- **Visual** DataTable · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(6 stories)_
 - **Visual** DataTable · .cds--search-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from Search) _(5 stories)_
 - **Visual** DataTable · .cds--search-input · border-top/right/left none → 1px solid transparent (inherited from Search) _(5 stories)_
+- **Visual** DataTable · .cds--btn__icon · margin 1px 0px 0px 8px → 1.00004px 0px 1.00004px 8px (inherited from Button) _(2 stories)_
 - **Visual** DataTable · .cds--search-input · padding 0px 48px → 0px 8px 0px 48px _(2 stories)_
 - **Visual** DataTable · .cds--btn.cds--overflow-menu · border-radius 0px → 999999px (pill) (inherited from OverflowMenu)
 - **Visual** DataTable · .cds--tooltip-trigger__wrapper · line-height 0px → 18.0001px
 - **Visual** DataTable · .cds--popover · line-height 0px → 18.0001px
 - **Visual** DataTable · .cds--autoalign.cds--icon-tooltip.cds--popover-container.cds--tooltip · line-height 0px → 18.0001px (inherited from Popover, Tooltip)
 - **Visual** DataTable · .cds--search-input · padding 0px 32px → 0px 8px 0px 32px
+- **Visual** DataTable · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px
+- **Layout** DataTable · .cds--btn · width 176.25px → 144.25px (-32px) (inherited from Button) _(5 stories)_
+- **Layout** DataTable · .cds--search-input · width 971.75px → 1003.75px (+32px) (inherited from Search) _(2 stories)_
+- **Layout** DataTable · .cds--btn · width 136.13px → 104.13px (-32px) (inherited from Button)
+- **Layout** DataTable · .cds--search-input · width 987.75px → 1035.75px (+48px) (inherited from Search)
+- **Layout** DataTable · .cds--btn · width 176.25px → 128.25px (-48px) (inherited from Button)
 - **Layout** DataTable · .cds--table-column-menu · width 103.2px → 114.91px (+11.71px)
 - **Structure** DataTable · .cds--autoalign.cds--overflow-menu.cds--overflow-menu__container.cds--toolbar-action element added (inherited from OverflowMenu) _(8 stories)_
 - **Structure** DataTable · .cds--overflow-menu__wrapper element removed (inherited from OverflowMenu) _(8 stories)_
@@ -225,16 +259,19 @@ _Components · max 1.4% pixels, 5/9 stories differ_
 
 ### FileUploader
 
-_Components · max 1.2% pixels, 7/8 stories differ_
+_Components · max 4.5% pixels, 7/8 stories differ_
 
 - **Visual** FileUploader · .cds--btn.cds--file-uploader-button · border-radius 0px → 999999px (pill) _(3 stories)_
 - **Visual** FileUploader · .cds--file-browse-btn.cds--file__drop-container · border-radius 0px → 8px _(3 stories)_
+- **Visual** FileUploader · .cds--btn.cds--file-uploader-button · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px _(3 stories)_
 - **Visual** FileUploader · .cds--file__selected-file.cds--file__selected-file--md · border-radius 0px → 8px
 - **Visual** FileUploader · .cds--file-close · border-radius 0px → 999999px (pill)
 - **Visual** FileUploader · .cds--btn.cds--skeleton · border-radius 0px → 999999px (pill) (inherited from Button)
 - **Visual** FileUploader · .cds--file__selected-file.cds--file__selected-file--md · gap 8px 0px undefined undefined → 8px 8px undefined undefined
 - **Visual** FileUploader · .cds--file__state-container · gap normal normal undefined undefined → 8px 8px undefined undefined
 - **Visual** FileUploader · .cds--file__state-container · padding 0px 12px 0px 0px → 0px 8px 0px 0px
+- **Layout** FileUploader · .cds--btn.cds--file-uploader-button · width 147.77px → 107.77px (-40px) _(2 stories)_
+- **Layout** FileUploader · .cds--btn.cds--file-uploader-button · width 130.28px → 90.28px (-40px)
 - **Flag** FileUploader · feature flag enable-enhanced-file-uploader: off in V11 → opt-in
 
 ### Fluid Components
@@ -338,6 +375,8 @@ _Components · max 5.6% pixels, 28/36 stories differ_
 - **Visual** Fluid Components · .cds--list-box__wrapper.cds--list-box__wrapper--fluid.cds--list-box__wrapper--fluid--condensed.cds--multi-select__wrapper · border-radius 0px → 4px (inherited from Dropdown, MultiSelect)
 - **Visual** Fluid Components · .cds--list-box__wrapper.cds--list-box__wrapper--decorator.cds--list-box__wrapper--fluid.cds--multi-select__wrapper · border-radius 0px → 4px (inherited from Dropdown, MultiSelect)
 - **Visual** Fluid Components · .cds--select-input · border-top/left none → 1px solid transparent (inherited from Select)
+- **Visual** Fluid Components · .cds--btn.cds--file-uploader-button · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px (inherited from FileUploader)
+- **Visual** Fluid Components · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
 - **Layout** Fluid Components · .cds--text-input · height 64px → 62px (-2px) (inherited from TextInput) _(4 stories)_
 - **Layout** Fluid Components · .cds--list-box__field · width 200px → 199px (-1px) (inherited from Dropdown) _(4 stories)_
 - **Layout** Fluid Components · .cds--list-box__field::before · width 200px → 199px (-1px) (inherited from Dropdown) _(4 stories)_
@@ -350,6 +389,8 @@ _Components · max 5.6% pixels, 28/36 stories differ_
 - **Layout** Fluid Components · .cds--number__control-btn · width 40px → 24px (-16px) (inherited from NumberInput) _(2 stories)_
 - **Layout** Fluid Components · .cds--date-picker-container · width 205.5px → 206.5px (+1px) (inherited from DatePicker)
 - **Layout** Fluid Components · .cds--date-picker__input.cds--date-picker__input--md · width 205.5px → 206.5px (+1px) (inherited from DatePicker)
+- **Layout** Fluid Components · .cds--btn.cds--file-uploader-button · width 137.45px → 97.45px (-40px) (inherited from Button, FileUploader)
+- **Layout** Fluid Components · .cds--btn · width 172.25px → 140.25px (-32px) (inherited from Button)
 - **Layout** Fluid Components · .cds--text-input · width 600px → 598px (-2px) (inherited from TextInput)
 - **Layout** Fluid Components · .cds--text-input · width 292px → 290px (-2px) (inherited from TextInput)
 - **Layout** Fluid Components · .cds--text-input · width 334.67px → 332.67px (-2px) (inherited from TextInput)
@@ -368,7 +409,7 @@ _Components · max 5.6% pixels, 28/36 stories differ_
 
 ### Form
 
-_Components · max 1.0% pixels, 2/2 stories differ_
+_Components · max 1.4% pixels, 2/2 stories differ_
 
 - **Visual** Form · .cds--search-input · background-color #f4f4f4 → transparent (inherited from Search) _(2 stories)_
 - **Visual** Form · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput) _(2 stories)_
@@ -413,6 +454,8 @@ _Components · max 1.0% pixels, 2/2 stories differ_
 - **Visual** Form · .cds--number__controls · gap normal normal undefined undefined → 4px 4px undefined undefined (inherited from NumberInput) _(2 stories)_
 - **Visual** Form · .cds--number__controls · margin 0px → 0px 8px 0px 0px (inherited from NumberInput) _(2 stories)_
 - **Visual** Form · .cds--search-input · padding 0px 40px → 0px 8px 0px 40px (inherited from Search) _(2 stories)_
+- **Visual** Form · .cds--btn.cds--file-uploader-button · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px (inherited from FileUploader) _(2 stories)_
+- **Visual** Form · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(2 stories)_
 - **Visual** Form · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput)
 - **Visual** Form · .cds--date-picker__input.cds--date-picker__input--md · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from DatePicker)
 - **Visual** Form · .cds--select-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Select)
@@ -444,6 +487,8 @@ _Components · max 1.0% pixels, 2/2 stories differ_
 - **Layout** Form · .cds--text-input · height 40px → 38px (-2px) (inherited from TextInput) _(2 stories)_
 - **Layout** Form · .cds--text-input · height 39px → 38px (-1px) (inherited from TextInput) _(2 stories)_
 - **Layout** Form · .cds--number__control-btn · width 40px → 24px (-16px) (inherited from NumberInput) _(2 stories)_
+- **Layout** Form · .cds--btn.cds--file-uploader-button · width 137.45px → 97.45px (-40px) (inherited from Button, FileUploader) _(2 stories)_
+- **Layout** Form · .cds--btn · width 172.25px → 140.25px (-32px) (inherited from Button) _(2 stories)_
 - **Layout** Form · .cds--text-input · width 292px → 290px (-2px) (inherited from TextInput) _(2 stories)_
 - **Layout** Form · .cds--text-input · width 600px → 598px (-2px) (inherited from TextInput) _(2 stories)_
 - **Structure** Form · .cds--number__rule-divider element removed (inherited from NumberInput)
@@ -463,16 +508,19 @@ _Components · max 0.3% pixels, 1/1 stories differ_
 
 ### MenuButton
 
-_Components · max 2.3% pixels, 8/8 stories differ_
+_Components · max 3.7% pixels, 8/8 stories differ_
 
 - **Visual** MenuButton · .cds--btn.cds--menu-button__trigger · border-radius 0px → 999999px (pill) _(8 stories)_
+- **Visual** MenuButton · .cds--btn__icon · margin 1px 0px 0px → 1.00004px 0px 1.00004px 16px (inherited from Button) _(8 stories)_
+- **Visual** MenuButton · .cds--btn.cds--menu-button__trigger · padding 14px 63px 14px 15px → 14px 23px _(8 stories)_
 - **Flag** MenuButton · feature flag enable-v12-dynamic-floating-styles: off in V11 → on by default in V12
 
 ### Modal
 
-_Components · max 4.5% pixels, 11/11 stories differ_
+_Components · max 14.2% pixels, 11/11 stories differ_
 
 - **Visual** Modal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(11 stories)_
+- **Visual** Modal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(11 stories)_
 - **Visual** Modal · .cds--modal-container · border-radius 0px → 8px _(7 stories)_
 - **Visual** Modal · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(7 stories)_
 - **Visual** Modal · .cds--modal-header · margin 0px 0px 8px → 0px 0px 16px _(7 stories)_
@@ -481,6 +529,7 @@ _Components · max 4.5% pixels, 11/11 stories differ_
 - **Visual** Modal · .cds--btn.cds--modal-close · padding 12px → 0px (inherited from Button) _(7 stories)_
 - **Visual** Modal · .cds--btn · border-radius 0px → 0px 0px 0px 7px _(6 stories)_
 - **Visual** Modal · .cds--btn · border-radius 0px → 0px 0px 7px (inherited from Button) _(6 stories)_
+- **Visual** Modal · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px _(6 stories)_
 - **Visual** Modal · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(3 stories)_
 - **Visual** Modal · .cds--select-input · background-color #ffffff → transparent (inherited from Select) _(3 stories)_
 - **Visual** Modal · .cds--text-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(3 stories)_
@@ -508,6 +557,7 @@ _Components · max 4.5% pixels, 11/11 stories differ_
 - **Visual** Modal · .cds--autoalign.cds--dropdown.cds--list-box · border-radius 0px → 4px (inherited from Dropdown)
 - **Visual** Modal · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip)
 - **Visual** Modal · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
+- **Layout** Modal · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button) _(11 stories)_
 - **Layout** Modal · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(7 stories)_
 - **Layout** Modal · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(7 stories)_
 - **Layout** Modal · .cds--text-input · height 40px → 38px (-2px) (inherited from TextInput) _(2 stories)_
@@ -519,11 +569,12 @@ _Components · max 4.5% pixels, 11/11 stories differ_
 - **Layout** Modal · .cds--modal-container · height 565.94px → 573.94px (+8px)
 - **Layout** Modal · .cds--modal-container · height 193.98px → 201.98px (+8px)
 - **Layout** Modal · .cds--layer-two.cds--modal-content.cds--modal-scroll-content · height 534.02px → 526.02px (-8px)
+- **Layout** Modal · .cds--btn · width 280.81px → 248.81px (-32px) (inherited from Button)
 - **Structure** Modal · .cds--popover-caret element removed (inherited from Popover)
 
 ### MultiSelect
 
-_Components · max 1.8% pixels, 10/14 stories differ_
+_Components · max 5.2% pixels, 10/14 stories differ_
 
 - **Visual** MultiSelect · .cds--autoalign.cds--list-box.cds--multi-select · background-color #f4f4f4 → transparent _(9 stories)_
 - **Visual** MultiSelect · .cds--autoalign.cds--list-box.cds--multi-select · border-radius 0px → 4px _(9 stories)_
@@ -545,9 +596,12 @@ _Components · max 1.8% pixels, 10/14 stories differ_
 - **Visual** MultiSelect · .cds--autoalign.cds--list-box.cds--multi-select · background-image linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%) → linear-gradient(0deg, #4589ff / 16% 0%, 15%, transparent 50%, transparent 100%), linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64% calc(100% - 4px), #4589ff 100%)
 - **Visual** MultiSelect · .cds--autoalign.cds--list-box.cds--multi-select · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients)
 - **Visual** MultiSelect · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** MultiSelect · .cds--btn · padding 14px 63px 14px 15px → 14px 15px (inherited from Button)
+- **Visual** MultiSelect · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
 - **Layout** MultiSelect · .cds--text-input · height 39px → 38px (-1px) (inherited from TextInput) _(5 stories)_
 - **Layout** MultiSelect · .cds--text-input · width 300px → 298px (-2px) (inherited from TextInput) _(4 stories)_
 - **Layout** MultiSelect · .cds--text-input · width 400px → 398px (-2px) (inherited from TextInput)
+- **Layout** MultiSelect · .cds--btn · width 221.69px → 189.69px (-32px) (inherited from Button)
 - **Flag** MultiSelect · feature flag enable-v12-dynamic-floating-styles: off in V11 → on by default in V12
 
 ### Notifications
@@ -596,19 +650,30 @@ _Components · max 60.1% pixels, 4/4 stories differ_
 - **Visual** Onboarding · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip) _(2 stories)_
 - **Visual** Onboarding · .cds--btn.cds--guidebanner__toggle-button · border-radius 0px → 999999px (pill) _(2 stories)_
 - **Visual** Onboarding · .cds--btn.cds--guidebanner__element-button · border-radius 0px → 999999px (pill) _(2 stories)_
+- **Visual** Onboarding · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px _(2 stories)_
+- **Visual** Onboarding · .cds--btn.cds--guidebanner__toggle-button · padding 9.99996px 15px → 9.99996px 19px _(2 stories)_
+- **Visual** Onboarding · .cds--btn.cds--guidebanner__element-button · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px _(2 stories)_
 - **Visual** Onboarding · .cds--guidebanner__navigation · border-top none → 1px solid #8a3ffc
 - **Visual** Onboarding · .cds--guidebanner__back-button.cds--guidebanner__back-button--disabled · display none → block
 - **Visual** Onboarding · .cds--guidebanner__next-button · display none → block
+- **Visual** Onboarding · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button)
 - **Visual** Onboarding · .cds--autoalign.cds--icon-tooltip.cds--popover-container.cds--tooltip · margin 0px → 0px 226px 0px 0px (inherited from Popover, Tooltip)
-- **Visual** Onboarding · .cds--guidebanner__back-button.cds--guidebanner__back-button--disabled · margin 0px 0px 0px auto → 0px 0px 0px 1071.55px
+- **Visual** Onboarding · .cds--guidebanner__back-button.cds--guidebanner__back-button--disabled · margin 0px 0px 0px auto → 0px 0px 0px 1063.55px
 - **Visual** Onboarding · .cds--guidebanner__element · margin 0px → 16px 0px 0px
+- **Visual** Onboarding · .cds--btn · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px
 - **Visual** Onboarding · .cds--guidebanner__element · padding 0px 0px 0px 52px → 0px 52px
+- **Visual** Onboarding · .cds--btn.cds--guidebanner__element-button · padding 9.99996px 15px → 9.99996px 19px
+- **Layout** Onboarding · .cds--btn · width 113.64px → 65.64px (-48px) (inherited from Button) _(2 stories)_
+- **Layout** Onboarding · .cds--btn.cds--guidebanner__element-button · width 138.13px → 98.13px (-40px) _(2 stories)_
 - **Layout** Onboarding · .cds--guidebanner.cds--guidebanner__collapsible · height 320.91px → 280.94px (-39.97px)
 - **Layout** Onboarding · .cds--btn · height 0px → 40px (+40px) (inherited from Button)
 - **Layout** Onboarding · .cds--guidebanner__navigation · height 40px → 41px (+1px)
 - **Layout** Onboarding · .cds--guidebanner.cds--guidebanner__collapsible · height 102px → 320.91px (+218.91px)
+- **Layout** Onboarding · .cds--btn · width 194.56px → 182.56px (-12px) (inherited from Button)
+- **Layout** Onboarding · .cds--btn.cds--guidebanner__toggle-button · width 94.45px → 102.45px (+8px)
 - **Layout** Onboarding · .cds--btn · width 0px → 40px (+40px) (inherited from Button)
-- **Layout** Onboarding · .cds--btn.cds--guidebanner__toggle-button · width 101.45px → 94.45px (-7px)
+- **Layout** Onboarding · .cds--btn.cds--guidebanner__toggle-button · width 101.45px → 102.45px (+1px)
+- **Layout** Onboarding · .cds--btn.cds--guidebanner__element-button · width 87.28px → 95.28px (+8px)
 - **Structure** Onboarding · .cds--layout element added _(2 stories)_
 - **Structure** Onboarding · .cds--guidebanner__carousel-elements-container element added _(2 stories)_
 - **Structure** Onboarding · .cds--guidebanner__carousel-elements element added _(2 stories)_
@@ -670,12 +735,15 @@ _Components · max 7.4% pixels, 1/6 stories differ_
 
 ### PageHeader
 
-_Components · max 0.1% pixels, 0/9 stories differ_
+_Components · max 0.4% pixels, 5/9 stories differ_
 
 - **Visual** PageHeader · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(8 stories)_
+- **Visual** PageHeader · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button) _(5 stories)_
+- **Visual** PageHeader · .cds--btn · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px _(5 stories)_
 - **Visual** PageHeader · .cds--tag · border-radius 16px → 4px (inherited from Tag) _(4 stories)_
 - **Visual** PageHeader · .cds--tooltip-trigger__wrapper · line-height 0px → 18.0001px _(2 stories)_
 - **Visual** PageHeader · .cds--popover · line-height 0px → 18.0001px _(2 stories)_
+- **Layout** PageHeader · .cds--btn · width 172.25px → 160.25px (-12px) (inherited from Button) _(5 stories)_
 - **Structure** PageHeader · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--left.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip) _(7 stories)_
 - **Structure** PageHeader · .cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip) _(7 stories)_
 - **Structure** PageHeader · .cds--autoalign.cds--overflow-menu__container element added (inherited from OverflowMenu) _(2 stories)_
@@ -780,32 +848,41 @@ _Components · max 7.0% pixels, 3/5 stories differ_
 
 ### Tag
 
-_Components · max 1.2% pixels, 6/6 stories differ_
+_Components · max 1.4% pixels, 6/6 stories differ_
 
 - **Visual** Tag · .cds--tag · border-radius 16px → 4px _(5 stories)_
 - **Visual** Tag · .cds--tag__close-icon · border-radius 50% → 4px _(2 stories)_
 - **Visual** Tag · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
 - **Visual** Tag · .cds--skeleton.cds--tag · border-radius 16px → 4px
+- **Visual** Tag · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Layout** Tag · .cds--btn · width 117.81px → 85.81px (-32px) (inherited from Button)
 
 ### Tearsheet
 
-_Components · max 0.8% pixels, 10/10 stories differ_
+_Components · max 5.0% pixels, 10/10 stories differ_
 
 - **Visual** Tearsheet · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(10 stories)_
 - **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · border-radius 0px → 8px _(10 stories)_
 - **Visual** Tearsheet · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(10 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__content__header-actions · margin -14px 0px 0px → 0px _(10 stories)_
+- **Visual** Tearsheet · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(10 stories)_
 - **Visual** Tearsheet · .cds--btn.cds--modal-close · padding 12px → 0px (inherited from Button) _(10 stories)_
 - **Visual** Tearsheet · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput) _(9 stories)_
 - **Visual** Tearsheet · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(9 stories)_
 - **Visual** Tearsheet · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput) _(9 stories)_
 - **Visual** Tearsheet · .cds--text-input · border-radius 0px → 4px (inherited from TextInput) _(9 stories)_
 - **Visual** Tearsheet · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput) _(9 stories)_
+- **Visual** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · padding 24px 32px 0px → 16px 16px 0px _(8 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__header-content-wrapper · padding 0px → 0px 0px 0px 16px _(8 stories)_
+- **Visual** Tearsheet · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 9.99996px 19px _(8 stories)_
 - **Visual** Tearsheet · .cds--number__control-btn · border none → 1px solid transparent (inherited from NumberInput) _(7 stories)_
-- **Visual** Tearsheet · .cds--btn.cds--menu-button__trigger · border-radius 0px → 999999px (pill) (inherited from MenuButton) _(7 stories)_
 - **Visual** Tearsheet · .cds--number__control-btn · border-radius 0px → 999999px (pill) (inherited from NumberInput) _(7 stories)_
+- **Visual** Tearsheet · .cds--btn.cds--menu-button__trigger · border-radius 0px → 999999px (pill) (inherited from MenuButton) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret · color #161616 → #ffffff (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret::after · color #161616 → #ffffff (inherited from Popover, Tooltip) _(7 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__header-action-item · display none → block _(7 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__header-actions-menuButton.cds--tearsheet__header-actions-menuButton--hidden · display block → none _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret · display block → none (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret · font-size 16px → 14px (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret::after · font-size 16px → 14px (inherited from Popover, Tooltip) _(7 stories)_
@@ -815,12 +892,76 @@ _Components · max 0.8% pixels, 10/10 stories differ_
 - **Visual** Tearsheet · .cds--popover-caret · line-height 16px → 18.0001px (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--popover-caret::after · line-height 16px → 18.0001px (inherited from Popover, Tooltip) _(7 stories)_
 - **Visual** Tearsheet · .cds--number__controls · margin 0px → 0px 8px 0px 0px (inherited from NumberInput) _(7 stories)_
+- **Visual** Tearsheet · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button) _(7 stories)_
+- **Visual** Tearsheet · .cds--btn.cds--menu-button__trigger · padding 5.99996px 63px 5.99996px 15px → 9.99996px 19px (inherited from Button) _(7 stories)_
 - **Visual** Tearsheet · .cds--btn · background-color #0050e6 → #0f62fe (inherited from Button) _(3 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__header-content-wrapper · gap 16px 16px undefined undefined → 0px 0px undefined undefined _(2 stories)_
+- **Visual** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · padding 24px 32px 0px 16px → 16px 32px 0px 16px _(2 stories)_
+- **Visual** Tearsheet · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px _(2 stories)_
+- **Visual** Tearsheet · .cds--tearsheet__main-content · background-color #ffffff → transparent
+- **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · background-color #f4f4f4 → transparent
+- **Visual** Tearsheet · .cds--tearsheet__main-content · background-image none → linear-gradient(to top, #ffffff 0%, #4589ff / 10% 0%, 15%, transparent 50%), linear-gradient(to top, #ffffff, #ffffff), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #ffffff, #ffffff) (now drawn with gradients)
+- **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · background-image none → linear-gradient(to top, #f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #f4f4f4, #f4f4f4) (now drawn with gradients)
+- **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · border-bottom 1px solid #c6c6c6 → none
 - **Visual** Tearsheet · .cds--btn.cds--tearsheet__scroller-button · border-radius 0px → 999999px (pill)
+- **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · border-top/right/left 1px solid #c6c6c6 → 1px solid transparent
+- **Visual** Tearsheet · .cds--tearsheet__main-content · box-shadow none → #4589ff / 10% 0px -80px 70px -65px inset
+- **Visual** Tearsheet · .cds--modal-container.cds--tearsheet__container · box-shadow none → #0f62fe / 10% 0px 4px 10px 2px
+- **Visual** Tearsheet · .cds--btn · padding 9.99996px 15px → 14px 15px 14px 32px (inherited from Button)
+- **Visual** Tearsheet · .cds--progress · padding 0px → 0px 0px 0px 16px
+- **Visual** Tearsheet · .cds--tearsheet__navigation-bar · padding 0px → 0px 0px 0px 16px
+- **Layout** Tearsheet · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(10 stories)_
 - **Layout** Tearsheet · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(10 stories)_
+- **Layout** Tearsheet · .cds--btn · height 32px → 40px (+8px) (inherited from Button) _(8 stories)_
 - **Layout** Tearsheet · .cds--number__control-btn · height 40px → 24px (-16px) (inherited from NumberInput) _(7 stories)_
+- **Layout** Tearsheet · .cds--btn.cds--menu-button__trigger · height 32px → 0px (-32px) (inherited from Button, MenuButton) _(7 stories)_
+- **Layout** Tearsheet · .cds--btn · width 182.25px → 150.25px (-32px) (inherited from Button) _(7 stories)_
 - **Layout** Tearsheet · .cds--number__control-btn · width 40px → 24px (-16px) (inherited from NumberInput) _(7 stories)_
+- **Layout** Tearsheet · .cds--btn.cds--menu-button__trigger · width 192px → 0px (-192px) (inherited from Button, MenuButton) _(7 stories)_
+- **Layout** Tearsheet · .cds--btn · height 0px → 40px (+40px) (inherited from Button) _(5 stories)_
+- **Layout** Tearsheet · .cds--btn · width 133.28px → 93.28px (-40px) (inherited from Button) _(4 stories)_
+- **Layout** Tearsheet · .cds--btn · width 0px → 93.28px (+93.28px) (inherited from Button) _(4 stories)_
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 149.98px → 141.98px (-8px) _(3 stories)_
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 479.02px → 487.02px (+8px) _(3 stories)_
+- **Layout** Tearsheet · .cds--btn · width 193.56px → 161.56px (-32px) (inherited from Button) _(3 stories)_
+- **Layout** Tearsheet · .cds--btn · width 193.56px → 153.56px (-40px) (inherited from Button) _(3 stories)_
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 170.98px → 162.98px (-8px) _(2 stories)_
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 458.02px → 466.02px (+8px) _(2 stories)_
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 215.98px → 213.98px (-2px) _(2 stories)_
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 429.02px → 431.02px (+2px) _(2 stories)_
+- **Layout** Tearsheet · .cds--btn · height 0px → 32px (+32px) (inherited from Button) _(2 stories)_
+- **Layout** Tearsheet · .cds--btn · width 133.28px → 85.28px (-48px) (inherited from Button) _(2 stories)_
+- **Layout** Tearsheet · .cds--btn · width 0px → 85.28px (+85.28px) (inherited from Button) _(2 stories)_
+- **Layout** Tearsheet · .cds--btn · height 0px → 80px (+80px) (inherited from Button)
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 461.02px → 470.02px (+9px)
+- **Layout** Tearsheet · .cds--tearsheet__influencer · height 542.02px → 551.02px (+9px)
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 167.98px → 159.98px (-8px)
+- **Layout** Tearsheet · .cds--tearsheet__influencer · height 560.02px → 568.02px (+8px)
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 202.28px → 194.28px (-8px)
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 426.72px → 434.72px (+8px)
+- **Layout** Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 207.98px → 199.98px (-8px)
+- **Layout** Tearsheet · .cds--tearsheet__main-content · height 421.02px → 429.02px (+8px)
+- **Layout** Tearsheet · .cds--btn · width 133.28px → 93.3px (-39.98px) (inherited from Button)
+- **Layout** Tearsheet · .cds--btn · width 0px → 93.3px (+93.3px) (inherited from Button)
+- **Layout** Tearsheet · .cds--btn · width 0px → 686px (+686px) (inherited from Button)
 - **Structure** Tearsheet · .cds--number__rule-divider element removed (inherited from NumberInput) _(7 stories)_
+- **Structure** Tearsheet · .cds--popover element added (inherited from Popover) _(2 stories)_
+- **Structure** Tearsheet · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip)
+- **Structure** Tearsheet · .cds--tooltip-trigger__wrapper element added (inherited from Tooltip)
+- **Structure** Tearsheet · .cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--md.cds--layout--size-md element added (inherited from Button)
+- **Structure** Tearsheet · .cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set element added
+- **Structure** Tearsheet · .cds--btn-set__fluid-inner.cds--btn-set__fluid-inner--auto-stack element added (inherited from Button)
+- **Structure** Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl element added (inherited from Button)
+- **Structure** Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl element added (inherited from Button)
+- **Structure** Tearsheet · .cds--tearsheet__decorator element added
+- **Structure** Tearsheet · .cds--ai-label element added (inherited from AILabel)
+- **Structure** Tearsheet · .cds--autoalign.cds--popover--auto-align.cds--popover--bottom.cds--popover--high-contrast.cds--popover-container.cds--toggletip element added (inherited from Popover, Toggletip)
+- **Structure** Tearsheet · .cds--ai-label__button.cds--ai-label__button--default.cds--ai-label__button--sm.cds--toggletip-button element added (inherited from AILabel)
+- **Structure** Tearsheet · .cds--ai-label__text element added (inherited from AILabel)
+- **Structure** Tearsheet · .cds--btn.cds--btn--ghost.cds--btn--md.cds--layout--size-md element removed (inherited from Button)
+- **Structure** Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--ghost.cds--layout--size-2xl element removed (inherited from Button)
+- **Structure** Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl element removed (inherited from Button)
+- **Structure** Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl element removed (inherited from Button)
 
 ### TextInput
 
@@ -842,9 +983,11 @@ _Components · max 1.9% pixels, 5/7 stories differ_
 
 ### Tile
 
-_Components · max 0.4% pixels, 2/23 stories differ_
+_Components · max 1.9% pixels, 2/23 stories differ_
 
 - **Visual** Tile · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
+- **Visual** Tile · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(2 stories)_
+- **Layout** Tile · .cds--btn · width 135.13px → 103.13px (-32px) (inherited from Button) _(2 stories)_
 - **Structure** Tile · .cds--tile--icon element added _(2 stories)_
 - **Flag** Tile · feature flag enable-experimental-tile-contrast: deprecated → opt-in
 - **Flag** Tile · feature flag enable-tile-contrast: off in V11 → opt-in
@@ -882,18 +1025,22 @@ _Components · max 7.9% pixels, 3/5 stories differ_
 
 ### Toggletip
 
-_Components · max 17.9% pixels, 1/3 stories differ_
+_Components · max 18.5% pixels, 2/3 stories differ_
 
 - **Visual** Toggletip · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
 - **Visual** Toggletip · .cds--popover-content · border-radius 2px → 4px _(2 stories)_
+- **Visual** Toggletip · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px _(2 stories)_
+- **Layout** Toggletip · .cds--btn · width 123.97px → 75.97px (-48px) (inherited from Button) _(2 stories)_
 - **Story** Toggletip · story graduated from Feature Flag: components-toggletip--floating-styles
 - **Flag** Toggletip · feature flag enable-v12-dynamic-floating-styles: off in V11 → on by default in V12
 
 ### Tooltip
 
-_Components · max 4.4% pixels, 4/5 stories differ_
+_Components · max 12.5% pixels, 4/5 stories differ_
 
 - **Visual** Tooltip · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(3 stories)_
+- **Visual** Tooltip · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(3 stories)_
+- **Layout** Tooltip · .cds--btn · width 236px → 204px (-32px) (inherited from Button) _(3 stories)_
 - **Structure** Tooltip · .cds--autoalign.cds--popover--auto-align.cds--popover--bottom.cds--popover--high-contrast.cds--popover-container.cds--tooltip element added
 - **Structure** Tooltip · .cds--tooltip-trigger__wrapper element added
 - **Structure** Tooltip · .cds--popover element added (inherited from Popover)
@@ -903,11 +1050,26 @@ _Components · max 4.4% pixels, 4/5 stories differ_
 - **Story** Tooltip · story graduated from Feature Flag: components-tooltip--floating-styles
 - **Flag** Tooltip · feature flag enable-v12-dynamic-floating-styles: off in V11 → on by default in V12
 
+### TreeView
+
+_Components · max 2.0% pixels, 1/6 stories differ_
+
+- **Visual** TreeView · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
+- **Visual** TreeView · .cds--btn.cds--tree-node__label__text-button · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** TreeView · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Visual** TreeView · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px
+- **Layout** TreeView · .cds--btn · width 145.61px → 113.61px (-32px) (inherited from Button)
+- **Layout** TreeView · .cds--btn · width 154.92px → 122.92px (-32px) (inherited from Button)
+- **Layout** TreeView · .cds--btn · width 202.89px → 154.89px (-48px) (inherited from Button)
+- **Layout** TreeView · .cds--btn · width 215.2px → 167.2px (-48px) (inherited from Button)
+- **Flag** TreeView · feature flag enable-treeview-controllable: off in V11 → opt-in
+
 ### EmptyState
 
-_Examples · max 0.1% pixels, 2/3 stories differ_
+_Examples · max 4.6% pixels, 4/4 stories differ_
 
-- **Visual** EmptyState · .cds--btn.cds--empty-state__action · border-radius 0px → 999999px (pill) _(3 stories)_
+- **API** EmptyState · class prefix c4p-- → cds--
+- **API** EmptyState · package @carbon/ibm-products → @carbon/react
 - **Visual** EmptyState · .cds--search-input · background-color #f4f4f4 → transparent (inherited from Search)
 - **Visual** EmptyState · .cds--search-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Search)
 - **Visual** EmptyState · .cds--search-input · border-radius 0px → 4px (inherited from Search)
@@ -916,37 +1078,80 @@ _Examples · max 0.1% pixels, 2/3 stories differ_
 - **Visual** EmptyState · .cds--popover · line-height 0px → 16px (inherited from Popover)
 - **Visual** EmptyState · .cds--autoalign.cds--icon-tooltip.cds--popover-container.cds--tooltip · line-height 0px → 16px (inherited from IconButton)
 - **Visual** EmptyState · .cds--search-input · padding 0px 48px → 0px 8px 0px 48px
+- **Visual** EmptyState · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
 - **Visual** EmptyState · .cds--btn.cds--overflow-menu · padding 8px 0px → 0px (inherited from OverflowMenu)
+- **Layout** EmptyState · .cds--search-input · width 664.55px → 696.55px (+32px) (inherited from Search)
+- **Layout** EmptyState · .cds--btn · width 143.45px → 111.45px (-32px) (inherited from Button)
+- **Structure** EmptyState · .cds--empty-state__actions element added _(3 stories)_
+- **Structure** EmptyState · .cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm element added _(3 stories)_
+- **Structure** EmptyState · .cds--empty-state__heading.cds--empty-state__heading--md element added _(3 stories)_
+- **Structure** EmptyState · .cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm element removed _(3 stories)_
+- **Structure** EmptyState · .cds--empty-state__subtitle element added _(2 stories)_
+- **Structure** EmptyState · .cds--empty-state__heading.cds--empty-state__heading--md element removed _(2 stories)_
+- **Structure** EmptyState · .cds--empty-state__subtitle element removed _(2 stories)_
 - **Structure** EmptyState · .cds--autoalign.cds--overflow-menu.cds--overflow-menu__container.cds--toolbar-action element added (inherited from OverflowMenu)
+- **Structure** EmptyState · .cds--empty-state__heading.cds--empty-state__heading--sm element added
+- **Structure** EmptyState · .cds--empty-state__subtitle.cds--empty-state__subtitle--sm element added
+- **Structure** EmptyState · .cds--layout element added
+- **Structure** EmptyState · .cds--empty-state__content element added
 - **Structure** EmptyState · .cds--overflow-menu__wrapper element removed (inherited from OverflowMenu)
+- **Structure** EmptyState · .cds--empty-state__heading.cds--empty-state__heading--sm element removed
+- **Structure** EmptyState · .cds--empty-state__subtitle.cds--empty-state__subtitle--sm element removed
+- **Structure** EmptyState · .cds--empty-state__content element removed
+- **Structure** EmptyState · .cds--empty-state__header element removed
+- **Story** EmptyState · story added: Error empty state (no IBM Products equivalent)
+- **Story** EmptyState · story added: No data empty state (no IBM Products equivalent)
+- **Story** EmptyState · story added: No tags empty state (no IBM Products equivalent)
+- **Story** EmptyState · story added: Not found empty state (no IBM Products equivalent)
+- **Story** EmptyState · story added: Notifications empty state (no IBM Products equivalent)
+- **Story** EmptyState · story added: Unauthorized empty state (no IBM Products equivalent)
 
 ### preview__Card
 
-_Preview · max 1.6% pixels, 5/17 stories differ_
+_Preview · max 1.6% pixels, 10/17 stories differ_
 
 - **Visual** preview__Card · .cds--card · border-radius 0px → 8px (inherited from GetStartedCard) _(17 stories)_
 - **Visual** preview__Card · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(7 stories)_
 - **Visual** preview__Card · .cds--btn · border-radius 0px → 0px 0px 8px _(6 stories)_
+- **Visual** preview__Card · .cds--btn · padding 9.99996px 15px → 9.99996px 19px _(6 stories)_
 - **Visual** preview__Card · .cds--btn · border-radius 0px → 0px 0px 0px 8px _(5 stories)_
 - **Visual** preview__Card · .cds--aspect-ratio.cds--card__media · border-radius 0px → 8px 8px 0px 0px (inherited from AspectRatio, GetStartedCard) _(3 stories)_
+- **Visual** preview__Card · .cds--btn · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px _(3 stories)_
 - **Visual** preview__Card · .cds--btn.cds--overflow-menu · border-radius 0px → 999999px (pill) (inherited from OverflowMenu) _(2 stories)_
 - **Visual** preview__Card · .cds--tag · border-radius 16px → 4px (inherited from Tag) _(2 stories)_
+- **Visual** preview__Card · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button) _(2 stories)_
+- **Visual** preview__Card · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px _(2 stories)_
 - **Visual** preview__Card · .cds--aspect-ratio.cds--card__media · border-radius 0px → 7px 7px 0px 0px (inherited from AspectRatio, GetStartedCard)
 - **Visual** preview__Card · .cds--btn · border-radius 0px → 0px 0px 8px 8px
 - **Visual** preview__Card · .cds--card__media.cds--card__media--horizontal · border-radius 0px → 8px 0px 0px 8px (inherited from GetStartedCard)
 - **Visual** preview__Card · .cds--card__media.cds--card__media--horizontal · border-radius 0px → 0px 8px 8px 0px (inherited from GetStartedCard)
 - **Visual** preview__Card · .cds--aspect-ratio.cds--card__media · border-radius 0px → 8px (inherited from AspectRatio, GetStartedCard)
+- **Visual** preview__Card · .cds--card__actions-slot · margin 0px -8px 0px 21px → 0px -8px 0px 69px (inherited from GetStartedCard)
+- **Visual** preview__Card · .cds--btn__icon · margin 0px 0px 0px 8px → 1.00004px 0px 1.00004px 8px (inherited from Button)
 - **Layout** preview__Card · .cds--card · height 348.36px → 346.36px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 354.36px → 352.36px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 281.48px → 279.48px (-2px) (inherited from GetStartedCard)
+- **Layout** preview__Card · .cds--btn · height 0px → 32px (+32px) (inherited from Button)
 - **Layout** preview__Card · .cds--card · height 340.47px → 338.47px (-2px) (inherited from GetStartedCard)
 - **Layout** preview__Card · .cds--card · height 462.98px → 460.98px (-2px) (inherited from GetStartedCard)
+- **Layout** preview__Card · .cds--btn · width 160.92px → 112.92px (-48px) (inherited from Button)
+- **Layout** preview__Card · .cds--btn · width 121.97px → 73.97px (-48px) (inherited from Button)
+- **Layout** preview__Card · .cds--btn · width 0px → 73.97px (+73.97px) (inherited from Button)
+- **Layout** preview__Card · .cds--btn · width 110.81px → 98.81px (-12px) (inherited from Button)
+- **Layout** preview__Card · .cds--btn · width 152.61px → 112.61px (-40px) (inherited from Button)
 - **Structure** preview__Card · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--right.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip) _(2 stories)_
 - **Structure** preview__Card · .cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip) _(2 stories)_
 
+### preview__ChatButton
+
+_Preview · max 2.0% pixels, 1/2 stories differ_
+
+- **Visual** preview__ChatButton · .cds--btn__icon · margin 1px 0px 0px → 1.00004px 0px 1.00004px 16px (inherited from Button)
+- **Visual** preview__ChatButton · .cds--btn.cds--chat-btn · padding 14px 63px 14px 15px → 14px 23px
+
 ### preview__Layout
 
-_Preview · max 0.6% pixels, 1/1 stories differ_
+_Preview · max 1.9% pixels, 1/1 stories differ_
 
 - **Visual** preview__Layout · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput)
 - **Visual** preview__Layout · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput)
@@ -956,9 +1161,23 @@ _Preview · max 0.6% pixels, 1/1 stories differ_
 - **Visual** preview__Layout · .cds--tag · border-radius 16px → 4px (inherited from Tag)
 - **Visual** preview__Layout · .cds--tag · border-radius 16px → 2px
 - **Visual** preview__Layout · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput)
-- **Layout** preview__Layout · .cds--text-input · width 230.47px → 231.8px (+1.33px) (inherited from TextInput)
+- **Visual** preview__Layout · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Visual** preview__Layout · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px
+- **Visual** preview__Layout · .cds--btn · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px
+- **Layout** preview__Layout · .cds--text-input · width 230.47px → 245.13px (+14.66px) (inherited from TextInput)
+- **Layout** preview__Layout · .cds--btn · width 148.61px → 116.61px (-32px) (inherited from Button)
+- **Layout** preview__Layout · .cds--text-input · width 230.47px → 245.14px (+14.67px) (inherited from TextInput)
+- **Layout** preview__Layout · .cds--btn · width 218.2px → 170.2px (-48px) (inherited from Button)
+- **Layout** preview__Layout · .cds--text-input · width 230.47px → 246.47px (+16px) (inherited from TextInput)
+- **Layout** preview__Layout · .cds--btn · width 148.61px → 108.61px (-40px) (inherited from Button)
 
-## Inherited (15)
+## Inherited (16)
+
+### Accordion
+
+_Components · max 0.0% pixels, 0/4 stories differ_
+
+- **Visual** Accordion · .cds--btn · padding 14px 63px 14px 15px → 14px 15px (inherited from Button)
 
 ### CopyButton
 
@@ -968,9 +1187,11 @@ _Components · max 0.0% pixels, 0/1 stories differ_
 
 ### ErrorBoundary
 
-_Components · max 1.7% pixels, 2/2 stories differ_
+_Components · max 10.6% pixels, 2/2 stories differ_
 
 - **Visual** ErrorBoundary · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
+- **Visual** ErrorBoundary · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(2 stories)_
+- **Layout** ErrorBoundary · .cds--btn · width 217.38px → 185.38px (-32px) (inherited from Button) _(2 stories)_
 
 ### FormGroup
 
@@ -1013,11 +1234,20 @@ _Components · max 10.6% pixels, 1/2 stories differ_
 - **Visual** IconButton · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip)
 - **Structure** IconButton · .cds--popover-caret element removed (inherited from Popover)
 
+### InlineLoading
+
+_Components · max 0.0% pixels, 0/2 stories differ_
+
+- **Visual** InlineLoading · .cds--btn · padding 14px 63px 14px 15px → 14px 15px (inherited from Button)
+
 ### Loading
 
-_Components · max 3.7% pixels, 2/3 stories differ_
+_Components · max 18.2% pixels, 2/3 stories differ_
 
 - **Visual** Loading · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
+- **Visual** Loading · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(2 stories)_
+- **Layout** Loading · .cds--btn · width 110.81px → 78.81px (-32px) (inherited from Button)
+- **Layout** Loading · .cds--btn · width 157.61px → 125.61px (-32px) (inherited from Button)
 
 ### Pagination
 
@@ -1043,22 +1273,18 @@ _Components · max 0.3% pixels, 2/10 stories differ_
 _Components · max 3.5% pixels, 5/17 stories differ_
 
 - **Visual** Tabs · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(3 stories)_
+- **Visual** Tabs · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(3 stories)_
 - **Visual** Tabs · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip) _(2 stories)_
+- **Layout** Tabs · .cds--btn · width 117.81px → 85.81px (-32px) (inherited from Button) _(3 stories)_
 - **Structure** Tabs · .cds--popover-caret element removed (inherited from Popover) _(2 stories)_
-
-### TreeView
-
-_Components · max 0.3% pixels, 1/6 stories differ_
-
-- **Visual** TreeView · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
-- **Visual** TreeView · .cds--btn.cds--tree-node__label__text-button · border-radius 0px → 999999px (pill) (inherited from Button)
-- **Flag** TreeView · feature flag enable-treeview-controllable: off in V11 → opt-in
 
 ### UI Shell
 
-_Components · max 0.0% pixels, 0/12 stories differ_
+_Components · max 0.2% pixels, 12/12 stories differ_
 
 - **Visual** UI Shell · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(12 stories)_
+- **Visual** UI Shell · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(12 stories)_
+- **Layout** UI Shell · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button) _(12 stories)_
 
 ### preview__DatePicker
 
@@ -1085,9 +1311,10 @@ _Preview · max 1.7% pixels, 8/9 stories differ_
 
 ### preview__Dialog
 
-_Preview · max 2.8% pixels, 5/5 stories differ_
+_Preview · max 15.4% pixels, 5/5 stories differ_
 
 - **Visual** preview__Dialog · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(5 stories)_
+- **Visual** preview__Dialog · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(5 stories)_
 - **Visual** preview__Dialog · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(3 stories)_
 - **Visual** preview__Dialog · .cds--select-input · background-color #ffffff → transparent (inherited from Select) _(3 stories)_
 - **Visual** preview__Dialog · .cds--text-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(3 stories)_
@@ -1099,6 +1326,8 @@ _Preview · max 2.8% pixels, 5/5 stories differ_
 - **Visual** preview__Dialog · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip) _(3 stories)_
 - **Visual** preview__Dialog · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput) _(3 stories)_
 - **Visual** preview__Dialog · .cds--select-input · border-top/right/left none → 1px solid transparent (inherited from Select) _(3 stories)_
+- **Visual** preview__Dialog · .cds--btn · padding 14px 63px 14px 15px → 14px 15px (inherited from Button) _(3 stories)_
+- **Layout** preview__Dialog · .cds--btn · width 157.77px → 125.77px (-32px) (inherited from Button) _(5 stories)_
 - **Structure** preview__Dialog · .cds--popover-caret element removed (inherited from Popover) _(3 stories)_
 
 ### preview__OverflowMenuV2
@@ -1117,6 +1346,8 @@ _Preview · max 0.2% pixels, 1/4 stories differ_
 - **Visual** preview_Text · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
 - **Visual** preview_Text · .cds--autoalign.cds--dropdown.cds--list-box · border-radius 0px → 4px (inherited from Dropdown)
 - **Visual** preview_Text · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
+- **Visual** preview_Text · .cds--btn · padding 14px 15px → 14px 23px (inherited from Button)
+- **Layout** preview_Text · .cds--btn · width 71.95px → 87.95px (+16px) (inherited from Button)
 
 ## Migrated (27)
 
@@ -1127,6 +1358,7 @@ _Components · max 0.0% pixels, 0/4 stories differ_
 - **API** ConditionBuilder · class prefix c4p-- → cds--
 - **API** ConditionBuilder · package @carbon/ibm-products → @carbon/react
 - **Visual** ConditionBuilder · .cds--btn.cds--condition-builder__addConditionText-button · border-radius 0px → 999999px (pill) _(3 stories)_
+- **Visual** ConditionBuilder · .cds--btn__icon · margin 0px 0px 0px 8px → 1.00004px 0px 1.00004px 8px (inherited from Button) _(3 stories)_
 - **Visual** ConditionBuilder · .cds--condition-builder__button.cds--condition-builder__close-condition · background-color #ffffff → #f4f4f4
 - **Visual** ConditionBuilder · .cds--condition-builder__add-button.cds--condition-builder__button · background-color #ffffff → #f4f4f4
 - **Visual** ConditionBuilder · .cds--condition-builder__button · background-color #ffffff → #f4f4f4
@@ -1178,12 +1410,14 @@ _Components · max 0.0% pixels, 0/1 stories differ_
 
 ### InterstitialScreen
 
-_Components · max 0.6% pixels, 4/6 stories differ_
+_Components · max 0.8% pixels, 4/6 stories differ_
 
 - **API** InterstitialScreen · class prefix c4p-- → cds--
 - **API** InterstitialScreen · package @carbon/ibm-products → @carbon/react
 - **Visual** InterstitialScreen · .cds--interstitial-screen--body · background-color #f4f4f4 → #ffffff _(6 stories)_
 - **Visual** InterstitialScreen · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(6 stories)_
+- **Visual** InterstitialScreen · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px _(6 stories)_
+- **Visual** InterstitialScreen · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(6 stories)_
 - **Visual** InterstitialScreen · .cds--progress-line · background-color #c6c6c6 → #e0e0e0 (inherited from ProgressIndicator) _(4 stories)_
 - **Visual** InterstitialScreen · .cds--modal-header · background-color #ffffff → #f4f4f4 _(4 stories)_
 - **Visual** InterstitialScreen · .cds--btn-set.cds--modal-footer · background-color #f4f4f4 → #ffffff (inherited from Button) _(4 stories)_
@@ -1197,6 +1431,7 @@ _Components · max 0.6% pixels, 4/6 stories differ_
 - **Visual** InterstitialScreen · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(4 stories)_
 - **Visual** InterstitialScreen · .cds--btn-set.cds--modal-footer · border-top 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from Button) _(4 stories)_
 - **Visual** InterstitialScreen · .cds--btn.cds--modal-close · box-shadow #0f62fe 0px 0px 0px 1px inset, #f4f4f4 0px 0px 0px 2px inset → #0f62fe 0px 0px 0px 1px inset, #ffffff 0px 0px 0px 2px inset (inherited from Button) _(4 stories)_
+- **Visual** InterstitialScreen · .cds--btn__icon · margin 1px 0px 0px → 1.00004px 0px 1.00004px 16px (inherited from Button) _(4 stories)_
 - **Visual** InterstitialScreen · .cds--modal-header · padding 24px 48px 0px 32px → 24px 64px 0px 32px _(4 stories)_
 - **Visual** InterstitialScreen · .cds--btn.cds--modal-close · padding 12px → 0px (inherited from Button) _(4 stories)_
 - **Visual** InterstitialScreen · .cds--interstitial-screen--internal-header.cds--interstitial-screen--internal-header--has-title · background-color #ffffff → #f4f4f4 _(2 stories)_
@@ -1208,13 +1443,15 @@ _Components · max 0.6% pixels, 4/6 stories differ_
 - **Visual** InterstitialScreen · .cds--tag · background-color #ffffff → #f4f4f4 (inherited from Tag)
 - **Visual** InterstitialScreen · .cds--tag · background-color #f4f4f4 → #ffffff (inherited from Tag)
 - **Layout** InterstitialScreen · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(4 stories)_
+- **Layout** InterstitialScreen · .cds--btn · width 231.69px → 199.69px (-32px) (inherited from Button) _(4 stories)_
 - **Layout** InterstitialScreen · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(4 stories)_
+- **Layout** InterstitialScreen · .cds--btn · width 260.64px → 228.64px (-32px) (inherited from Button) _(2 stories)_
 - **Structure** InterstitialScreen · .cds--layout element added _(6 stories)_
 - **Structure** InterstitialScreen · .cds--popover-caret element removed (inherited from Popover) _(4 stories)_
 
 ### NotificationsPanel
 
-_Components · max 0.1% pixels, 0/1 stories differ_
+_Components · max 0.3% pixels, 1/1 stories differ_
 
 - **API** NotificationsPanel · class prefix c4p-- → cds--
 - **API** NotificationsPanel · package @carbon/ibm-products → @carbon/react
@@ -1234,6 +1471,8 @@ _Components · max 0.1% pixels, 0/1 stories differ_
 - **Visual** NotificationsPanel · .cds--btn.cds--header__action.cds--header__action--active · border-right/left 1px solid #c6c6c6 → 1px solid #e0e0e0 (inherited from Button, UI Shell)
 - **Visual** NotificationsPanel · .cds--notifications-panel__bottom-actions · border-top 1px solid #e0e0e0 → 1px solid #c6c6c6
 - **Visual** NotificationsPanel · .cds--btn.cds--notifications-panel__dismiss-button · box-shadow #0f62fe 0px 0px 0px 1px inset, #f4f4f4 0px 0px 0px 2px inset → #0f62fe 0px 0px 0px 1px inset, #ffffff 0px 0px 0px 2px inset
+- **Visual** NotificationsPanel · .cds--btn__icon · margin 0px 0px 0px 8px → -0.28568px 0px -0.28568px 8px (inherited from Button)
+- **Visual** NotificationsPanel · .cds--btn.cds--notifications-panel__view-all-button · padding 14px 15px → 14px 23px
 - **Structure** NotificationsPanel · .cds--layout element added
 - **Structure** NotificationsPanel · .cds--notifications-panel__story__add element added
 - **Structure** NotificationsPanel · .cds--btn.cds--btn--primary element added (inherited from Button)
@@ -1272,6 +1511,7 @@ _Components · max 10.8% pixels, 8/8 stories differ_
 - **Visual** SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · border-top 1px solid #e0e0e0 → 1px solid #c6c6c6 _(8 stories)_
 - **Visual** SidePanel · .cds--header__name--prefix · color #f4f4f4 → #161616 (inherited from UI Shell) _(8 stories)_
 - **Visual** SidePanel · .cds--header__name · color #f4f4f4 → #161616 (inherited from UI Shell) _(8 stories)_
+- **Visual** SidePanel · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(8 stories)_
 - **Visual** SidePanel · .cds--text-input · background-color #f4f4f4 → #ffffff _(7 stories)_
 - **Visual** SidePanel · .cds--text-area · background-color #f4f4f4 → #ffffff (inherited from TextArea) _(7 stories)_
 - **Visual** SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · background-color #f4f4f4 → #ffffff (inherited from Dropdown) _(7 stories)_
@@ -1287,6 +1527,7 @@ _Components · max 10.8% pixels, 8/8 stories differ_
 - **Visual** SidePanel · .cds--btn · display flex → inline-flex (inherited from Button) _(7 stories)_
 - **Visual** SidePanel · .cds--btn · margin 320px 514.719px → 0px (inherited from Button) _(7 stories)_
 - **Visual** SidePanel · .cds--text-input · margin 0px 16px 0px 0px → 0px (inherited from TextInput) _(7 stories)_
+- **Visual** SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · padding 16px 63px 32px 15px → 16px 15px 32px (inherited from Button) _(7 stories)_
 - **Visual** SidePanel · .cds--side-panel__title.cds--side-panel__title--no-label · background-color #ffffff → #f4f4f4 _(6 stories)_
 - **Visual** SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · background-color #ffffff → #f4f4f4 _(6 stories)_
 - **Visual** SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion::before · background-color #e0e0e0 → #c6c6c6 _(6 stories)_
@@ -1303,10 +1544,11 @@ _Components · max 10.8% pixels, 8/8 stories differ_
 - **Visual** SidePanel · .cds--side-panel__title-text · padding 0px 64px 0px 0px → 0px 32px 0px 0px
 - **Visual** SidePanel · .cds--side-panel__subtitle-text · padding 0px 64px 16px 0px → 0px 32px 16px 0px
 - **Visual** SidePanel · .cds--side-panel__inner-content · padding 8px 16px 16px → 0px 16px 16px
-- **Layout** SidePanel · .cds--btn · width 186.56px → 155.77px (-30.79px) (inherited from Button) _(8 stories)_
+- **Layout** SidePanel · .cds--btn · width 186.56px → 123.77px (-62.79px) (inherited from Button) _(8 stories)_
 - **Layout** SidePanel · .cds--text-input · width 215.5px → 447px (+231.5px) (inherited from TextInput) _(7 stories)_
 - **Layout** SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 193px → 161px (-32px)
 - **Layout** SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · height 1px → 65px (+64px)
+- **Layout** SidePanel · .cds--btn · width 131.28px → 99.28px (-32px) (inherited from Button)
 - **Structure** SidePanel · .cds--layout element added _(8 stories)_
 - **Structure** SidePanel · .cds--content element removed _(8 stories)_
 - **Structure** SidePanel · .cds--popover-caret element removed (inherited from Popover) _(5 stories)_
@@ -1426,6 +1668,8 @@ _Examples · max 64.9% pixels, 2/2 stories differ_
 - **API** About Modal · class prefix c4p-- → cds--
 - **API** About Modal · package @carbon/ibm-products → @carbon/react
 - **Visual** About Modal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** About Modal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Layout** About Modal · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button)
 - **Structure** About Modal · .cds--layout element added _(2 stories)_
 - **Structure** About Modal · .cds--btn.cds--btn--primary element added (inherited from Button)
 - **Structure** About Modal · .cds--body--with-modal-open element removed
@@ -1456,35 +1700,26 @@ _Examples · max 64.9% pixels, 2/2 stories differ_
 
 ### Add and select
 
-_Examples · max 3.4% pixels, 13/13 stories differ_
+_Examples · max 4.4% pixels, 13/13 stories differ_
 
 - **API** Add and select · class prefix c4p-- → cds--
 - **API** Add and select · package @carbon/ibm-products → @carbon/react
-- **Visual** Add and select · .cds--modal-container.cds--tearsheet__next__container · background-color #ffffff → #f4f4f4 (inherited from Modal, Tearsheet) _(13 stories)_
-- **Visual** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content · background-color #f4f4f4 → #ffffff (inherited from Tearsheet) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · background-color #ffffff → transparent (inherited from Search) _(13 stories)_
-- **Visual** Add and select · .cds--action-set.cds--btn-set · background-color #ffffff → #f4f4f4 (inherited from Button) _(13 stories)_
+- **Visual** Add and select · .cds--modal-container.cds--tearsheet__container · background-color #ffffff → #f4f4f4 (inherited from Tearsheet) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Search) _(13 stories)_
-- **Visual** Add and select · .cds--modal-container.cds--tearsheet__next__container · border 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from Modal, Tearsheet) _(13 stories)_
-- **Visual** Add and select · .cds--modal-header.cds--tearsheet__next__header · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from Tearsheet) _(13 stories)_
-- **Visual** Add and select · .cds--add-select__next__header · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 _(13 stories)_
+- **Visual** Add and select · .cds--modal-container.cds--tearsheet__container · border 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from Tearsheet) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from Search) _(13 stories)_
-- **Visual** Add and select · .cds--modal-container.cds--tearsheet__next__container · border-radius 0px → 8px (inherited from Modal, Tearsheet) _(13 stories)_
+- **Visual** Add and select · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · border-radius 0px → 4px (inherited from Search) _(13 stories)_
 - **Visual** Add and select · .cds--tag · border-radius 16px → 2px _(13 stories)_
-- **Visual** Add and select · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(13 stories)_
-- **Visual** Add and select · .cds--tearsheet__next__footer · border-top 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from Tearsheet) _(13 stories)_
+- **Visual** Add and select · .cds--modal-container.cds--tearsheet__container · border-radius 0px → 8px (inherited from Tearsheet) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · border-top/right/left none → 1px solid transparent (inherited from Search) _(13 stories)_
 - **Visual** Add and select · .cds--body--with-modal-open · display flex → block _(13 stories)_
-- **Visual** Add and select · .cds--truncated-text__text-content · display flow-root → inline _(13 stories)_
 - **Visual** Add and select · .cds--btn · margin 8px 0px 32px → 16px 0px 32px _(13 stories)_
 - **Visual** Add and select · .cds--body--with-modal-open · padding 42px → 0px _(13 stories)_
+- **Visual** Add and select · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(13 stories)_
 - **Visual** Add and select · .cds--search-input · padding 0px 48px → 0px 8px 0px 48px _(13 stories)_
-- **Visual** Add and select · .cds--add-select__next-row__cell-wrapper · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 _(12 stories)_
-- **Visual** Add and select · .cds--truncated-text__text-content · line-height normal → 36.0002px _(11 stories)_
-- **Visual** Add and select · .cds--checkbox-label-text.cds--visually-hidden · padding 0px 0px 0px 10px → 0px _(9 stories)_
-- **Visual** Add and select · .cds--add-select__next-column__header · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 _(6 stories)_
-- **Visual** Add and select · .cds--add-select__next-column · border-right 1px solid #e0e0e0 → 1px solid #c6c6c6 _(6 stories)_
+- **Visual** Add and select · .cds--checkbox-label-text.cds--visually-hidden · padding 0px 0px 0px 10px → 0px (inherited from Checkbox) _(9 stories)_
 - **Visual** Add and select · .cds--search-input · padding 0px 40px → 0px 8px 0px 40px (inherited from Search) _(5 stories)_
 - **Visual** Add and select · .cds--tag__label · background-color #f4f4f4 → #ffffff _(2 stories)_
 - **Visual** Add and select · .cds--tag · background-color #f4f4f4 → #ffffff (inherited from Tag) _(2 stories)_
@@ -1493,33 +1728,146 @@ _Examples · max 3.4% pixels, 13/13 stories differ_
 - **Visual** Add and select · .cds--tag · border-radius 16px → 4px (inherited from Tag) _(2 stories)_
 - **Visual** Add and select · .cds--autoalign.cds--list-box.cds--multi-select · border-radius 0px → 4px (inherited from MultiSelect) _(2 stories)_
 - **Visual** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown) _(2 stories)_
-- **Visual** Add and select · .cds--truncated-text__text-content · line-height normal → 28px _(2 stories)_
 - **Visual** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · background-color #ffffff → transparent (inherited from Dropdown)
-- **Visual** Add and select · .cds--add-select__next__selection-summary-item.cds--add-select__next__selection-summary-item--accordion · background-color #ffffff → #f4f4f4
 - **Visual** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Dropdown)
 - **Visual** Add and select · .cds--table-column-checkbox · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from DataTable)
 - **Visual** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from Dropdown)
-- **Visual** Add and select · .cds--add-select__next__selection-summary-item.cds--add-select__next__selection-summary-item--accordion · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6
-- **Visual** Add and select · .cds--add-select__next-row__view-item-panel.cds--btn · border-radius 0px → 999999px (pill)
+- **Visual** Add and select · .cds--add-select-row__view-item-panel.cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
 - **Visual** Add and select · .cds--table-column-checkbox · border-top 1px solid #ffffff → 1px solid #f4f4f4 (inherited from DataTable)
-- **Layout** Add and select · .cds--modal-header.cds--tearsheet__next__header · height 110px → 109px (-1px) (inherited from Tearsheet) _(9 stories)_
-- **Layout** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content · height 519px → 520px (+1px) (inherited from Tearsheet) _(9 stories)_
-- **Layout** Add and select · .cds--add-select__next-column · height 412px → 413px (+1px) _(3 stories)_
-- **Layout** Add and select · .cds--modal-header.cds--tearsheet__next__header · height 100px → 101px (+1px) (inherited from Tearsheet) _(2 stories)_
-- **Layout** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content · height 545px → 544px (-1px) (inherited from Tearsheet) _(2 stories)_
-- **Layout** Add and select · .cds--add-select__next-column · height 430px → 431px (+1px)
-- **Layout** Add and select · .cds--modal-header.cds--tearsheet__next__header · height 126px → 125px (-1px) (inherited from Tearsheet)
-- **Layout** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content · height 503px → 504px (+1px) (inherited from Tearsheet)
-- **Layout** Add and select · .cds--add-select__next-column · height 396px → 397px (+1px)
-- **Layout** Add and select · .cds--modal-header.cds--tearsheet__next__header · height 142px → 141px (-1px) (inherited from Tearsheet)
-- **Layout** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content · height 487px → 488px (+1px) (inherited from Tearsheet)
-- **Layout** Add and select · .cds--add-select__next-column · height 380px → 381px (+1px)
+- **Layout** Add and select · .cds--btn · width 137.45px → 105.45px (-32px) (inherited from Button) _(4 stories)_
+- **Layout** Add and select · .cds--btn · width 213.2px → 181.2px (-32px) (inherited from Button) _(2 stories)_
+- **Layout** Add and select · .cds--btn · width 189.73px → 157.73px (-32px) (inherited from Button) _(2 stories)_
+- **Layout** Add and select · .cds--btn · width 207.89px → 175.89px (-32px) (inherited from Button)
+- **Layout** Add and select · .cds--btn · width 305.45px → 273.45px (-32px) (inherited from Button)
 - **Layout** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · width 102.97px → 104.97px (+2px) (inherited from Dropdown)
 - **Layout** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · width 109.97px → 111.97px (+2px) (inherited from Dropdown)
 - **Layout** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · width 105.81px → 107.81px (+2px) (inherited from Dropdown)
+- **Layout** Add and select · .cds--btn · width 173.09px → 141.09px (-32px) (inherited from Button)
 - **Layout** Add and select · .cds--search-input · width 637.55px → 635.55px (-2px) (inherited from Search)
 - **Layout** Add and select · .cds--autoalign.cds--dropdown.cds--list-box · width 120.45px → 122.45px (+2px) (inherited from Dropdown)
+- **Layout** Add and select · .cds--btn · width 250.17px → 218.17px (-32px) (inherited from Button)
+- **Layout** Add and select · .cds--btn · width 143.45px → 111.45px (-32px) (inherited from Button)
 - **Structure** Add and select · .cds--layout element added _(13 stories)_
+- **Structure** Add and select · .cds--modal-header.cds--tearsheet__header element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__header-content-wrapper element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__header-content element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__content__title-wrapper element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__header-title element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__content__title.cds--truncated-text element added (inherited from Tearsheet, TruncatedText) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__header-content--extra element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__body element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__flush.cds--tearsheet__main-content element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--add-select__body element added _(13 stories)_
+- **Structure** Add and select · .cds--add-select__header element added _(13 stories)_
+- **Structure** Add and select · .cds--add-select__content element added _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__footer element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set element added (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--btn-set__fluid-inner.cds--btn-set__fluid-inner--auto-stack element added (inherited from Button) _(13 stories)_
+- **Structure** Add and select · .cds--modal-header.cds--tearsheet__next__header element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__header-content-wrapper element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__header-content element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__content__title-wrapper element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__header-title element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__content__title.cds--truncated-text element removed (inherited from Tearsheet, TruncatedText) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__header-content--extra element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__body element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__main-content element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--add-select__next__body element removed _(13 stories)_
+- **Structure** Add and select · .cds--add-select__next__header element removed _(13 stories)_
+- **Structure** Add and select · .cds--add-select__next__content element removed _(13 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__footer element removed (inherited from Tearsheet) _(13 stories)_
+- **Structure** Add and select · .cds--add-select__search element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select__sub-header element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select__tags element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row__cell element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row__cell-wrapper element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row__content element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row__text element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select-row__title element added _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next__search element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next__sub-header element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next__tags element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__cell element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__cell-wrapper element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__content element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__text element removed _(12 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__title element removed _(12 stories)_
+- **Structure** Add and select · .cds--layer-one.cds--modal.cds--tearsheet.cds--tearsheet--wide element added (inherited from Modal, Tearsheet) _(11 stories)_
+- **Structure** Add and select · .cds--add-select-column element added _(11 stories)_
+- **Structure** Add and select · .cds--add-select-column__rows element added _(11 stories)_
+- **Structure** Add and select · .cds--tearsheet__flush.cds--tearsheet__summary-content element added (inherited from Tearsheet) _(11 stories)_
+- **Structure** Add and select · .cds--add-select__selection-summary element added _(11 stories)_
+- **Structure** Add and select · .cds--add-select__selection-summary-header element added _(11 stories)_
+- **Structure** Add and select · .cds--add-select__selection-summary-title element added _(11 stories)_
+- **Structure** Add and select · .cds--add-select__selection-summary-body element added _(11 stories)_
+- **Structure** Add and select · .cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl element added (inherited from Button) _(11 stories)_
+- **Structure** Add and select · .cds--layer-one.cds--modal.cds--tearsheet__next.cds--tearsheet__next--wide element removed (inherited from Modal, Tearsheet) _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next-column element removed _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next-column__rows element removed _(11 stories)_
+- **Structure** Add and select · .cds--tearsheet__next__flush.cds--tearsheet__next__summary-content element removed (inherited from Tearsheet) _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next__selection-summary element removed _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next__selection-summary-header element removed _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next__selection-summary-title element removed _(11 stories)_
+- **Structure** Add and select · .cds--add-select__next__selection-summary-body element removed _(11 stories)_
+- **Structure** Add and select · .cds--action-set.cds--action-set--2xl.cds--action-set--row-double.cds--btn-set element removed (inherited from Button) _(11 stories)_
+- **Structure** Add and select · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--2xl.cds--btn--expressive.cds--btn--secondary.cds--layout--size-2xl element removed (inherited from Button) _(11 stories)_
+- **Structure** Add and select · .cds--btn.cds--btn--2xl.cds--btn--disabled.cds--btn--primary.cds--layout--size-2xl element added (inherited from Button) _(10 stories)_
+- **Structure** Add and select · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--2xl.cds--btn--disabled.cds--btn--expressive.cds--btn--primary.cds--layout--size-2xl element removed (inherited from Button) _(10 stories)_
+- **Structure** Add and select · .cds--empty-state__illustration--sm element added (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__content element added (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__heading.cds--empty-state__heading--sm element added (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__subtitle.cds--empty-state__subtitle--sm element added (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__illustration.cds--empty-state__illustration--sm.cds--empty-state__illustration-noData element removed (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__content element removed (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__header.cds--empty-state__header--small element removed (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--empty-state__subtitle.cds--empty-state__subtitle--small element removed (inherited from EmptyState) _(9 stories)_
+- **Structure** Add and select · .cds--add-select-list-body element added _(7 stories)_
+- **Structure** Add and select · .cds--add-select-row__nav-indicator element added _(7 stories)_
+- **Structure** Add and select · .cds--add-select__next-list-body element removed _(7 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__nav-indicator element removed _(7 stories)_
+- **Structure** Add and select · .cds--add-select__tags-label element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select-row__subtitle element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select-list-body.cds--add-select-list-body--horizontal element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select-column__header element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select-column__title element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select__breadcrumbs element added _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next__tags-label element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__subtitle element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next-list-body.cds--add-select__next-list-body--horizontal element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next-column__header element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next-column__title element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select__next__breadcrumbs element removed _(6 stories)_
+- **Structure** Add and select · .cds--add-select-column__title-wrapper element added _(5 stories)_
+- **Structure** Add and select · .cds--add-select-row__icon element added _(5 stories)_
+- **Structure** Add and select · .cds--add-select-column__search element added _(5 stories)_
+- **Structure** Add and select · .cds--add-select__next-column__title-wrapper element removed _(5 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__icon element removed _(5 stories)_
+- **Structure** Add and select · .cds--add-select__next-column__search element removed _(5 stories)_
+- **Structure** Add and select · .cds--add-select-row__radio.cds--radio-button-wrapper element added (inherited from RadioButton) _(3 stories)_
+- **Structure** Add and select · .cds--add-select__next-row__radio.cds--radio-button-wrapper element removed _(3 stories)_
+- **Structure** Add and select · .cds--layer-one.cds--modal.cds--tearsheet.cds--tearsheet--narrow element added (inherited from Modal, Tearsheet) _(2 stories)_
+- **Structure** Add and select · .cds--btn.cds--btn--secondary.cds--btn--xl.cds--layout--size-xl element added (inherited from Button) _(2 stories)_
+- **Structure** Add and select · .cds--btn.cds--btn--disabled.cds--btn--primary.cds--btn--xl.cds--layout--size-xl element added (inherited from Button) _(2 stories)_
+- **Structure** Add and select · .cds--layer-one.cds--modal.cds--tearsheet__next.cds--tearsheet__next--narrow element removed (inherited from Modal, Tearsheet) _(2 stories)_
+- **Structure** Add and select · .cds--action-set.cds--action-set--lg.cds--action-set--row-double.cds--btn-set element removed (inherited from Button) _(2 stories)_
+- **Structure** Add and select · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--expressive.cds--btn--secondary element removed (inherited from Button) _(2 stories)_
+- **Structure** Add and select · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--disabled.cds--btn--expressive.cds--btn--primary element removed (inherited from Button) _(2 stories)_
+- **Structure** Add and select · .cds--add-select__search.cds--add-select__search--with-actions element added
+- **Structure** Add and select · .cds--add-select__search-input element added
+- **Structure** Add and select · .cds--add-select__global-actions element added
+- **Structure** Add and select · .cds--add-select__selection-summary-item.cds--add-select__selection-summary-item--accordion element added
+- **Structure** Add and select · .cds--add-select__selection-summary-item-selected-item element added
+- **Structure** Add and select · .cds--add-select__selection-summary-item-title element added
+- **Structure** Add and select · .cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl element added (inherited from Button)
+- **Structure** Add and select · .cds--add-select__next__search.cds--add-select__next__search--with-actions element removed
+- **Structure** Add and select · .cds--add-select__next__search-input element removed
+- **Structure** Add and select · .cds--add-select__next__global-actions element removed
+- **Structure** Add and select · .cds--add-select__next__selection-summary-item.cds--add-select__next__selection-summary-item--accordion element removed
+- **Structure** Add and select · .cds--add-select__next__selection-summary-item-selected-item element removed
+- **Structure** Add and select · .cds--add-select__next__selection-summary-item-title element removed
+- **Structure** Add and select · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--2xl.cds--btn--expressive.cds--btn--primary.cds--layout--size-2xl element removed (inherited from Button)
 
 ### Carousel
 
@@ -1531,25 +1879,24 @@ _Examples · max 0.3% pixels, 1/2 stories differ_
 
 ### Coachmark
 
-_Examples · max 45.5% pixels, 3/3 stories differ_
+_Examples · max 43.9% pixels, 3/3 stories differ_
 
 - **API** Coachmark · class prefix c4p-- → cds--
 - **API** Coachmark · package @carbon/ibm-products → @carbon/react
 - **Visual** Coachmark · .cds--autoalign.cds--icon-tooltip.cds--popover-container.cds--tooltip · display block → inline-block (inherited from IconButton) _(2 stories)_
 - **Visual** Coachmark · .cds--btn · outline none → 1px solid transparent _(2 stories)_
 - **Visual** Coachmark · .cds--btn · background-color transparent → #0f62fe (inherited from Button)
-- **Visual** Coachmark · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
 - **Visual** Coachmark · .cds--btn · color #0f62fe → #ffffff (inherited from Button)
 - **Visual** Coachmark · .cds--btn · display inline-flex → flex (inherited from Button)
 - **Visual** Coachmark · .cds--btn · margin 0px → 16px 0px 0px
-- **Visual** Coachmark · .cds--btn · padding 0px → 5.99996px 63px 5.99996px 15px
-- **Layout** Coachmark · .cds--btn · width 32px → 116.81px (+84.81px) (inherited from Button)
-- **Structure** Coachmark · .cds--coachmark__next--coachmark-content.cds--popover-content element added _(3 stories)_
-- **Structure** Coachmark · .cds--coachmark__next--content-header element added _(3 stories)_
+- **Visual** Coachmark · .cds--btn · padding 0px → 5.99996px 15px
+- **Layout** Coachmark · .cds--btn · width 32px → 68.81px (+36.81px) (inherited from Button)
+- **Structure** Coachmark · .cds--coachmark--coachmark-content.cds--popover-content element added (inherited from Popover) _(3 stories)_
+- **Structure** Coachmark · .cds--coachmark--content-header element added (inherited from Popover) _(3 stories)_
 - **Structure** Coachmark · .cds--tooltip-trigger__wrapper element added (inherited from Tooltip) _(3 stories)_
-- **Structure** Coachmark · .cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--sm.cds--coachmark__next--content-header--close-button.cds--layout--size-sm element added _(3 stories)_
+- **Structure** Coachmark · .cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--sm.cds--coachmark--content-header--close-button.cds--layout--size-sm element added (inherited from Button) _(3 stories)_
 - **Structure** Coachmark · .cds--popover element added (inherited from Popover) _(3 stories)_
-- **Structure** Coachmark · .cds--coachmark__next--content-body element added _(3 stories)_
+- **Structure** Coachmark · .cds--coachmark--content-body element added (inherited from Popover) _(3 stories)_
 - **Structure** Coachmark · .cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip) _(3 stories)_
 - **Structure** Coachmark · .cds--tooltip-trigger__wrapper element removed (inherited from Tooltip) _(3 stories)_
 - **Structure** Coachmark · .cds--popover element removed (inherited from Popover) _(3 stories)_
@@ -1570,7 +1917,7 @@ _Examples · max 45.5% pixels, 3/3 stories differ_
 - **Structure** Coachmark · .cds--link element added (inherited from Link)
 - **Structure** Coachmark · .cds--layout element added
 - **Structure** Coachmark · .cds--layer-one.cds--white element added
-- **Structure** Coachmark · .cds--coachmark__next element added
+- **Structure** Coachmark · .cds--coachmark element added
 - **Structure** Coachmark · .cds--autoalign.cds--popover--auto-align.cds--popover--drop-shadow.cds--popover--high-contrast.cds--popover--open.cds--popover--top.cds--popover-container element added (inherited from Popover)
 - **Structure** Coachmark · .cds--coachmark-beacon.cds--coachmark-beacon-default element added (inherited from Popover)
 - **Structure** Coachmark · .cds--coachmark-beacon__target element added (inherited from Popover)
@@ -1591,11 +1938,12 @@ _Examples · max 45.5% pixels, 3/3 stories differ_
 
 ### Create flows
 
-_Examples · max 2.6% pixels, 11/14 stories differ_
+_Examples · max 22.6% pixels, 13/14 stories differ_
 
 - **API** Create flows · class prefix c4p-- → cds--
 - **API** Create flows · package @carbon/ibm-products → @carbon/react
 - **Visual** Create flows · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(9 stories)_
+- **Visual** Create flows · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(9 stories)_
 - **Visual** Create flows · .cds--progress-line · background-color #c6c6c6 → #e0e0e0 (inherited from ProgressIndicator) _(5 stories)_
 - **Visual** Create flows · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(5 stories)_
 - **Visual** Create flows · .cds--btn-set · background-color #ffffff → transparent (inherited from Button) _(5 stories)_
@@ -1609,18 +1957,21 @@ _Examples · max 2.6% pixels, 11/14 stories differ_
 - **Visual** Create flows · .cds--page-header__breadcrumb-bar.cds--page-header__breadcrumb-bar-border · background-color #ffffff → #f4f4f4 (inherited from PageHeader) _(2 stories)_
 - **Visual** Create flows · .cds--page-header__content · background-color #ffffff → #f4f4f4 (inherited from PageHeader) _(2 stories)_
 - **Visual** Create flows · .cds--page-header.cds--page-header__next · background-color #ffffff → #f4f4f4 (inherited from PageHeader) _(2 stories)_
-- **Visual** Create flows · .cds--page-header.cds--page-header__next::before · background-color #ffffff → #f4f4f4 (inherited from PageHeader) _(2 stories)_
 - **Visual** Create flows · .cds--page-header__breadcrumb-bar.cds--page-header__breadcrumb-bar-border · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from PageHeader) _(2 stories)_
 - **Visual** Create flows · .cds--page-header.cds--page-header__next · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6 (inherited from PageHeader) _(2 stories)_
-- **Visual** Create flows · .cds--truncated-text__text-content · display flow-root → inline _(2 stories)_
-- **Visual** Create flows · .cds--truncated-text__text-content · line-height normal → 36.0002px _(2 stories)_
 - **Visual** Create flows · .cds--side-nav.cds--side-nav__navigation · background-color #f4f4f4 → #ffffff (inherited from UI Shell)
 - **Visual** Create flows · .cds--number__control-btn · border none → 1px solid transparent (inherited from NumberInput)
 - **Visual** Create flows · .cds--number__control-btn · border-radius 0px → 999999px (pill) (inherited from NumberInput)
 - **Visual** Create flows · .cds--number__controls · gap normal normal undefined undefined → 4px 4px undefined undefined (inherited from NumberInput)
 - **Visual** Create flows · .cds--number__controls · margin 0px → 0px 8px 0px 0px (inherited from NumberInput)
+- **Layout** Create flows · .cds--btn · width 224.2px → 192.2px (-32px) (inherited from Button) _(3 stories)_
+- **Layout** Create flows · .cds--btn · width 182.25px → 150.25px (-32px) (inherited from Button) _(2 stories)_
+- **Layout** Create flows · .cds--btn · width 271.17px → 239.17px (-32px) (inherited from Button) _(2 stories)_
 - **Layout** Create flows · .cds--number__control-btn · height 40px → 24px (-16px) (inherited from NumberInput)
+- **Layout** Create flows · .cds--btn · height 65.97px → 48px (-17.97px) (inherited from Button)
 - **Layout** Create flows · .cds--number__control-btn · width 40px → 24px (-16px) (inherited from NumberInput)
+- **Layout** Create flows · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button)
+- **Layout** Create flows · .cds--btn · width 320px → 311.25px (-8.75px) (inherited from Button)
 - **Structure** Create flows · .cds--layout element added _(9 stories)_
 - **Structure** Create flows · .cds--btn-set__fluid-inner.cds--btn-set__fluid-inner--auto-stack element added (inherited from Button) _(5 stories)_
 - **Structure** Create flows · .cds--btn.cds--btn--2xl.cds--btn--ghost.cds--layout--size-2xl element added (inherited from Button) _(5 stories)_
@@ -1629,6 +1980,7 @@ _Examples · max 2.6% pixels, 11/14 stories differ_
 - **Structure** Create flows · .cds--btn.cds--btn--2xl.cds--btn--expressive.cds--btn--ghost.cds--layout--size-2xl element removed (inherited from Button) _(5 stories)_
 - **Structure** Create flows · .cds--btn.cds--btn--2xl.cds--btn--disabled.cds--btn--expressive.cds--btn--secondary.cds--layout--size-2xl element removed (inherited from Button) _(5 stories)_
 - **Structure** Create flows · .cds--btn.cds--btn--2xl.cds--btn--disabled.cds--btn--expressive.cds--btn--primary.cds--layout--size-2xl element removed (inherited from Button) _(5 stories)_
+- **Structure** Create flows · .cds--page-header.cds--page-header__next element removed (inherited from PageHeader) _(2 stories)_
 - **Structure** Create flows · .cds--number__rule-divider element removed (inherited from NumberInput)
 
 ### Date Time Format
@@ -1656,26 +2008,38 @@ _Examples · max 0.3% pixels, 1/1 stories differ_
 
 ### Delete and remove
 
-_Examples · max 2.5% pixels, 5/5 stories differ_
+_Examples · max 18.6% pixels, 5/5 stories differ_
 
 - **API** Delete and remove · package @carbon/ibm-products → @carbon/react
 - **Visual** Delete and remove · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(5 stories)_
+- **Visual** Delete and remove · .cds--btn · padding 9.99996px 63px 9.99996px 15px → 9.99996px 19px _(5 stories)_
+- **Visual** Delete and remove · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button)
+- **Layout** Delete and remove · .cds--btn · width 122.97px → 82.97px (-40px) (inherited from Button) _(3 stories)_
+- **Layout** Delete and remove · .cds--btn · width 141.61px → 101.61px (-40px) (inherited from Button)
+- **Layout** Delete and remove · .cds--btn · width 122.97px → 110.97px (-12px) (inherited from Button)
 - **Structure** Delete and remove · .cds--layout element added _(5 stories)_
 
 ### ExportModal
 
-_Examples · max 2.6% pixels, 3/3 stories differ_
+_Examples · max 14.2% pixels, 3/3 stories differ_
 
 - **API** ExportModal · package @carbon/ibm-products → @carbon/react
 - **Visual** ExportModal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(3 stories)_
+- **Visual** ExportModal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(3 stories)_
+- **Layout** ExportModal · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button) _(3 stories)_
 - **Structure** ExportModal · .cds--layout element added _(3 stories)_
 
 ### Generate an API Key
 
-_Examples · max 3.0% pixels, 7/7 stories differ_
+_Examples · max 15.8% pixels, 7/7 stories differ_
 
 - **API** Generate an API Key · package @carbon/ibm-products → @carbon/react
 - **Visual** Generate an API Key · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(7 stories)_
+- **Visual** Generate an API Key · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(7 stories)_
+- **Layout** Generate an API Key · .cds--btn · width 157.92px → 125.92px (-32px) (inherited from Button) _(3 stories)_
+- **Layout** Generate an API Key · .cds--btn · width 194.56px → 162.56px (-32px) (inherited from Button) _(2 stories)_
+- **Layout** Generate an API Key · .cds--btn · width 192.56px → 160.56px (-32px) (inherited from Button)
+- **Layout** Generate an API Key · .cds--btn · width 140.28px → 108.28px (-32px) (inherited from Button)
 - **Structure** Generate an API Key · .cds--layout element added _(7 stories)_
 
 ### GetStartedCard
@@ -1731,11 +2095,14 @@ _Examples_
 
 ### Saving
 
-_Examples · max 4.1% pixels, 1/2 stories differ_
+_Examples · max 18.0% pixels, 1/2 stories differ_
 
 - **API** Saving · package @carbon/ibm-products → @carbon/react
 - **Visual** Saving · .cds--text-area · background-color #ffffff → #f4f4f4 (inherited from TextArea)
 - **Visual** Saving · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)
+- **Visual** Saving · .cds--btn__icon · margin 1px 0px 0px → 1.00004px 0px 1.00004px 16px (inherited from Button)
+- **Visual** Saving · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Layout** Saving · .cds--btn · width 123.97px → 91.97px (-32px) (inherited from Button)
 - **Structure** Saving · .cds--layout element added _(2 stories)_
 
 ### Web Terminal
@@ -1768,15 +2135,19 @@ _Preview_
 
 ### makeDraggable
 
-_Utilities · max 7.0% pixels, 2/2 stories differ_
+_Utilities · max 7.1% pixels, 2/2 stories differ_
 
 - **API** makeDraggable · package @carbon/ibm-products → @carbon/react
 - **Visual** makeDraggable · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(2 stories)_
+- **Visual** makeDraggable · .cds--btn · padding 14px 15px → 14px 23px (inherited from Button) _(2 stories)_
 - **Visual** makeDraggable · .cds--popover-content · background-color #ffffff → #f4f4f4 (inherited from Popover)
 - **Visual** makeDraggable · .cds--btn · border 1px solid transparent → none
 - **Visual** makeDraggable · .cds--popover-content · border-radius 2px → 8px (inherited from Popover)
+- **Visual** makeDraggable · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)
+- **Layout** makeDraggable · .cds--btn · width 48px → 64px (+16px) (inherited from Button) _(2 stories)_
 - **Layout** makeDraggable · .cds--popover-content · height 140px → 136px (-4px) (inherited from Popover)
-- **Layout** makeDraggable · .cds--btn · width 48px → 46px (-2px) (inherited from Button)
+- **Layout** makeDraggable · .cds--btn · width 48px → 62px (+14px) (inherited from Button)
+- **Layout** makeDraggable · .cds--btn · width 121.97px → 89.97px (-32px) (inherited from Button)
 - **Structure** makeDraggable · .cds--layout element added _(2 stories)_
 
 ### ScrollGradient
@@ -1886,12 +2257,7 @@ _Deprecated_
 - **Story** preview_Pagination · story removed: with no sizer, child input, or child selector
 - **Story** preview_Pagination · story removed: Playground
 
-## Unchanged (31)
-
-### Accordion
-
-_Components · max 0.0% pixels, 0/4 stories differ_
-
+## Unchanged (28)
 
 ### AILabel
 
@@ -1936,11 +2302,6 @@ _Components · max 0.0% pixels, 0/2 stories differ_
 ### IdPrefix
 
 _Components · max 0.0% pixels, 0/1 stories differ_
-
-
-### InlineLoading
-
-_Components · max 0.0% pixels, 0/2 stories differ_
 
 
 ### Layer
@@ -2029,11 +2390,6 @@ _Hooks · max 0.0% pixels, 0/2 stories differ_
 ### Stack
 
 _Layout · max 0.0% pixels, 0/2 stories differ_
-
-
-### preview__ChatButton
-
-_Preview · max 0.0% pixels, 0/2 stories differ_
 
 
 ### StatusIndicators

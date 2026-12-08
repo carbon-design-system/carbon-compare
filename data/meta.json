@@ -1,9 +1,9 @@
 {
  "releases": {
-  "v12": "v12.0.0-alpha.29",
+  "v12": "v12.0.0-alpha.30",
   "v11": "v11.122.1"
  },
- "capturedAt": "2026-12-05T00:41:44.581Z",
+ "capturedAt": "2026-12-08T00:41:05.881Z",
  "viewport": {
   "width": 1280,
   "height": 800
@@ -22,9 +22,9 @@
   },
   "v12": {
    "url": "https://v12-react.carbondesignsystem.com",
-   "iframeCss": "https://v12-react.carbondesignsystem.com/assets/iframe-BnSL9mvV.css",
-   "indexHash": "f9166f1162aa",
-   "fingerprint": "9a462a3cc32e"
+   "iframeCss": "https://v12-react.carbondesignsystem.com/assets/iframe-CfYDJydN.css",
+   "indexHash": "671eddd64d2d",
+   "fingerprint": "811f171b532c"
   },
   "ibmp": {
    "url": "https://ibm-products.carbondesignsystem.com",
@@ -74,5 +74,5 @@
   "outline-color",
   "outline-offset"
  ],
- "buildKey": "33172938dfeb:e5570510e97d:9a462a3cc32e:64b07d8a"
+ "buildKey": "33172938dfeb:e5570510e97d:811f171b532c:64b07d8a"
 }
