@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T00:46:51.204Z",
- "count": 622,
+ "generatedAt": "2026-12-16T16:31:10.103Z",
+ "count": 639,
  "stories": [
   {
    "id": "components-accordion--controlled",
@@ -4375,7 +4375,7 @@
    "name": "Default",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:11.602Z",
+   "capturedAt": "2026-12-16T16:24:58.884Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4412,7 +4412,7 @@
    "name": "Range With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:16.126Z",
+   "capturedAt": "2026-12-16T16:24:59.468Z",
    "error": null,
    "elements": {
     "before": 67,
@@ -4449,7 +4449,7 @@
    "name": "Range With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:16.596Z",
+   "capturedAt": "2026-12-16T16:25:01.592Z",
    "error": null,
    "elements": {
     "before": 201,
@@ -4560,7 +4560,7 @@
    "name": "Single With Calendar",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:18.268Z",
+   "capturedAt": "2026-12-16T16:25:04.175Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -4597,7 +4597,7 @@
    "name": "Single With Calendar With Layer",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:18.688Z",
+   "capturedAt": "2026-12-16T16:25:05.613Z",
    "error": null,
    "elements": {
     "before": 186,
@@ -4671,7 +4671,7 @@
    "name": "With AI Label",
    "component": "DatePicker",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:20.319Z",
+   "capturedAt": "2026-12-16T16:25:10.104Z",
    "error": null,
    "elements": {
     "before": 97,
@@ -5633,7 +5633,7 @@
    "name": "Range With Calendar",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:37.552Z",
+   "capturedAt": "2026-12-16T16:25:32.924Z",
    "error": null,
    "elements": {
     "before": 74,
@@ -5707,7 +5707,7 @@
    "name": "Single",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:37.948Z",
+   "capturedAt": "2026-12-16T16:25:34.060Z",
    "error": null,
    "elements": {
     "before": 69,
@@ -5929,7 +5929,7 @@
    "name": "Default",
    "component": "Fluid Components",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:41.983Z",
+   "capturedAt": "2026-12-16T16:25:40.892Z",
    "error": null,
    "elements": {
     "before": 251,
@@ -6817,7 +6817,7 @@
    "name": "Default",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:52.676Z",
+   "capturedAt": "2026-12-16T16:25:57.825Z",
    "error": null,
    "elements": {
     "before": 252,
@@ -6854,7 +6854,7 @@
    "name": "With AI Label",
    "component": "Form",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:42:55.014Z",
+   "capturedAt": "2026-12-16T16:26:00.843Z",
    "error": null,
    "elements": {
     "before": 750,
@@ -6891,24 +6891,24 @@
    "name": "Default",
    "component": "FormGroup",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:53:08.987Z",
+   "capturedAt": "2026-12-16T16:25:55.314Z",
    "error": null,
    "elements": {
-    "before": 39,
+    "before": 25,
     "v12": 25
    },
    "pixel": {
-    "diffPixels": 8721,
-    "totalPixels": 161136,
-    "ratio": 0.05412,
+    "diffPixels": 0,
+    "totalPixels": 21600,
+    "ratio": 0,
     "size": {
      "before": [
-      432,
-      373
+      150,
+      144
      ],
      "v12": [
-      432,
-      373
+      150,
+      144
      ]
     },
     "sizeChanged": false
@@ -7631,7 +7631,7 @@
    "name": "Default",
    "component": "Menu",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:53:24.116Z",
+   "capturedAt": "2026-12-16T16:26:12.321Z",
    "error": null,
    "elements": {
     "before": 77,
@@ -8112,16 +8112,16 @@
    "name": "With AI Label",
    "component": "Modal",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:43:10.417Z",
+   "capturedAt": "2026-12-16T16:26:20.706Z",
    "error": null,
    "elements": {
-    "before": 79,
-    "v12": 77
+    "before": 78,
+    "v12": 76
    },
    "pixel": {
-    "diffPixels": 28676,
+    "diffPixels": 26001,
     "totalPixels": 1024000,
-    "ratio": 0.028,
+    "ratio": 0.02539,
     "size": {
      "before": [
       1280,
@@ -13070,10 +13070,10 @@
    "name": "Default",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:05.678Z",
+   "capturedAt": "2026-12-16T16:27:45.113Z",
    "error": null,
    "elements": {
-    "before": 163,
+    "before": 169,
     "v12": 159
    },
    "pixel": {
@@ -13107,16 +13107,16 @@
    "name": "Narrow Tearsheet",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:06.000Z",
+   "capturedAt": "2026-12-16T16:27:44.737Z",
    "error": null,
    "elements": {
-    "before": 163,
+    "before": 175,
     "v12": 165
    },
    "pixel": {
-    "diffPixels": 21995,
+    "diffPixels": 20424,
     "totalPixels": 1024000,
-    "ratio": 0.02148,
+    "ratio": 0.01995,
     "size": {
      "before": [
       1280,
@@ -13144,7 +13144,7 @@
    "name": "Stacking Narrow Tearsheets",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:04.778Z",
+   "capturedAt": "2026-12-16T16:27:42.628Z",
    "error": null,
    "elements": {
     "before": 80,
@@ -13181,7 +13181,7 @@
    "name": "Stacking Tearsheet",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:05.407Z",
+   "capturedAt": "2026-12-16T16:27:42.363Z",
    "error": null,
    "elements": {
     "before": 81,
@@ -13218,7 +13218,7 @@
    "name": "Stacking With Different Sizes",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:08.504Z",
+   "capturedAt": "2026-12-16T16:27:42.902Z",
    "error": null,
    "elements": {
     "before": 81,
@@ -13255,16 +13255,16 @@
    "name": "With Custom Footer Actions",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:09.579Z",
+   "capturedAt": "2026-12-16T16:27:43.767Z",
    "error": null,
    "elements": {
-    "before": 111,
+    "before": 119,
     "v12": 113
    },
    "pixel": {
-    "diffPixels": 51441,
+    "diffPixels": 41663,
     "totalPixels": 1024000,
-    "ratio": 0.05024,
+    "ratio": 0.04069,
     "size": {
      "before": [
       1280,
@@ -13292,16 +13292,16 @@
    "name": "With Influencer",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:15.093Z",
+   "capturedAt": "2026-12-16T16:27:58.216Z",
    "error": null,
    "elements": {
-    "before": 185,
+    "before": 202,
     "v12": 192
    },
    "pixel": {
-    "diffPixels": 40545,
+    "diffPixels": 33071,
     "totalPixels": 1024000,
-    "ratio": 0.03959,
+    "ratio": 0.0323,
     "size": {
      "before": [
       1280,
@@ -13329,10 +13329,10 @@
    "name": "With Steps",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:14.365Z",
+   "capturedAt": "2026-12-16T16:27:55.208Z",
    "error": null,
    "elements": {
-    "before": 91,
+    "before": 97,
     "v12": 95
    },
    "pixel": {
@@ -13366,7 +13366,7 @@
    "name": "With Steps And Horizontal Progress Indicator",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:16.916Z",
+   "capturedAt": "2026-12-16T16:27:55.659Z",
    "error": null,
    "elements": {
     "before": 89,
@@ -13403,16 +13403,16 @@
    "name": "With Tabs",
    "component": "Tearsheet",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:44:20.541Z",
+   "capturedAt": "2026-12-16T16:27:58.899Z",
    "error": null,
    "elements": {
-    "before": 119,
-    "v12": 123
+    "before": 126,
+    "v12": 124
    },
    "pixel": {
-    "diffPixels": 17633,
+    "diffPixels": 20754,
     "totalPixels": 1024000,
-    "ratio": 0.01722,
+    "ratio": 0.02027,
     "size": {
      "before": [
       1280,
@@ -15059,43 +15059,6 @@
     "before": "shots/v11/components-toggle--with-accessible-labels.png",
     "v12": "shots/v12/components-toggle--with-accessible-labels.png",
     "diff": "shots/diff/components-toggle--with-accessible-labels.png"
-   }
-  },
-  {
-   "id": "components-toggle-feature-flag--toggle",
-   "v11Id": "components-toggle-feature-flag--toggle",
-   "title": "Components/Toggle/Feature Flag",
-   "name": "Toggle",
-   "component": "Toggle",
-   "match": "exact",
-   "capturedAt": "2026-12-03T23:55:46.547Z",
-   "error": null,
-   "elements": {
-    "before": 9,
-    "v12": 9
-   },
-   "pixel": {
-    "diffPixels": 0,
-    "totalPixels": 171920,
-    "ratio": 0,
-    "size": {
-     "before": [
-      1228,
-      140
-     ],
-     "v12": [
-      1228,
-      140
-     ]
-    },
-    "sizeChanged": false
-   },
-   "base": "v11",
-   "baseId": "components-toggle-feature-flag--toggle",
-   "shots": {
-    "before": "shots/v11/components-toggle-feature-flag--toggle.png",
-    "v12": "shots/v12/components-toggle-feature-flag--toggle.png",
-    "diff": "shots/diff/components-toggle-feature-flag--toggle.png"
    }
   },
   {
@@ -17356,22 +17319,59 @@
    }
   },
   {
+   "id": "examples-emptystate--default",
+   "v11Id": "examples-emptystate--default",
+   "title": "Examples/EmptyState",
+   "name": "Default",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:03.079Z",
+   "error": null,
+   "elements": {
+    "before": 5,
+    "v12": 5
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 22152,
+    "ratio": 0,
+    "size": {
+     "before": [
+      284,
+      78
+     ],
+     "v12": [
+      284,
+      78
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--default",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--default.png",
+    "v12": "shots/v12/examples-emptystate--default.png",
+    "diff": "shots/diff/examples-emptystate--default.png"
+   }
+  },
+  {
    "id": "examples-emptystate--empty-state-in-ui",
    "v11Id": "examples-emptystate--empty-state-in-ui",
    "title": "Examples/EmptyState",
    "name": "Empty State in a UI",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:03.905Z",
+   "capturedAt": "2026-12-16T16:29:06.229Z",
    "error": null,
    "elements": {
-    "before": 107,
+    "before": 109,
     "v12": 109
    },
    "pixel": {
-    "diffPixels": 2159,
+    "diffPixels": 2140,
     "totalPixels": 943360,
-    "ratio": 0.00229,
+    "ratio": 0.00227,
     "size": {
      "before": [
       1280,
@@ -17399,16 +17399,16 @@
    "name": "Empty State unit with isometric illustration",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:03.052Z",
+   "capturedAt": "2026-12-16T16:29:05.055Z",
    "error": null,
    "elements": {
-    "before": 8,
+    "before": 9,
     "v12": 9
    },
    "pixel": {
-    "diffPixels": 218,
+    "diffPixels": 214,
     "totalPixels": 98366,
-    "ratio": 0.00222,
+    "ratio": 0.00218,
     "size": {
      "before": [
       359,
@@ -17436,10 +17436,10 @@
    "name": "Empty State unit with pictogram illustration",
    "component": "EmptyState",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:03.232Z",
+   "capturedAt": "2026-12-16T16:29:05.231Z",
    "error": null,
    "elements": {
-    "before": 8,
+    "before": 9,
     "v12": 9
    },
    "pixel": {
@@ -17464,6 +17464,228 @@
     "before": "shots/v11/examples-emptystate--empty-state-pictogram.png",
     "v12": "shots/v12/examples-emptystate--empty-state-pictogram.png",
     "diff": "shots/diff/examples-emptystate--empty-state-pictogram.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--error-empty-state",
+   "v11Id": "examples-emptystate--error-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "Error empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:05.390Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--error-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--error-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--error-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--error-empty-state.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--no-data-empty-state",
+   "v11Id": "examples-emptystate--no-data-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "No data empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:05.585Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--no-data-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--no-data-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--no-data-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--no-data-empty-state.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--no-tags-empty-state",
+   "v11Id": "examples-emptystate--no-tags-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "No tags empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:05.980Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--no-tags-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--no-tags-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--no-tags-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--no-tags-empty-state.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--not-found-empty-state",
+   "v11Id": "examples-emptystate--not-found-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "Not found empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:06.883Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--not-found-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--not-found-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--not-found-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--not-found-empty-state.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--notifications-empty-state",
+   "v11Id": "examples-emptystate--notifications-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "Notifications empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:07.318Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--notifications-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--notifications-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--notifications-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--notifications-empty-state.png"
+   }
+  },
+  {
+   "id": "examples-emptystate--unauthorized-empty-state",
+   "v11Id": "examples-emptystate--unauthorized-empty-state",
+   "title": "Examples/EmptyState",
+   "name": "Unauthorized empty state",
+   "component": "EmptyState",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:08.184Z",
+   "error": null,
+   "elements": {
+    "before": 6,
+    "v12": 6
+   },
+   "pixel": {
+    "diffPixels": 0,
+    "totalPixels": 65424,
+    "ratio": 0,
+    "size": {
+     "before": [
+      376,
+      174
+     ],
+     "v12": [
+      376,
+      174
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "examples-emptystate--unauthorized-empty-state",
+   "shots": {
+    "before": "shots/v11/examples-emptystate--unauthorized-empty-state.png",
+    "v12": "shots/v12/examples-emptystate--unauthorized-empty-state.png",
+    "diff": "shots/diff/examples-emptystate--unauthorized-empty-state.png"
    }
   },
   {
@@ -17658,11 +17880,11 @@
    "name": "Clickable",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:28.461Z",
+   "capturedAt": "2026-12-16T16:29:13.201Z",
    "error": null,
    "elements": {
-    "before": 59,
-    "v12": 59
+    "before": 60,
+    "v12": 60
    },
    "pixel": {
     "diffPixels": 11745,
@@ -17695,11 +17917,11 @@
    "name": "Default",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:28.748Z",
+   "capturedAt": "2026-12-16T16:29:13.102Z",
    "error": null,
    "elements": {
-    "before": 54,
-    "v12": 54
+    "before": 55,
+    "v12": 55
    },
    "pixel": {
     "diffPixels": 1164,
@@ -17732,7 +17954,7 @@
    "name": "Disabled",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:06.022Z",
+   "capturedAt": "2026-12-16T16:29:13.658Z",
    "error": null,
    "elements": {
     "before": 21,
@@ -17806,11 +18028,11 @@
    "name": "With AI Label",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:06.593Z",
+   "capturedAt": "2026-12-16T16:29:15.732Z",
    "error": null,
    "elements": {
-    "before": 90,
-    "v12": 90
+    "before": 91,
+    "v12": 91
    },
    "pixel": {
     "diffPixels": 504,
@@ -17843,7 +18065,7 @@
    "name": "With Densities",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:07.600Z",
+   "capturedAt": "2026-12-16T16:29:16.195Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -17880,7 +18102,7 @@
    "name": "With Flush Body",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:33.344Z",
+   "capturedAt": "2026-12-16T16:29:16.731Z",
    "error": null,
    "elements": {
     "before": 16,
@@ -17917,11 +18139,11 @@
    "name": "With Header Actions",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:09.572Z",
+   "capturedAt": "2026-12-16T16:29:20.088Z",
    "error": null,
    "elements": {
-    "before": 249,
-    "v12": 249
+    "before": 254,
+    "v12": 254
    },
    "pixel": {
     "diffPixels": 909,
@@ -17954,11 +18176,11 @@
    "name": "With Header Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:33.994Z",
+   "capturedAt": "2026-12-16T16:29:19.255Z",
    "error": null,
    "elements": {
-    "before": 70,
-    "v12": 70
+    "before": 71,
+    "v12": 71
    },
    "pixel": {
     "diffPixels": 0,
@@ -17991,7 +18213,7 @@
    "name": "With Horizontal Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:10.438Z",
+   "capturedAt": "2026-12-16T16:29:21.112Z",
    "error": null,
    "elements": {
     "before": 62,
@@ -18028,11 +18250,11 @@
    "name": "With Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:10.662Z",
+   "capturedAt": "2026-12-16T16:29:22.680Z",
    "error": null,
    "elements": {
-    "before": 113,
-    "v12": 113
+    "before": 115,
+    "v12": 115
    },
    "pixel": {
     "diffPixels": 825,
@@ -18065,7 +18287,7 @@
    "name": "With Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:10.756Z",
+   "capturedAt": "2026-12-16T16:29:22.066Z",
    "error": null,
    "elements": {
     "before": 38,
@@ -18102,7 +18324,7 @@
    "name": "With Title Leading Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:36.852Z",
+   "capturedAt": "2026-12-16T16:29:21.585Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -18139,24 +18361,24 @@
    "name": "With Title Media",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:38.879Z",
+   "capturedAt": "2026-12-16T16:29:25.982Z",
    "error": null,
    "elements": {
-    "before": 100,
-    "v12": 100
+    "before": 102,
+    "v12": 102
    },
    "pixel": {
     "diffPixels": 0,
-    "totalPixels": 324480,
+    "totalPixels": 344448,
     "ratio": 0,
     "size": {
      "before": [
       1248,
-      260
+      276
      ],
      "v12": [
       1248,
-      260
+      276
      ]
     },
     "sizeChanged": false
@@ -18176,7 +18398,7 @@
    "name": "With Title Trailing Icon",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:40.101Z",
+   "capturedAt": "2026-12-16T16:29:26.275Z",
    "error": null,
    "elements": {
     "before": 26,
@@ -18213,7 +18435,7 @@
    "name": "With Truncated Title",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:40.987Z",
+   "capturedAt": "2026-12-16T16:29:29.126Z",
    "error": null,
    "elements": {
     "before": 28,
@@ -18250,7 +18472,7 @@
    "name": "With Video",
    "component": "preview__Card",
    "match": "exact",
-   "capturedAt": "2026-12-03T23:56:40.988Z",
+   "capturedAt": "2026-12-16T16:29:30.795Z",
    "error": null,
    "elements": {
     "before": 23,
@@ -18944,6 +19166,450 @@
     "before": "shots/v11/preview-preview-overflowmenuv2--overflow-menu-v-2.png",
     "v12": "shots/v12/preview-preview-overflowmenuv2--overflow-menu-v-2.png",
     "diff": "shots/diff/preview-preview-overflowmenuv2--overflow-menu-v-2.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--default",
+   "v11Id": "preview-preview-sidepanel--default",
+   "title": "Preview/preview__SidePanel",
+   "name": "Default",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:39.743Z",
+   "error": null,
+   "elements": {
+    "before": 87,
+    "v12": 87
+   },
+   "pixel": {
+    "diffPixels": 3179,
+    "totalPixels": 1024000,
+    "ratio": 0.0031,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--default",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--default.png",
+    "v12": "shots/v12/preview-preview-sidepanel--default.png",
+    "diff": "shots/diff/preview-preview-sidepanel--default.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--slide-in-variant",
+   "v11Id": "preview-preview-sidepanel--slide-in-variant",
+   "title": "Preview/preview__SidePanel",
+   "name": "Slide In Variant",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:40.087Z",
+   "error": null,
+   "elements": {
+    "before": 86,
+    "v12": 86
+   },
+   "pixel": {
+    "diffPixels": 2740,
+    "totalPixels": 1024000,
+    "ratio": 0.00268,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--slide-in-variant",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--slide-in-variant.png",
+    "v12": "shots/v12/preview-preview-sidepanel--slide-in-variant.png",
+    "diff": "shots/diff/preview-preview-sidepanel--slide-in-variant.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--static-title",
+   "v11Id": "preview-preview-sidepanel--static-title",
+   "title": "Preview/preview__SidePanel",
+   "name": "Static Title",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:40.759Z",
+   "error": null,
+   "elements": {
+    "before": 87,
+    "v12": 87
+   },
+   "pixel": {
+    "diffPixels": 3179,
+    "totalPixels": 1024000,
+    "ratio": 0.0031,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--static-title",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--static-title.png",
+    "v12": "shots/v12/preview-preview-sidepanel--static-title.png",
+    "diff": "shots/diff/preview-preview-sidepanel--static-title.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-ai-label",
+   "v11Id": "preview-preview-sidepanel--with-ai-label",
+   "title": "Preview/preview__SidePanel",
+   "name": "With AI Label",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:41.231Z",
+   "error": null,
+   "elements": {
+    "before": 93,
+    "v12": 93
+   },
+   "pixel": {
+    "diffPixels": 2546,
+    "totalPixels": 1024000,
+    "ratio": 0.00249,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-ai-label",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-ai-label.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-ai-label.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-ai-label.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-header-actions",
+   "v11Id": "preview-preview-sidepanel--with-header-actions",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Header Actions",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:42.722Z",
+   "error": null,
+   "elements": {
+    "before": 134,
+    "v12": 134
+   },
+   "pixel": {
+    "diffPixels": 4745,
+    "totalPixels": 1024000,
+    "ratio": 0.00463,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-header-actions",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-header-actions.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-header-actions.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-header-actions.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+   "v11Id": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Header Actions And AI Label",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:42.798Z",
+   "error": null,
+   "elements": {
+    "before": 128,
+    "v12": 128
+   },
+   "pixel": {
+    "diffPixels": 2546,
+    "totalPixels": 1024000,
+    "ratio": 0.00249,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-header-actions-and-ai-label.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-header-actions-and-ai-label.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-header-actions-and-ai-label.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-icon-header",
+   "v11Id": "preview-preview-sidepanel--with-icon-header",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Icon Header",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:50.953Z",
+   "error": null,
+   "elements": {
+    "before": 87,
+    "v12": 87
+   },
+   "pixel": {
+    "diffPixels": 3177,
+    "totalPixels": 1024000,
+    "ratio": 0.0031,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-icon-header",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-icon-header.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-icon-header.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-icon-header.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-multi-step-navigation",
+   "v11Id": "preview-preview-sidepanel--with-multi-step-navigation",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Multi Step Navigation",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:51.104Z",
+   "error": null,
+   "elements": {
+    "before": 47,
+    "v12": 47
+   },
+   "pixel": {
+    "diffPixels": 3364,
+    "totalPixels": 1024000,
+    "ratio": 0.00329,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-multi-step-navigation",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-multi-step-navigation.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-multi-step-navigation.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-multi-step-navigation.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-nav-bar",
+   "v11Id": "preview-preview-sidepanel--with-nav-bar",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Nav Bar",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:51.829Z",
+   "error": null,
+   "elements": {
+    "before": 115,
+    "v12": 115
+   },
+   "pixel": {
+    "diffPixels": 6470,
+    "totalPixels": 1024000,
+    "ratio": 0.00632,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-nav-bar",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-nav-bar.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-nav-bar.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-nav-bar.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-title-media",
+   "v11Id": "preview-preview-sidepanel--with-title-media",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Title Media",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:52.305Z",
+   "error": null,
+   "elements": {
+    "before": 84,
+    "v12": 84
+   },
+   "pixel": {
+    "diffPixels": 3178,
+    "totalPixels": 1024000,
+    "ratio": 0.0031,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-title-media",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-title-media.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-title-media.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-title-media.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--with-toolbar-actions",
+   "v11Id": "preview-preview-sidepanel--with-toolbar-actions",
+   "title": "Preview/preview__SidePanel",
+   "name": "With Toolbar Actions",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:53.002Z",
+   "error": null,
+   "elements": {
+    "before": 123,
+    "v12": 123
+   },
+   "pixel": {
+    "diffPixels": 3553,
+    "totalPixels": 1024000,
+    "ratio": 0.00347,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--with-toolbar-actions",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--with-toolbar-actions.png",
+    "v12": "shots/v12/preview-preview-sidepanel--with-toolbar-actions.png",
+    "diff": "shots/diff/preview-preview-sidepanel--with-toolbar-actions.png"
+   }
+  },
+  {
+   "id": "preview-preview-sidepanel--without-title",
+   "v11Id": "preview-preview-sidepanel--without-title",
+   "title": "Preview/preview__SidePanel",
+   "name": "Without Title",
+   "component": "preview__SidePanel",
+   "match": "exact",
+   "capturedAt": "2026-12-16T16:29:53.900Z",
+   "error": null,
+   "elements": {
+    "before": 71,
+    "v12": 71
+   },
+   "pixel": {
+    "diffPixels": 3312,
+    "totalPixels": 1024000,
+    "ratio": 0.00323,
+    "size": {
+     "before": [
+      1280,
+      800
+     ],
+     "v12": [
+      1280,
+      800
+     ]
+    },
+    "sizeChanged": false
+   },
+   "base": "v11",
+   "baseId": "preview-preview-sidepanel--without-title",
+   "shots": {
+    "before": "shots/v11/preview-preview-sidepanel--without-title.png",
+    "v12": "shots/v12/preview-preview-sidepanel--without-title.png",
+    "diff": "shots/diff/preview-preview-sidepanel--without-title.png"
    }
   },
   {
@@ -19841,7 +20507,7 @@
    "name": "Default",
    "component": "NotificationsPanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:38.361Z",
+   "capturedAt": "2026-12-16T16:30:16.586Z",
    "error": null,
    "elements": {
     "before": 299,
@@ -19878,16 +20544,16 @@
    "name": "Multi-step panel",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:37.160Z",
+   "capturedAt": "2026-12-16T16:30:14.722Z",
    "error": null,
    "elements": {
     "before": 34,
     "v12": 34
    },
    "pixel": {
-    "diffPixels": 93379,
+    "diffPixels": 124244,
     "totalPixels": 1024000,
-    "ratio": 0.09119,
+    "ratio": 0.12133,
     "size": {
      "before": [
       1280,
@@ -19915,16 +20581,16 @@
    "name": "Slide in",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:38.639Z",
+   "capturedAt": "2026-12-16T16:30:15.907Z",
    "error": null,
    "elements": {
     "before": 74,
     "v12": 74
    },
    "pixel": {
-    "diffPixels": 92405,
+    "diffPixels": 121037,
     "totalPixels": 1024000,
-    "ratio": 0.09024,
+    "ratio": 0.1182,
     "size": {
      "before": [
       1280,
@@ -19952,16 +20618,16 @@
    "name": "Slide over",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:39.522Z",
+   "capturedAt": "2026-12-16T16:30:16.457Z",
    "error": null,
    "elements": {
     "before": 75,
     "v12": 75
    },
    "pixel": {
-    "diffPixels": 94421,
+    "diffPixels": 127752,
     "totalPixels": 1024000,
-    "ratio": 0.09221,
+    "ratio": 0.12476,
     "size": {
      "before": [
       1280,
@@ -19989,16 +20655,16 @@
    "name": "Specify element to have initial focus",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:40.109Z",
+   "capturedAt": "2026-12-16T16:30:17.080Z",
    "error": null,
    "elements": {
     "before": 73,
     "v12": 73
    },
    "pixel": {
-    "diffPixels": 94036,
+    "diffPixels": 125172,
     "totalPixels": 1024000,
-    "ratio": 0.09183,
+    "ratio": 0.12224,
     "size": {
      "before": [
       1280,
@@ -20026,16 +20692,16 @@
    "name": "With action toolbar",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:40.688Z",
+   "capturedAt": "2026-12-16T16:30:17.921Z",
    "error": null,
    "elements": {
     "before": 90,
-    "v12": 74
+    "v12": 91
    },
    "pixel": {
-    "diffPixels": 110113,
+    "diffPixels": 103087,
     "totalPixels": 1024000,
-    "ratio": 0.10753,
+    "ratio": 0.10067,
     "size": {
      "before": [
       1280,
@@ -20063,16 +20729,16 @@
    "name": "With AI Label",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:44.715Z",
+   "capturedAt": "2026-12-16T16:30:24.974Z",
    "error": null,
    "elements": {
     "before": 84,
     "v12": 84
    },
    "pixel": {
-    "diffPixels": 92949,
+    "diffPixels": 124411,
     "totalPixels": 1024000,
-    "ratio": 0.09077,
+    "ratio": 0.1215,
     "size": {
      "before": [
       1280,
@@ -20100,16 +20766,16 @@
    "name": "With static title",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:46.353Z",
+   "capturedAt": "2026-12-16T16:30:27.661Z",
    "error": null,
    "elements": {
     "before": 75,
     "v12": 75
    },
    "pixel": {
-    "diffPixels": 94522,
+    "diffPixels": 128084,
     "totalPixels": 1024000,
-    "ratio": 0.09231,
+    "ratio": 0.12508,
     "size": {
      "before": [
       1280,
@@ -20137,16 +20803,16 @@
    "name": "Without title",
    "component": "SidePanel",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:47.000Z",
+   "capturedAt": "2026-12-16T16:30:28.451Z",
    "error": null,
    "elements": {
     "before": 72,
     "v12": 72
    },
    "pixel": {
-    "diffPixels": 97151,
+    "diffPixels": 125143,
     "totalPixels": 1024000,
-    "ratio": 0.09487,
+    "ratio": 0.12221,
     "size": {
      "before": [
       1280,
@@ -20396,16 +21062,16 @@
    "name": "User Avatars With Overflow Count",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:51.601Z",
+   "capturedAt": "2026-12-16T16:30:35.199Z",
    "error": null,
    "elements": {
     "before": 115,
     "v12": 113
    },
    "pixel": {
-    "diffPixels": 452,
+    "diffPixels": 414,
     "totalPixels": 157696,
-    "ratio": 0.00287,
+    "ratio": 0.00263,
     "size": {
      "before": [
       1232,
@@ -20433,16 +21099,16 @@
    "name": "User Avatars With Overflow Modal",
    "component": "TagOverflow",
    "match": "exact",
-   "capturedAt": "2026-12-08T00:45:51.642Z",
+   "capturedAt": "2026-12-16T16:30:35.696Z",
    "error": null,
    "elements": {
     "before": 161,
     "v12": 159
    },
    "pixel": {
-    "diffPixels": 644,
+    "diffPixels": 567,
     "totalPixels": 157696,
-    "ratio": 0.00408,
+    "ratio": 0.0036,
     "size": {
      "before": [
       1232,
@@ -21802,16 +22468,16 @@
    "name": "Date Time Format",
    "component": "Date Time Format",
    "match": "name",
-   "capturedAt": "2026-12-08T00:46:33.281Z",
+   "capturedAt": "2026-12-16T16:30:56.711Z",
    "error": null,
    "elements": {
     "before": 81,
     "v12": 82
    },
    "pixel": {
-    "diffPixels": 1941,
+    "diffPixels": 1882,
     "totalPixels": 739840,
-    "ratio": 0.00262,
+    "ratio": 0.00254,
     "size": {
      "before": [
       1280,
@@ -22015,43 +22681,6 @@
     "before": "shots/ibmp/examples-delete-and-remove--medium-impact-deletion.png",
     "v12": "shots/v12/examples-delete-and-remove--medium-impact-deletion.png",
     "diff": "shots/diff/examples-delete-and-remove--medium-impact-deletion.png"
-   }
-  },
-  {
-   "id": "examples-emptystate--default",
-   "v11Id": null,
-   "title": "Examples/EmptyState",
-   "name": "Default",
-   "component": "EmptyState",
-   "match": "name",
-   "capturedAt": "2026-12-08T00:46:36.139Z",
-   "error": null,
-   "elements": {
-    "before": 4,
-    "v12": 5
-   },
-   "pixel": {
-    "diffPixels": 1122,
-    "totalPixels": 24424,
-    "ratio": 0.04594,
-    "size": {
-     "before": [
-      284,
-      86
-     ],
-     "v12": [
-      284,
-      86
-     ]
-    },
-    "sizeChanged": false
-   },
-   "base": "ibmp",
-   "baseId": "patterns-prebuilt-patterns-empty-states-emptystate--default",
-   "shots": {
-    "before": "shots/ibmp/examples-emptystate--default.png",
-    "v12": "shots/v12/examples-emptystate--default.png",
-    "diff": "shots/diff/examples-emptystate--default.png"
    }
   },
   {
@@ -22431,7 +23060,7 @@
    "name": "Default",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-12-03T23:58:50.221Z",
+   "capturedAt": "2026-12-16T16:31:01.395Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -22468,7 +23097,7 @@
    "name": "With disabled",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-12-03T23:58:51.253Z",
+   "capturedAt": "2026-12-16T16:31:01.405Z",
    "error": null,
    "elements": {
     "before": 17,
@@ -22505,7 +23134,7 @@
    "name": "With media and pictogram",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-12-03T23:58:51.474Z",
+   "capturedAt": "2026-12-16T16:31:01.986Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -22542,7 +23171,7 @@
    "name": "With media and sequence",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-12-03T23:58:52.082Z",
+   "capturedAt": "2026-12-16T16:31:02.080Z",
    "error": null,
    "elements": {
     "before": 18,
@@ -22579,7 +23208,7 @@
    "name": "With sequence",
    "component": "GetStartedCard",
    "match": "name",
-   "capturedAt": "2026-12-03T23:58:52.496Z",
+   "capturedAt": "2026-12-16T16:31:02.068Z",
    "error": null,
    "elements": {
     "before": 17,

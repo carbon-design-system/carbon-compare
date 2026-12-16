@@ -1,22 +1,18 @@
 {
- "generatedAt": "2026-12-08T00:46:53.230Z",
+ "generatedAt": "2026-12-16T16:31:12.656Z",
  "counts": {
   "components": 119,
-  "inherited": 16,
+  "inherited": 15,
   "new": 4,
-  "unchanged": 28,
-  "changed": 40,
-  "migrated": 27,
+  "unchanged": 29,
+  "changed": 41,
+  "migrated": 26,
   "removed": 4,
-  "storiesCompared": 622,
-  "changes": 1759
+  "storiesCompared": 639,
+  "changes": 1763
  },
  "tokens": {
   "added": [
-   {
-    "token": "--cds--side-panel__next--header-end-space",
-    "v12": "calc(2.5rem + 1rem)"
-   },
    {
     "token": "--cds-button-icon-align-self",
     "v12": "flex-start"
@@ -56,6 +52,16 @@
   ],
   "removed": [],
   "changed": [
+   {
+    "token": "--cds--side-panel--title-padding-bottom",
+    "v11": "1rem",
+    "v12": "calc(1rem + .5rem * var(--cds--side-panel--scroll-animation-progress))"
+   },
+   {
+    "token": "--cds--side-panel--title-padding-right",
+    "v11": "2rem",
+    "v12": "3.5rem"
+   },
    {
     "token": "--cds-popover-border-radius",
     "v11": "2px",
@@ -203,16 +209,6 @@
     "Web Components"
    ],
    "codemod": "enable-v12-tile-radio-icons",
-   "section": "current"
-  },
-  {
-   "flag": "enable-v12-toggle-reduced-label-spacing",
-   "description": "Enable a reduced spacing between the toggle control and its label",
-   "availability": [
-    "Sass",
-    "Web Components"
-   ],
-   "codemod": null,
    "section": "current"
   },
   {
@@ -17671,22 +17667,14 @@
    "id": "formgroup",
    "name": "FormGroup",
    "section": "Components",
-   "status": "inherited",
-   "inheritsFrom": [
-    "Button",
-    "Checkbox",
-    "FormLabel",
-    "RadioButton",
-    "TextInput",
-    "Theme",
-    "preview__Layout"
-   ],
+   "status": "unchanged",
+   "inheritsFrom": [],
    "base": "v11",
    "migratedFrom": null,
    "pixel": {
-    "max": 0.05412,
-    "mean": 0.05412,
-    "storiesChanged": 1,
+    "max": 0,
+    "mean": 0,
+    "storiesChanged": 0,
     "storiesCompared": 1
    },
    "stories": [
@@ -17700,17 +17688,17 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 8721,
-      "totalPixels": 161136,
-      "ratio": 0.05412,
+      "diffPixels": 0,
+      "totalPixels": 21600,
+      "ratio": 0,
       "size": {
        "before": [
-        432,
-        373
+        150,
+        144
        ],
        "v12": [
-        432,
-        373
+        150,
+        144
        ]
       },
       "sizeChanged": false
@@ -17718,359 +17706,15 @@
      "clip": {
       "x": 26,
       "y": 26,
-      "width": 432,
-      "height": 373
+      "width": 150,
+      "height": 144
      },
      "baseLayout": "padded",
-     "changes": 53
+     "changes": 0
     }
    ],
    "notes": [],
-   "changes": [
-    {
-     "type": "Visual",
-     "element": ".cds--checkbox-wrapper.cds--form-item",
-     "variants": [
-      "cds--checkbox-wrapper cds--form-item"
-     ],
-     "prop": "margin",
-     "from": "0px",
-     "to": "0px 0px 6px",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Checkbox"
-     ],
-     "text": "FormGroup · .cds--checkbox-wrapper.cds--form-item · margin 0px → 0px 0px 6px (inherited from Checkbox)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--stack-scale-3.cds--stack-vertical",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "preview__Layout"
-     ],
-     "text": "FormGroup · .cds--stack-scale-3.cds--stack-vertical element added (inherited from preview__Layout)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--checkbox",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "Checkbox"
-     ],
-     "text": "FormGroup · .cds--checkbox element added (inherited from Checkbox)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--checkbox-label",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 9,
-     "inherited": true,
-     "sources": [
-      "Checkbox"
-     ],
-     "text": "FormGroup · .cds--checkbox-label element added (inherited from Checkbox)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--checkbox-label-text",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "Checkbox"
-     ],
-     "text": "FormGroup · .cds--checkbox-label-text element added (inherited from Checkbox)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--checkbox-wrapper.cds--form-item",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Checkbox"
-     ],
-     "text": "FormGroup · .cds--checkbox-wrapper.cds--form-item element added (inherited from Checkbox)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--stack-scale-7.cds--stack-vertical",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Theme",
-      "preview__Layout"
-     ],
-     "text": "FormGroup · .cds--stack-scale-7.cds--stack-vertical element removed (inherited from Theme, preview__Layout)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--form-item.cds--text-input-wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--form-item.cds--text-input-wrapper element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--text-input__label-wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input__label-wrapper element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--label",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "FormLabel"
-     ],
-     "text": "FormGroup · .cds--label element removed (inherited from FormLabel)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--text-input__field-outer-wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input__field-outer-wrapper element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--text-input__field-wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input__field-wrapper element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--text-input",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--text-input__counter-alert",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "TextInput"
-     ],
-     "text": "FormGroup · .cds--text-input__counter-alert element removed (inherited from TextInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button-group.cds--radio-button-group--label-right",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button-group.cds--radio-button-group--label-right element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button-wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button-wrapper element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button__label",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button__label element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button__appearance",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 4,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button__appearance element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--radio-button__label-text",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "RadioButton"
-     ],
-     "text": "FormGroup · .cds--radio-button__label-text element removed (inherited from RadioButton)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--primary",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-formgroup--default"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "FormGroup · .cds--btn.cds--btn--primary element removed (inherited from Button)"
-    }
-   ]
+   "changes": []
   },
   {
    "id": "formlabel",
@@ -21101,7 +20745,7 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.14241,
-    "mean": 0.03289,
+    "mean": 0.03265,
     "storiesChanged": 11,
     "storiesCompared": 11
    },
@@ -21209,40 +20853,6 @@
      "changes": 40
     },
     {
-     "id": "components-modal--with-ai-label",
-     "base": "v11",
-     "baseId": "components-modal--with-ai-label",
-     "v11Id": "components-modal--with-ai-label",
-     "name": "With AI Label",
-     "title": "Components/Modal",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 28676,
-      "totalPixels": 1024000,
-      "ratio": 0.028,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "padded",
-     "changes": 29
-    },
-    {
      "id": "components-modal--default",
      "base": "v11",
      "baseId": "components-modal--default",
@@ -21275,6 +20885,40 @@
      },
      "baseLayout": "padded",
      "changes": 45
+    },
+    {
+     "id": "components-modal--with-ai-label",
+     "base": "v11",
+     "baseId": "components-modal--with-ai-label",
+     "v11Id": "components-modal--with-ai-label",
+     "name": "With AI Label",
+     "title": "Components/Modal",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 26001,
+      "totalPixels": 1024000,
+      "ratio": 0.02539,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "padded",
+     "changes": 26
     },
     {
      "id": "components-modal--full-width",
@@ -21512,7 +21156,7 @@
       "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-modal-feature-flags--enable-presence"
      ],
-     "elements": 12,
+     "elements": 11,
      "inherited": true,
      "sources": [
       "Button"
@@ -21548,7 +21192,7 @@
       "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-modal-feature-flags--enable-presence"
      ],
-     "elements": 12,
+     "elements": 11,
      "inherited": true,
      "sources": [
       "Button"
@@ -22766,28 +22410,6 @@
      "elements": 1,
      "inherited": false,
      "text": "Modal · .cds--layer-two.cds--modal-content.cds--modal-scroll-content · height 534.02px → 526.02px (-8px)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--primary"
-     ],
-     "prop": "width",
-     "from": "280.81px",
-     "to": "248.81px",
-     "note": "-32px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-modal--with-ai-label"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Modal · .cds--btn · width 280.81px → 248.81px (-32px) (inherited from Button)"
     },
     {
      "type": "Structure",
@@ -30528,9 +30150,9 @@
    "section": "Components",
    "status": "migrated",
    "inheritsFrom": [
+    "AILabel",
     "Button",
     "Dropdown",
-    "IconButton",
     "MultiSelect",
     "Popover",
     "TextArea",
@@ -30547,80 +30169,12 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.10753,
-    "mean": 0.09387,
+    "max": 0.12508,
+    "mean": 0.1195,
     "storiesChanged": 8,
     "storiesCompared": 8
    },
    "stories": [
-    {
-     "id": "components-sidepanel--with-action-toolbar",
-     "base": "ibmp",
-     "baseId": "components-sidepanel--with-action-toolbar",
-     "v11Id": null,
-     "name": "With action toolbar",
-     "title": "Components/SidePanel",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 110113,
-      "totalPixels": 1024000,
-      "ratio": 0.10753,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "fullscreen",
-     "changes": 72
-    },
-    {
-     "id": "components-sidepanel--without-title",
-     "base": "ibmp",
-     "baseId": "components-sidepanel--without-title",
-     "v11Id": null,
-     "name": "Without title",
-     "title": "Components/SidePanel",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 97151,
-      "totalPixels": 1024000,
-      "ratio": 0.09487,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "fullscreen",
-     "changes": 54
-    },
     {
      "id": "components-sidepanel--with-static-title",
      "base": "ibmp",
@@ -30631,9 +30185,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 94522,
+      "diffPixels": 128084,
       "totalPixels": 1024000,
-      "ratio": 0.09231,
+      "ratio": 0.12508,
       "size": {
        "before": [
         1280,
@@ -30653,7 +30207,7 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 56
+     "changes": 83
     },
     {
      "id": "components-sidepanel--slide-over",
@@ -30665,9 +30219,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 94421,
+      "diffPixels": 127752,
       "totalPixels": 1024000,
-      "ratio": 0.09221,
+      "ratio": 0.12476,
       "size": {
        "before": [
         1280,
@@ -30687,7 +30241,7 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 56
+     "changes": 82
     },
     {
      "id": "components-sidepanel--specify-element-to-have-initial-focus",
@@ -30699,9 +30253,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 94036,
+      "diffPixels": 125172,
       "totalPixels": 1024000,
-      "ratio": 0.09183,
+      "ratio": 0.12224,
       "size": {
        "before": [
         1280,
@@ -30721,21 +30275,21 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 52
+     "changes": 78
     },
     {
-     "id": "components-sidepanel--panel-with-second-step",
+     "id": "components-sidepanel--without-title",
      "base": "ibmp",
-     "baseId": "components-sidepanel--panel-with-second-step",
+     "baseId": "components-sidepanel--without-title",
      "v11Id": null,
-     "name": "Multi-step panel",
+     "name": "Without title",
      "title": "Components/SidePanel",
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 93379,
+      "diffPixels": 125143,
       "totalPixels": 1024000,
-      "ratio": 0.09119,
+      "ratio": 0.12221,
       "size": {
        "before": [
         1280,
@@ -30755,7 +30309,7 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 26
+     "changes": 73
     },
     {
      "id": "components-sidepanel--with-ai-label",
@@ -30767,9 +30321,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 92949,
+      "diffPixels": 124411,
       "totalPixels": 1024000,
-      "ratio": 0.09077,
+      "ratio": 0.1215,
       "size": {
        "before": [
         1280,
@@ -30789,7 +30343,41 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 52
+     "changes": 81
+    },
+    {
+     "id": "components-sidepanel--panel-with-second-step",
+     "base": "ibmp",
+     "baseId": "components-sidepanel--panel-with-second-step",
+     "v11Id": null,
+     "name": "Multi-step panel",
+     "title": "Components/SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 124244,
+      "totalPixels": 1024000,
+      "ratio": 0.12133,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 51
     },
     {
      "id": "components-sidepanel--slide-in",
@@ -30801,9 +30389,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 92405,
+      "diffPixels": 121037,
       "totalPixels": 1024000,
-      "ratio": 0.09024,
+      "ratio": 0.1182,
       "size": {
        "before": [
         1280,
@@ -30823,7 +30411,41 @@
       "height": 800
      },
      "baseLayout": "fullscreen",
-     "changes": 50
+     "changes": 77
+    },
+    {
+     "id": "components-sidepanel--with-action-toolbar",
+     "base": "ibmp",
+     "baseId": "components-sidepanel--with-action-toolbar",
+     "v11Id": null,
+     "name": "With action toolbar",
+     "title": "Components/SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 103087,
+      "totalPixels": 1024000,
+      "ratio": 0.10067,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 96
     }
    ],
    "notes": [],
@@ -30965,7 +30587,37 @@
      "type": "Visual",
      "element": ".cds--btn",
      "variants": [
-      "cds--btn cds--btn--primary"
+      "cds--btn cds--btn--primary",
+      "cds--btn cds--btn--tertiary"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 9,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "SidePanel · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn.cds--side-panel__close-button",
+     "variants": [
+      "cds--btn cds--btn--icon-only cds--btn--primary cds--side-panel__close-button"
      ],
      "prop": "border-radius",
      "from": "0px",
@@ -30984,11 +30636,63 @@
       "components-sidepanel--without-title"
      ],
      "elements": 8,
-     "inherited": true,
-     "sources": [
-      "Button"
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__close-button · border-radius 0px → 999999px (pill)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--action-set.cds--btn-set.cds--side-panel__actions-container",
+     "variants": [
+      "cds--action-set cds--action-set--md cds--action-set--row-single cds--btn-set cds--side-panel__actions-container"
      ],
-     "text": "SidePanel · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)"
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "0px 0px 7px 7px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · border-radius 0px → 0px 0px 7px 7px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel",
+     "variants": [
+      "cds--side-panel cds--side-panel--has-decorator cds--side-panel--has-overlay cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement",
+      "cds--side-panel cds--side-panel--has-overlay cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement",
+      "cds--side-panel cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement",
+      "cds--side-panel cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement cds--side-panel--slide-in"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "8px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel · border-radius 0px → 8px"
     },
     {
      "type": "Visual",
@@ -31076,6 +30780,58 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--side-panel__decorator-and-close",
+     "variants": [
+      "cds--side-panel__decorator-and-close"
+     ],
+     "prop": "gap",
+     "from": "normal normal undefined undefined",
+     "to": "4px 4px undefined undefined",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__decorator-and-close · gap normal normal undefined undefined → 4px 4px undefined undefined"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--action-set.cds--btn-set.cds--side-panel__actions-container",
+     "variants": [
+      "cds--action-set cds--action-set--md cds--action-set--row-single cds--btn-set cds--side-panel__actions-container"
+     ],
+     "prop": "gap",
+     "from": "normal normal undefined undefined",
+     "to": "16px 16px undefined undefined",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · gap normal normal undefined undefined → 16px 16px undefined undefined"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--btn",
      "variants": [
       "cds--btn cds--btn--primary",
@@ -31103,6 +30859,32 @@
       "Button"
      ],
      "text": "SidePanel · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--action-set.cds--btn-set.cds--side-panel__actions-container",
+     "variants": [
+      "cds--action-set cds--action-set--md cds--action-set--row-single cds--btn-set cds--side-panel__actions-container"
+     ],
+     "prop": "padding",
+     "from": "0px",
+     "to": "16px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · padding 0px → 16px"
     },
     {
      "type": "Visual",
@@ -31326,6 +31108,34 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn",
+     "variants": [
+      "cds--action-set__action-button cds--action-set__action-button--expressive cds--btn cds--btn--expressive cds--btn--primary"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--text-input",
      "variants": [
       "cds--text-input"
@@ -31379,6 +31189,33 @@
       "MultiSelect"
      ],
      "text": "SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · border-radius 0px → 4px (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel",
+     "variants": [
+      "cds--side-panel cds--side-panel--has-overlay cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement",
+      "cds--side-panel cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement",
+      "cds--side-panel cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement cds--side-panel--slide-in"
+     ],
+     "prop": "border-top/right/bottom",
+     "from": "none",
+     "to": "1px solid #c6c6c6",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel · border-top/right/bottom none → 1px solid #c6c6c6"
     },
     {
      "type": "Visual",
@@ -31528,7 +31365,7 @@
      ],
      "prop": "padding",
      "from": "16px 63px 32px 15px",
-     "to": "16px 15px 32px",
+     "to": "0px 15px",
      "note": null,
      "fromToken": null,
      "toToken": null,
@@ -31546,7 +31383,7 @@
      "sources": [
       "Button"
      ],
-     "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · padding 16px 63px 32px 15px → 16px 15px 32px (inherited from Button)"
+     "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · padding 16px 63px 32px 15px → 0px 15px (inherited from Button)"
     },
     {
      "type": "Visual",
@@ -31622,6 +31459,30 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--side-panel__title.cds--side-panel__title--no-label",
+     "variants": [
+      "cds--side-panel__title cds--side-panel__title--no-label"
+     ],
+     "prop": "border-bottom",
+     "from": "8px solid transparent",
+     "to": "4px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title.cds--side-panel__title--no-label · border-bottom 8px solid transparent → 4px solid transparent"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
      "variants": [
       "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
@@ -31643,6 +31504,54 @@
      "elements": 6,
      "inherited": false,
      "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · border-bottom 1px solid #e0e0e0 → 1px solid #c6c6c6"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "7px 7px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · border-radius 0px → 7px 7px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "padding",
+     "from": "16px 16px 0px",
+     "to": "24px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · padding 16px 16px 0px → 24px 16px 0px"
     },
     {
      "type": "Visual",
@@ -31696,6 +31605,91 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--side-panel__title-text",
+     "variants": [
+      "cds--side-panel__title-text"
+     ],
+     "prop": "padding",
+     "from": "0px 32px 0px 0px",
+     "to": "0px 56px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 5,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title-text · padding 0px 32px 0px 0px → 0px 56px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__subtitle-text",
+     "variants": [
+      "cds--side-panel__subtitle-text"
+     ],
+     "prop": "padding",
+     "from": "0px 32px 16px 0px",
+     "to": "0px 56px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus"
+     ],
+     "elements": 4,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__subtitle-text · padding 0px 32px 16px 0px → 0px 56px 16px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__title-text",
+     "variants": [
+      "cds--side-panel__title-text"
+     ],
+     "prop": "padding",
+     "from": "0px 64px 0px 0px",
+     "to": "0px 84px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title-text · padding 0px 64px 0px 0px → 0px 84px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__subtitle-text",
+     "variants": [
+      "cds--side-panel__subtitle-text"
+     ],
+     "prop": "padding",
+     "from": "0px 64px 16px 0px",
+     "to": "0px 84px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__subtitle-text · padding 0px 64px 16px 0px → 0px 84px 16px 0px"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--side-panel__title",
      "variants": [
       "cds--side-panel__title"
@@ -31712,6 +31706,25 @@
      "elements": 1,
      "inherited": false,
      "text": "SidePanel · .cds--side-panel__title · background-color #ffffff → #f4f4f4"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__action-toolbar",
+     "variants": [
+      "cds--side-panel__action-toolbar"
+     ],
+     "prop": "background-color",
+     "from": "#ffffff",
+     "to": "#f4f4f4",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__action-toolbar · background-color #ffffff → #f4f4f4"
     },
     {
      "type": "Visual",
@@ -31810,6 +31823,25 @@
     },
     {
      "type": "Visual",
+     "element": ".cds--side-panel__title",
+     "variants": [
+      "cds--side-panel__title"
+     ],
+     "prop": "border-bottom",
+     "from": "8px solid transparent",
+     "to": "4px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title · border-bottom 8px solid transparent → 4px solid transparent"
+    },
+    {
+     "type": "Visual",
      "element": ".cds--side-panel__header.cds--side-panel__header--reduced-motion",
      "variants": [
       "cds--side-panel__header cds--side-panel__header--reduced-motion"
@@ -31829,33 +31861,33 @@
     },
     {
      "type": "Visual",
-     "element": ".cds--side-panel__title-text",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button",
      "variants": [
-      "cds--side-panel__title-text"
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md cds--side-panel__action-toolbar-button"
      ],
-     "prop": "padding",
-     "from": "0px 64px 0px 0px",
-     "to": "0px 32px 0px 0px",
-     "note": null,
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
      "fromToken": null,
      "toToken": null,
      "stories": [
       "components-sidepanel--with-action-toolbar"
      ],
-     "elements": 1,
+     "elements": 2,
      "inherited": false,
-     "text": "SidePanel · .cds--side-panel__title-text · padding 0px 64px 0px 0px → 0px 32px 0px 0px"
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button · border-radius 0px → 999999px (pill)"
     },
     {
      "type": "Visual",
-     "element": ".cds--side-panel__subtitle-text",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
      "variants": [
-      "cds--side-panel__subtitle-text"
+      "cds--btn cds--btn--md cds--btn--primary cds--layout--size-md cds--side-panel__action-toolbar-button cds--side-panel__action-toolbar-leading-button"
      ],
-     "prop": "padding",
-     "from": "0px 64px 16px 0px",
-     "to": "0px 32px 16px 0px",
-     "note": null,
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
      "fromToken": null,
      "toToken": null,
      "stories": [
@@ -31863,17 +31895,74 @@
      ],
      "elements": 1,
      "inherited": false,
-     "text": "SidePanel · .cds--side-panel__subtitle-text · padding 0px 64px 16px 0px → 0px 32px 16px 0px"
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button · border-radius 0px → 999999px (pill)"
     },
     {
      "type": "Visual",
-     "element": ".cds--side-panel__inner-content",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion",
      "variants": [
-      "cds--side-panel--scrolls cds--side-panel__inner-content"
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--no-title-animation cds--side-panel__header--reduced-motion"
      ],
-     "prop": "padding",
-     "from": "8px 16px 16px",
-     "to": "0px 16px 16px",
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "7px 7px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion · border-radius 0px → 7px 7px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__header.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "7px 7px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--without-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--reduced-motion · border-radius 0px → 7px 7px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel",
+     "variants": [
+      "cds--side-panel cds--side-panel--has-decorator cds--side-panel--has-overlay cds--side-panel--md cds--side-panel--open cds--side-panel--reduced-motion cds--side-panel--right-placement"
+     ],
+     "prop": "border-top/right/bottom",
+     "from": "none",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel · border-top/right/bottom none → 1px solid transparent"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__action-toolbar",
+     "variants": [
+      "cds--side-panel__action-toolbar"
+     ],
+     "prop": "gap",
+     "from": "normal normal undefined undefined",
+     "to": "4px 4px undefined undefined",
      "note": null,
      "fromToken": null,
      "toToken": null,
@@ -31882,7 +31971,262 @@
      ],
      "elements": 1,
      "inherited": false,
-     "text": "SidePanel · .cds--side-panel__inner-content · padding 8px 16px 16px → 0px 16px 16px"
+     "text": "SidePanel · .cds--side-panel__action-toolbar · gap normal normal undefined undefined → 4px 4px undefined undefined"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn__icon",
+     "variants": [
+      "cds--btn__icon"
+     ],
+     "prop": "margin",
+     "from": "0px",
+     "to": "1.00004px 0px 1.00004px 12px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "SidePanel · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 12px (inherited from Button)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
+     "variants": [
+      "cds--btn cds--btn--md cds--btn--primary cds--layout--size-md cds--side-panel__action-toolbar-button cds--side-panel__action-toolbar-leading-button"
+     ],
+     "prop": "margin",
+     "from": "0px 8px 0px 0px",
+     "to": "0px 4px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button · margin 0px 8px 0px 0px → 0px 4px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--ai-label__button.cds--ai-label__button--default.cds--ai-label__button--xs.cds--toggletip-button",
+     "variants": [
+      "cds--ai-label__button cds--ai-label__button--default cds--ai-label__button--xs cds--toggletip-button"
+     ],
+     "prop": "margin",
+     "from": "4px",
+     "to": "0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "AILabel"
+     ],
+     "text": "SidePanel · .cds--ai-label__button.cds--ai-label__button--default.cds--ai-label__button--xs.cds--toggletip-button · margin 4px → 0px (inherited from AILabel)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__label-text",
+     "variants": [
+      "cds--side-panel__label-text"
+     ],
+     "prop": "padding",
+     "from": "0px 32px 0px 0px",
+     "to": "0px 56px 4px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__label-text · padding 0px 32px 0px 0px → 0px 56px 4px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__action-toolbar",
+     "variants": [
+      "cds--side-panel__action-toolbar"
+     ],
+     "prop": "padding",
+     "from": "0px",
+     "to": "16px 0px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__action-toolbar · padding 0px → 16px 0px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
+     "variants": [
+      "cds--btn cds--btn--md cds--btn--primary cds--layout--size-md cds--side-panel__action-toolbar-button cds--side-panel__action-toolbar-leading-button"
+     ],
+     "prop": "padding",
+     "from": "5.99996px 63px 5.99996px 15px",
+     "to": "9.99996px 19px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button · padding 5.99996px 63px 5.99996px 15px → 9.99996px 19px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__subtitle-text.cds--side-panel__subtitle-text-no-animation-no-action-toolbar",
+     "variants": [
+      "cds--side-panel__subtitle-text cds--side-panel__subtitle-text-no-animation-no-action-toolbar"
+     ],
+     "prop": "padding",
+     "from": "0px 32px 16px 0px",
+     "to": "0px 56px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__subtitle-text.cds--side-panel__subtitle-text-no-animation-no-action-toolbar · padding 0px 32px 16px 0px → 0px 56px 16px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--no-title-animation cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "padding",
+     "from": "16px 16px 0px",
+     "to": "24px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion · padding 16px 16px 0px → 24px 16px 0px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--side-panel__header.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "padding",
+     "from": "16px 16px 0px",
+     "to": "24px 16px 0px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--without-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--reduced-motion · padding 16px 16px 0px → 24px 16px 0px"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__close-button",
+     "variants": [
+      "cds--btn cds--btn--icon-only cds--btn--primary cds--side-panel__close-button"
+     ],
+     "prop": "height",
+     "from": "32px",
+     "to": "40px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__close-button · height 32px → 40px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__close-button",
+     "variants": [
+      "cds--btn cds--btn--icon-only cds--btn--primary cds--side-panel__close-button"
+     ],
+     "prop": "width",
+     "from": "32px",
+     "to": "40px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__close-button · width 32px → 40px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--action-set.cds--btn-set.cds--side-panel__actions-container",
+     "variants": [
+      "cds--action-set cds--action-set--md cds--action-set--row-single cds--btn-set cds--side-panel__actions-container"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 8,
+     "inherited": false,
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · width 479px → 478px (-1px)"
     },
     {
      "type": "Layout",
@@ -31915,14 +32259,95 @@
     },
     {
      "type": "Layout",
+     "element": ".cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn",
+     "variants": [
+      "cds--action-set__action-button cds--action-set__action-button--expressive cds--btn cds--btn--expressive cds--btn--primary"
+     ],
+     "prop": "height",
+     "from": "64px",
+     "to": "48px",
+     "note": "-16px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · height 64px → 48px (-16px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--action-set.cds--btn-set.cds--side-panel__actions-container",
+     "variants": [
+      "cds--action-set cds--action-set--md cds--action-set--row-single cds--btn-set cds--side-panel__actions-container"
+     ],
+     "prop": "height",
+     "from": "65px",
+     "to": "81px",
+     "note": "+16px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": false,
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · height 65px → 81px (+16px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn",
+     "variants": [
+      "cds--action-set__action-button cds--action-set__action-button--expressive cds--btn cds--btn--expressive cds--btn--primary"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "144px",
+     "note": "-335px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn · width 479px → 144px (-335px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
      "element": ".cds--text-input",
      "variants": [
       "cds--text-input"
      ],
      "prop": "width",
      "from": "215.5px",
-     "to": "447px",
-     "note": "+231.5px",
+     "to": "446px",
+     "note": "+230.5px",
      "fromToken": null,
      "toToken": null,
      "stories": [
@@ -31939,7 +32364,238 @@
      "sources": [
       "TextInput"
      ],
-     "text": "SidePanel · .cds--text-input · width 215.5px → 447px (+231.5px) (inherited from TextInput)"
+     "text": "SidePanel · .cds--text-input · width 215.5px → 446px (+230.5px) (inherited from TextInput)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--text-area",
+     "variants": [
+      "cds--text-area"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "TextArea"
+     ],
+     "text": "SidePanel · .cds--text-area · width 447px → 446px (-1px) (inherited from TextArea)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title",
+      "components-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "Dropdown",
+      "MultiSelect"
+     ],
+     "text": "SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · width 447px → 446px (-1px) (inherited from Dropdown, MultiSelect)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__title.cds--side-panel__title--no-label",
+     "variants": [
+      "cds--side-panel__title cds--side-panel__title--no-label"
+     ],
+     "prop": "height",
+     "from": "92px",
+     "to": "88px",
+     "note": "-4px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title.cds--side-panel__title--no-label · height 92px → 88px (-4px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__title.cds--side-panel__title--no-label",
+     "variants": [
+      "cds--side-panel__title cds--side-panel__title--no-label"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label",
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title.cds--side-panel__title--no-label · width 447px → 446px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · width 479px → 478px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion::before",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-in",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus",
+      "components-sidepanel--with-action-toolbar",
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 6,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion::before · width 479px → 478px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "height",
+     "from": "161px",
+     "to": "165px",
+     "note": "+4px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--panel-with-second-step",
+      "components-sidepanel--slide-over",
+      "components-sidepanel--specify-element-to-have-initial-focus"
+     ],
+     "elements": 3,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 161px → 165px (+4px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__title",
+     "variants": [
+      "cds--side-panel__title"
+     ],
+     "prop": "height",
+     "from": "92px",
+     "to": "88px",
+     "note": "-4px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title · height 92px → 88px (-4px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "height",
+     "from": "176.98px",
+     "to": "184.98px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 176.98px → 184.98px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__action-toolbar",
+     "variants": [
+      "cds--side-panel__action-toolbar"
+     ],
+     "prop": "height",
+     "from": "32px",
+     "to": "56px",
+     "note": "+24px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__action-toolbar · height 32px → 56px (+24px)"
     },
     {
      "type": "Layout",
@@ -31949,8 +32605,8 @@
      ],
      "prop": "height",
      "from": "193px",
-     "to": "161px",
-     "note": "-32px",
+     "to": "239px",
+     "note": "+46px",
      "fromToken": null,
      "toToken": null,
      "stories": [
@@ -31958,7 +32614,7 @@
      ],
      "elements": 1,
      "inherited": false,
-     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 193px → 161px (-32px)"
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 193px → 239px (+46px)"
     },
     {
      "type": "Layout",
@@ -31968,8 +32624,8 @@
      ],
      "prop": "height",
      "from": "1px",
-     "to": "65px",
-     "note": "+64px",
+     "to": "81px",
+     "note": "+80px",
      "fromToken": null,
      "toToken": null,
      "stories": [
@@ -31977,7 +32633,102 @@
      ],
      "elements": 1,
      "inherited": false,
-     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · height 1px → 65px (+64px)"
+     "text": "SidePanel · .cds--action-set.cds--btn-set.cds--side-panel__actions-container · height 1px → 81px (+80px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md cds--side-panel__action-toolbar-button"
+     ],
+     "prop": "height",
+     "from": "32px",
+     "to": "40px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button · height 32px → 40px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
+     "variants": [
+      "cds--btn cds--btn--md cds--btn--primary cds--layout--size-md cds--side-panel__action-toolbar-button cds--side-panel__action-toolbar-leading-button"
+     ],
+     "prop": "height",
+     "from": "32px",
+     "to": "40px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button · height 32px → 40px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "height",
+     "from": "161px",
+     "to": "183px",
+     "note": "+22px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--reduced-motion · height 161px → 183px (+22px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__inner-content",
+     "variants": [
+      "cds--side-panel--scrolls cds--side-panel__inner-content"
+     ],
+     "prop": "height",
+     "from": "510px",
+     "to": "470px",
+     "note": "-40px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__inner-content · height 510px → 470px (-40px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--no-title-animation cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "height",
+     "from": "160px",
+     "to": "164px",
+     "note": "+4px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion · height 160px → 164px (+4px)"
     },
     {
      "type": "Layout",
@@ -32000,6 +32751,177 @@
       "Button"
      ],
      "text": "SidePanel · .cds--btn · width 131.28px → 99.28px (-32px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__title",
+     "variants": [
+      "cds--side-panel__title"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--slide-in"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__title · width 447px → 446px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__action-toolbar",
+     "variants": [
+      "cds--side-panel__action-toolbar"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__action-toolbar · width 447px → 446px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md cds--side-panel__action-toolbar-button"
+     ],
+     "prop": "width",
+     "from": "32px",
+     "to": "40px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button · width 32px → 40px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
+     "variants": [
+      "cds--btn cds--btn--md cds--btn--primary cds--layout--size-md cds--side-panel__action-toolbar-button cds--side-panel__action-toolbar-leading-button"
+     ],
+     "prop": "width",
+     "from": "112.64px",
+     "to": "100.64px",
+     "note": "-12px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-action-toolbar"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--btn.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button · width 112.64px → 100.64px (-12px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__inner-content",
+     "variants": [
+      "cds--side-panel--scrolls cds--side-panel__inner-content"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-ai-label"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__inner-content · width 479px → 478px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__subtitle-text.cds--side-panel__subtitle-text-no-animation-no-action-toolbar",
+     "variants": [
+      "cds--side-panel__subtitle-text cds--side-panel__subtitle-text-no-animation-no-action-toolbar"
+     ],
+     "prop": "width",
+     "from": "447px",
+     "to": "446px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__subtitle-text.cds--side-panel__subtitle-text-no-animation-no-action-toolbar · width 447px → 446px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--no-title-animation cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion · width 479px → 478px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion::before",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--has-title cds--side-panel__header--no-title-animation cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--with-static-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--has-title.cds--side-panel__header--no-title-animation.cds--side-panel__header--reduced-motion::before · width 479px → 478px (-1px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--side-panel__header.cds--side-panel__header--reduced-motion",
+     "variants": [
+      "cds--side-panel__header cds--side-panel__header--reduced-motion"
+     ],
+     "prop": "width",
+     "from": "479px",
+     "to": "478px",
+     "note": "-1px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-sidepanel--without-title"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "SidePanel · .cds--side-panel__header.cds--side-panel__header--reduced-motion · width 479px → 478px (-1px)"
     },
     {
      "type": "Structure",
@@ -32076,111 +32998,6 @@
       "Button"
      ],
      "text": "SidePanel · .cds--action-set__action-button.cds--action-set__action-button--expressive.cds--btn.cds--btn--expressive.cds--btn--primary element added (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--side-panel__action-toolbar",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "SidePanel · .cds--side-panel__action-toolbar element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--primary.cds--btn--sm.cds--layout--size-sm.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "SidePanel · .cds--btn.cds--btn--primary.cds--btn--sm.cds--layout--size-sm.cds--side-panel__action-toolbar-button.cds--side-panel__action-toolbar-leading-button element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn__icon",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "SidePanel · .cds--btn__icon element removed (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--icon-tooltip.cds--popover--bottom-start.cds--popover--caret.cds--popover--high-contrast.cds--popover-container.cds--tooltip",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "IconButton",
-      "Popover",
-      "Tooltip"
-     ],
-     "text": "SidePanel · .cds--icon-tooltip.cds--popover--bottom-start.cds--popover--caret.cds--popover--high-contrast.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--tooltip-trigger__wrapper",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Tooltip"
-     ],
-     "text": "SidePanel · .cds--tooltip-trigger__wrapper element removed (inherited from Tooltip)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--sm.cds--layout--size-sm.cds--side-panel__action-toolbar-button",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 2,
-     "inherited": false,
-     "text": "SidePanel · .cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--sm.cds--layout--size-sm.cds--side-panel__action-toolbar-button element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--popover",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-sidepanel--with-action-toolbar"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Popover"
-     ],
-     "text": "SidePanel · .cds--popover element removed (inherited from Popover)"
     }
    ]
   },
@@ -34640,8 +35457,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00408,
-    "mean": 0.00098,
+    "max": 0.0036,
+    "mean": 0.00089,
     "storiesChanged": 2,
     "storiesCompared": 8
    },
@@ -34656,9 +35473,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 644,
+      "diffPixels": 567,
       "totalPixels": 157696,
-      "ratio": 0.00408,
+      "ratio": 0.0036,
       "size": {
        "before": [
         1232,
@@ -34690,9 +35507,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 452,
+      "diffPixels": 414,
       "totalPixels": 157696,
-      "ratio": 0.00287,
+      "ratio": 0.00263,
       "size": {
        "before": [
         1232,
@@ -36454,59 +37271,22 @@
    "section": "Components",
    "status": "changed",
    "inheritsFrom": [
-    "AILabel",
     "Button",
-    "IconButton",
     "MenuButton",
     "NumberInput",
     "Popover",
     "TextInput",
-    "Toggletip",
     "Tooltip"
    ],
    "base": "v11",
    "migratedFrom": null,
    "pixel": {
-    "max": 0.05024,
-    "mean": 0.02823,
+    "max": 0.04075,
+    "mean": 0.0267,
     "storiesChanged": 10,
     "storiesCompared": 10
    },
    "stories": [
-    {
-     "id": "components-tearsheet--with-custom-footer-actions",
-     "base": "v11",
-     "baseId": "components-tearsheet--with-custom-footer-actions",
-     "v11Id": "components-tearsheet--with-custom-footer-actions",
-     "name": "With Custom Footer Actions",
-     "title": "Components/Tearsheet",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 51441,
-      "totalPixels": 1024000,
-      "ratio": 0.05024,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "padded",
-     "changes": 87
-    },
     {
      "id": "components-tearsheet--default",
      "base": "v11",
@@ -36542,18 +37322,18 @@
      "changes": 121
     },
     {
-     "id": "components-tearsheet--with-influencer",
+     "id": "components-tearsheet--with-custom-footer-actions",
      "base": "v11",
-     "baseId": "components-tearsheet--with-influencer",
-     "v11Id": "components-tearsheet--with-influencer",
-     "name": "With Influencer",
+     "baseId": "components-tearsheet--with-custom-footer-actions",
+     "v11Id": "components-tearsheet--with-custom-footer-actions",
+     "name": "With Custom Footer Actions",
      "title": "Components/Tearsheet",
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 40545,
+      "diffPixels": 41663,
       "totalPixels": 1024000,
-      "ratio": 0.03959,
+      "ratio": 0.04069,
       "size": {
        "before": [
         1280,
@@ -36573,7 +37353,41 @@
       "height": 800
      },
      "baseLayout": "padded",
-     "changes": 136
+     "changes": 77
+    },
+    {
+     "id": "components-tearsheet--with-influencer",
+     "base": "v11",
+     "baseId": "components-tearsheet--with-influencer",
+     "v11Id": "components-tearsheet--with-influencer",
+     "name": "With Influencer",
+     "title": "Components/Tearsheet",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 33071,
+      "totalPixels": 1024000,
+      "ratio": 0.0323,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "padded",
+     "changes": 122
     },
     {
      "id": "components-tearsheet--stacking-tearsheet",
@@ -36644,40 +37458,6 @@
      "changes": 50
     },
     {
-     "id": "components-tearsheet--narrow-tearsheet",
-     "base": "v11",
-     "baseId": "components-tearsheet--narrow-tearsheet",
-     "v11Id": "components-tearsheet--narrow-tearsheet",
-     "name": "Narrow Tearsheet",
-     "title": "Components/Tearsheet",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 21995,
-      "totalPixels": 1024000,
-      "ratio": 0.02148,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "padded",
-     "changes": 141
-    },
-    {
      "id": "components-tearsheet--with-steps",
      "base": "v11",
      "baseId": "components-tearsheet--with-steps",
@@ -36710,6 +37490,74 @@
      },
      "baseLayout": "padded",
      "changes": 48
+    },
+    {
+     "id": "components-tearsheet--with-tabs",
+     "base": "v11",
+     "baseId": "components-tearsheet--with-tabs",
+     "v11Id": "components-tearsheet--with-tabs",
+     "name": "With Tabs",
+     "title": "Components/Tearsheet",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 20754,
+      "totalPixels": 1024000,
+      "ratio": 0.02027,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "padded",
+     "changes": 45
+    },
+    {
+     "id": "components-tearsheet--narrow-tearsheet",
+     "base": "v11",
+     "baseId": "components-tearsheet--narrow-tearsheet",
+     "v11Id": "components-tearsheet--narrow-tearsheet",
+     "name": "Narrow Tearsheet",
+     "title": "Components/Tearsheet",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 20424,
+      "totalPixels": 1024000,
+      "ratio": 0.01995,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "padded",
+     "changes": 133
     },
     {
      "id": "components-tearsheet--with-steps-and-horizontal-progress-indicator",
@@ -36778,40 +37626,6 @@
      },
      "baseLayout": "padded",
      "changes": 50
-    },
-    {
-     "id": "components-tearsheet--with-tabs",
-     "base": "v11",
-     "baseId": "components-tearsheet--with-tabs",
-     "v11Id": "components-tearsheet--with-tabs",
-     "name": "With Tabs",
-     "title": "Components/Tearsheet",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 17633,
-      "totalPixels": 1024000,
-      "ratio": 0.01722,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "padded",
-     "changes": 45
     }
    ],
    "notes": [],
@@ -36820,6 +37634,7 @@
      "type": "Visual",
      "element": ".cds--btn",
      "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md",
       "cds--btn cds--btn--md cds--btn--tertiary cds--layout--size-md",
       "cds--btn cds--btn--primary",
       "cds--btn cds--btn--sm cds--btn--tertiary cds--layout--size-sm"
@@ -36846,7 +37661,7 @@
       "components-tearsheet--with-steps-and-horizontal-progress-indicator",
       "components-tearsheet--with-tabs"
      ],
-     "elements": 34,
+     "elements": 36,
      "inherited": true,
      "sources": [
       "Button"
@@ -37900,101 +38715,6 @@
     },
     {
      "type": "Visual",
-     "element": ".cds--tearsheet__main-content",
-     "variants": [
-      "cds--tearsheet__main-content"
-     ],
-     "prop": "background-color",
-     "from": "#ffffff",
-     "to": "transparent",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__main-content · background-color #ffffff → transparent"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--modal-container.cds--tearsheet__container",
-     "variants": [
-      "cds--modal-container cds--modal-container--full-width cds--tearsheet__container"
-     ],
-     "prop": "background-color",
-     "from": "#f4f4f4",
-     "to": "transparent",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--modal-container.cds--tearsheet__container · background-color #f4f4f4 → transparent"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--tearsheet__main-content",
-     "variants": [
-      "cds--tearsheet__main-content"
-     ],
-     "prop": "background-image",
-     "from": "none",
-     "to": "linear-gradient(to top, #ffffff 0%, #4589ff / 10% 0%, 15%, transparent 50%), linear-gradient(to top, #ffffff, #ffffff), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #ffffff, #ffffff)",
-     "note": "now drawn with gradients",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__main-content · background-image none → linear-gradient(to top, #ffffff 0%, #4589ff / 10% 0%, 15%, transparent 50%), linear-gradient(to top, #ffffff, #ffffff), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #ffffff, #ffffff) (now drawn with gradients)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--modal-container.cds--tearsheet__container",
-     "variants": [
-      "cds--modal-container cds--modal-container--full-width cds--tearsheet__container"
-     ],
-     "prop": "background-image",
-     "from": "none",
-     "to": "linear-gradient(to top, #f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #f4f4f4, #f4f4f4)",
-     "note": "now drawn with gradients",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--modal-container.cds--tearsheet__container · background-image none → linear-gradient(to top, #f4f4f4, #f4f4f4), linear-gradient(#a6c8ff / 64%, #78a9ff), linear-gradient(to top, #f4f4f4, #f4f4f4) (now drawn with gradients)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--modal-container.cds--tearsheet__container",
-     "variants": [
-      "cds--modal-container cds--modal-container--full-width cds--tearsheet__container"
-     ],
-     "prop": "border-bottom",
-     "from": "1px solid #c6c6c6",
-     "to": "none",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--modal-container.cds--tearsheet__container · border-bottom 1px solid #c6c6c6 → none"
-    },
-    {
-     "type": "Visual",
      "element": ".cds--btn.cds--tearsheet__scroller-button",
      "variants": [
       "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md cds--tearsheet__scroller-button"
@@ -38011,85 +38731,6 @@
      "elements": 1,
      "inherited": false,
      "text": "Tearsheet · .cds--btn.cds--tearsheet__scroller-button · border-radius 0px → 999999px (pill)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--modal-container.cds--tearsheet__container",
-     "variants": [
-      "cds--modal-container cds--modal-container--full-width cds--tearsheet__container"
-     ],
-     "prop": "border-top/right/left",
-     "from": "1px solid #c6c6c6",
-     "to": "1px solid transparent",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--modal-container.cds--tearsheet__container · border-top/right/left 1px solid #c6c6c6 → 1px solid transparent"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--tearsheet__main-content",
-     "variants": [
-      "cds--tearsheet__main-content"
-     ],
-     "prop": "box-shadow",
-     "from": "none",
-     "to": "#4589ff / 10% 0px -80px 70px -65px inset",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__main-content · box-shadow none → #4589ff / 10% 0px -80px 70px -65px inset"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--modal-container.cds--tearsheet__container",
-     "variants": [
-      "cds--modal-container cds--modal-container--full-width cds--tearsheet__container"
-     ],
-     "prop": "box-shadow",
-     "from": "none",
-     "to": "#0f62fe / 10% 0px 4px 10px 2px",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--modal-container.cds--tearsheet__container · box-shadow none → #0f62fe / 10% 0px 4px 10px 2px"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--2xl cds--btn--ghost cds--layout--size-2xl"
-     ],
-     "prop": "padding",
-     "from": "9.99996px 15px",
-     "to": "14px 15px 14px 32px",
-     "note": null,
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn · padding 9.99996px 15px → 14px 15px 14px 32px (inherited from Button)"
     },
     {
      "type": "Visual",
@@ -38683,66 +39324,6 @@
     },
     {
      "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--2xl cds--btn--ghost cds--layout--size-2xl"
-     ],
-     "prop": "height",
-     "from": "0px",
-     "to": "80px",
-     "note": "+80px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn · height 0px → 80px (+80px) (inherited from Button)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--tearsheet__main-content",
-     "variants": [
-      "cds--tearsheet__main-content"
-     ],
-     "prop": "height",
-     "from": "461.02px",
-     "to": "470.02px",
-     "note": "+9px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__main-content · height 461.02px → 470.02px (+9px)"
-    },
-    {
-     "type": "Layout",
-     "element": ".cds--tearsheet__influencer",
-     "variants": [
-      "cds--tearsheet__influencer"
-     ],
-     "prop": "height",
-     "from": "542.02px",
-     "to": "551.02px",
-     "note": "+9px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__influencer · height 542.02px → 551.02px (+9px)"
-    },
-    {
-     "type": "Layout",
      "element": ".cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon",
      "variants": [
       "cds--modal-header cds--tearsheet__header cds--tearsheet__header--with-close-icon"
@@ -38759,6 +39340,44 @@
      "elements": 1,
      "inherited": false,
      "text": "Tearsheet · .cds--modal-header.cds--tearsheet__header.cds--tearsheet__header--with-close-icon · height 167.98px → 159.98px (-8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--tearsheet__influencer",
+     "variants": [
+      "cds--tearsheet__influencer"
+     ],
+     "prop": "height",
+     "from": "543.02px",
+     "to": "551.02px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-tearsheet--with-influencer"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "Tearsheet · .cds--tearsheet__influencer · height 543.02px → 551.02px (+8px)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--tearsheet__main-content",
+     "variants": [
+      "cds--tearsheet__main-content"
+     ],
+     "prop": "height",
+     "from": "462.02px",
+     "to": "470.02px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "components-tearsheet--with-influencer"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "Tearsheet · .cds--tearsheet__main-content · height 462.02px → 470.02px (+8px)"
     },
     {
      "type": "Layout",
@@ -38862,9 +39481,9 @@
       "cds--btn cds--btn--md cds--btn--tertiary cds--layout--size-md"
      ],
      "prop": "width",
-     "from": "133.28px",
+     "from": "133.3px",
      "to": "93.3px",
-     "note": "-39.98px",
+     "note": "-40px",
      "fromToken": null,
      "toToken": null,
      "stories": [
@@ -38875,7 +39494,7 @@
      "sources": [
       "Button"
      ],
-     "text": "Tearsheet · .cds--btn · width 133.28px → 93.3px (-39.98px) (inherited from Button)"
+     "text": "Tearsheet · .cds--btn · width 133.3px → 93.3px (-40px) (inherited from Button)"
     },
     {
      "type": "Layout",
@@ -38900,28 +39519,6 @@
      "text": "Tearsheet · .cds--btn · width 0px → 93.3px (+93.3px) (inherited from Button)"
     },
     {
-     "type": "Layout",
-     "element": ".cds--btn",
-     "variants": [
-      "cds--btn cds--btn--2xl cds--btn--ghost cds--layout--size-2xl"
-     ],
-     "prop": "width",
-     "from": "0px",
-     "to": "686px",
-     "note": "+686px",
-     "fromToken": null,
-     "toToken": null,
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn · width 0px → 686px (+686px) (inherited from Button)"
-    },
-    {
      "type": "Structure",
      "element": ".cds--number__rule-divider",
      "prop": "element removed",
@@ -38942,276 +39539,6 @@
       "NumberInput"
      ],
      "text": "Tearsheet · .cds--number__rule-divider element removed (inherited from NumberInput)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--popover",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--narrow-tearsheet",
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 3,
-     "inherited": true,
-     "sources": [
-      "Popover"
-     ],
-     "text": "Tearsheet · .cds--popover element added (inherited from Popover)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--narrow-tearsheet"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "IconButton",
-      "Popover",
-      "Tooltip"
-     ],
-     "text": "Tearsheet · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--tooltip-trigger__wrapper",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--narrow-tearsheet"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Tooltip"
-     ],
-     "text": "Tearsheet · .cds--tooltip-trigger__wrapper element added (inherited from Tooltip)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--md.cds--layout--size-md",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--narrow-tearsheet"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--ghost.cds--btn--icon-only.cds--btn--md.cds--layout--size-md element added (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn-set__fluid-inner.cds--btn-set__fluid-inner--auto-stack",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn-set__fluid-inner.cds--btn-set__fluid-inner--auto-stack element added (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl element added (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl element added (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--tearsheet__decorator",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "Tearsheet · .cds--tearsheet__decorator element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--ai-label",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "AILabel"
-     ],
-     "text": "Tearsheet · .cds--ai-label element added (inherited from AILabel)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--autoalign.cds--popover--auto-align.cds--popover--bottom.cds--popover--high-contrast.cds--popover-container.cds--toggletip",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Popover",
-      "Toggletip"
-     ],
-     "text": "Tearsheet · .cds--autoalign.cds--popover--auto-align.cds--popover--bottom.cds--popover--high-contrast.cds--popover-container.cds--toggletip element added (inherited from Popover, Toggletip)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--ai-label__button.cds--ai-label__button--default.cds--ai-label__button--sm.cds--toggletip-button",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "AILabel"
-     ],
-     "text": "Tearsheet · .cds--ai-label__button.cds--ai-label__button--default.cds--ai-label__button--sm.cds--toggletip-button element added (inherited from AILabel)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--ai-label__text",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "components-tearsheet--with-influencer"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "AILabel"
-     ],
-     "text": "Tearsheet · .cds--ai-label__text element added (inherited from AILabel)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--ghost.cds--btn--md.cds--layout--size-md",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-tearsheet--narrow-tearsheet"
-     ],
-     "elements": 2,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--ghost.cds--btn--md.cds--layout--size-md element removed (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--2xl.cds--btn--ghost.cds--layout--size-2xl",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--ghost.cds--layout--size-2xl element removed (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--secondary.cds--layout--size-2xl element removed (inherited from Button)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "components-tearsheet--with-custom-footer-actions"
-     ],
-     "elements": 1,
-     "inherited": true,
-     "sources": [
-      "Button"
-     ],
-     "text": "Tearsheet · .cds--btn.cds--btn--2xl.cds--btn--primary.cds--layout--size-2xl element removed (inherited from Button)"
     }
    ]
   },
@@ -41473,9 +41800,9 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.07928,
-    "mean": 0.04172,
+    "mean": 0.05215,
     "storiesChanged": 3,
-    "storiesCompared": 5
+    "storiesCompared": 4
    },
    "stories": [
     {
@@ -41613,40 +41940,6 @@
      },
      "baseLayout": "padded",
      "changes": 0
-    },
-    {
-     "id": "components-toggle-feature-flag--toggle",
-     "base": "v11",
-     "baseId": "components-toggle-feature-flag--toggle",
-     "v11Id": "components-toggle-feature-flag--toggle",
-     "name": "Toggle",
-     "title": "Components/Toggle/Feature Flag",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 0,
-      "totalPixels": 171920,
-      "ratio": 0,
-      "size": {
-       "before": [
-        1228,
-        140
-       ],
-       "v12": [
-        1228,
-        140
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 26,
-      "width": 1228,
-      "height": 140
-     },
-     "baseLayout": "padded",
-     "changes": 0
     }
    ],
    "notes": [],
@@ -41700,14 +41993,15 @@
      "text": "Toggle · .cds--toggle__label-text.cds--visually-hidden · margin -1px -1px 16px → -1px -1px 8px"
     },
     {
-     "type": "Flag",
-     "prop": "enable-v12-toggle-reduced-label-spacing",
+     "type": "Story",
+     "prop": "story removed",
      "element": null,
-     "from": "off in V11",
-     "to": "on by default in V12",
-     "note": "Enable a reduced spacing between the toggle control and its label",
-     "stories": [],
-     "text": "Toggle · feature flag enable-v12-toggle-reduced-label-spacing: off in V11 → on by default in V12"
+     "from": "Toggle",
+     "to": "—",
+     "stories": [
+      "components-toggle-feature-flag--toggle"
+     ],
+     "text": "Toggle · story removed: Toggle"
     }
    ]
   },
@@ -47581,9 +47875,10 @@
      "elements": 13,
      "inherited": true,
      "sources": [
+      "Button",
       "Tearsheet"
      ],
-     "text": "Add and select · .cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set element added (inherited from Tearsheet)"
+     "text": "Add and select · .cds--btn-set.cds--btn-set--fluid.cds--tearsheet__footer-button-set element added (inherited from Button, Tearsheet)"
     },
     {
      "type": "Structure",
@@ -52493,8 +52788,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00262,
-    "mean": 0.00262,
+    "max": 0.00254,
+    "mean": 0.00254,
     "storiesChanged": 1,
     "storiesCompared": 1
    },
@@ -52509,9 +52804,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1941,
+      "diffPixels": 1882,
       "totalPixels": 739840,
-      "ratio": 0.00262,
+      "ratio": 0.00254,
       "size": {
        "before": [
         1280,
@@ -53275,55 +53570,15 @@
     "Search",
     "Tooltip"
    ],
-   "base": "ibmp",
-   "migratedFrom": {
-    "ibmpTitles": [
-     "Patterns/Prebuilt patterns/Empty states/EmptyState"
-    ],
-    "matched": 1,
-    "unmatched": 6
-   },
+   "base": "v11",
+   "migratedFrom": null,
    "pixel": {
-    "max": 0.04594,
-    "mean": 0.01316,
-    "storiesChanged": 4,
-    "storiesCompared": 4
+    "max": 0.00227,
+    "mean": 0.00066,
+    "storiesChanged": 3,
+    "storiesCompared": 10
    },
    "stories": [
-    {
-     "id": "examples-emptystate--default",
-     "base": "ibmp",
-     "baseId": "patterns-prebuilt-patterns-empty-states-emptystate--default",
-     "v11Id": null,
-     "name": "Default",
-     "title": "Examples/EmptyState",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 1122,
-      "totalPixels": 24424,
-      "ratio": 0.04594,
-      "size": {
-       "before": [
-        284,
-        86
-       ],
-       "v12": [
-        284,
-        86
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 26,
-      "width": 284,
-      "height": 86
-     },
-     "baseLayout": "centered",
-     "changes": 5
-    },
     {
      "id": "examples-emptystate--empty-state-in-ui",
      "base": "v11",
@@ -53334,9 +53589,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 2159,
+      "diffPixels": 2140,
       "totalPixels": 943360,
-      "ratio": 0.00229,
+      "ratio": 0.00227,
       "size": {
        "before": [
         1280,
@@ -53356,7 +53611,7 @@
       "height": 737
      },
      "baseLayout": "fullscreen",
-     "changes": 32
+     "changes": 20
     },
     {
      "id": "examples-emptystate--empty-state-isometric",
@@ -53368,9 +53623,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 218,
+      "diffPixels": 214,
       "totalPixels": 98366,
-      "ratio": 0.00222,
+      "ratio": 0.00218,
       "size": {
        "before": [
         359,
@@ -53390,7 +53645,7 @@
       "height": 274
      },
      "baseLayout": "padded",
-     "changes": 7
+     "changes": 3
     },
     {
      "id": "examples-emptystate--empty-state-pictogram",
@@ -53424,30 +53679,298 @@
       "height": 274
      },
      "baseLayout": "padded",
-     "changes": 7
+     "changes": 3
+    },
+    {
+     "id": "examples-emptystate--default",
+     "base": "v11",
+     "baseId": "examples-emptystate--default",
+     "v11Id": "examples-emptystate--default",
+     "name": "Default",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 22152,
+      "ratio": 0,
+      "size": {
+       "before": [
+        284,
+        78
+       ],
+       "v12": [
+        284,
+        78
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 284,
+      "height": 78
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--error-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--error-empty-state",
+     "v11Id": "examples-emptystate--error-empty-state",
+     "name": "Error empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--no-data-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--no-data-empty-state",
+     "v11Id": "examples-emptystate--no-data-empty-state",
+     "name": "No data empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--no-tags-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--no-tags-empty-state",
+     "v11Id": "examples-emptystate--no-tags-empty-state",
+     "name": "No tags empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--not-found-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--not-found-empty-state",
+     "v11Id": "examples-emptystate--not-found-empty-state",
+     "name": "Not found empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--notifications-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--notifications-empty-state",
+     "v11Id": "examples-emptystate--notifications-empty-state",
+     "name": "Notifications empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
+    },
+    {
+     "id": "examples-emptystate--unauthorized-empty-state",
+     "base": "v11",
+     "baseId": "examples-emptystate--unauthorized-empty-state",
+     "v11Id": "examples-emptystate--unauthorized-empty-state",
+     "name": "Unauthorized empty state",
+     "title": "Examples/EmptyState",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 0,
+      "totalPixels": 65424,
+      "ratio": 0,
+      "size": {
+       "before": [
+        376,
+        174
+       ],
+       "v12": [
+        376,
+        174
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 26,
+      "y": 26,
+      "width": 376,
+      "height": 174
+     },
+     "baseLayout": "padded",
+     "changes": 0
     }
    ],
    "notes": [],
    "changes": [
     {
-     "type": "API",
-     "prop": "class prefix",
-     "element": null,
-     "from": "c4p--",
-     "to": "cds--",
-     "stories": [],
-     "note": "4 elements renamed across the compared stories; CSS overrides and test selectors on c4p-- classes need updating",
-     "text": "EmptyState · class prefix c4p-- → cds--"
+     "type": "Visual",
+     "element": ".cds--btn.cds--empty-state__action",
+     "variants": [
+      "cds--btn cds--btn--sm cds--btn--tertiary cds--empty-state__action cds--layout--size-sm"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": {
+      "token": "$button-radius-ss/se/ee/es"
+     },
+     "toToken": {
+      "token": "$button-radius-ss/se/ee/es"
+     },
+     "stories": [
+      "examples-emptystate--empty-state-in-ui",
+      "examples-emptystate--empty-state-isometric",
+      "examples-emptystate--empty-state-pictogram"
+     ],
+     "elements": 4,
+     "inherited": false,
+     "text": "EmptyState · .cds--btn.cds--empty-state__action · border-radius 0px → 999999px (pill)"
     },
     {
-     "type": "API",
-     "prop": "package",
-     "element": null,
-     "from": "@carbon/ibm-products",
-     "to": "@carbon/react",
-     "stories": [],
-     "note": "IBM Products Storybook: Patterns/Prebuilt patterns/Empty states/EmptyState",
-     "text": "EmptyState · package @carbon/ibm-products → @carbon/react"
+     "type": "Visual",
+     "element": ".cds--btn.cds--empty-state__action",
+     "variants": [
+      "cds--btn cds--btn--sm cds--btn--tertiary cds--empty-state__action cds--layout--size-sm"
+     ],
+     "prop": "padding",
+     "from": "5.99996px 63px 5.99996px 15px",
+     "to": "5.99996px 15px",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-density-padding-inline-local"
+     },
+     "toToken": {
+      "token": "$button-padding-inline"
+     },
+     "stories": [
+      "examples-emptystate--empty-state-in-ui",
+      "examples-emptystate--empty-state-isometric",
+      "examples-emptystate--empty-state-pictogram"
+     ],
+     "elements": 4,
+     "inherited": false,
+     "text": "EmptyState · .cds--btn.cds--empty-state__action · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px"
     },
     {
      "type": "Visual",
@@ -53688,6 +54211,26 @@
     },
     {
      "type": "Layout",
+     "element": ".cds--btn.cds--empty-state__action",
+     "variants": [
+      "cds--btn cds--btn--sm cds--btn--tertiary cds--empty-state__action cds--layout--size-sm"
+     ],
+     "prop": "width",
+     "from": "143.45px",
+     "to": "95.45px",
+     "note": "-48px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "examples-emptystate--empty-state-isometric",
+      "examples-emptystate--empty-state-pictogram"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "EmptyState · .cds--btn.cds--empty-state__action · width 143.45px → 95.45px (-48px)"
+    },
+    {
+     "type": "Layout",
      "element": ".cds--search-input",
      "variants": [
       "cds--search-input"
@@ -53731,106 +54274,23 @@
      "text": "EmptyState · .cds--btn · width 143.45px → 111.45px (-32px) (inherited from Button)"
     },
     {
-     "type": "Structure",
-     "element": ".cds--empty-state__actions",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui",
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
+     "type": "Layout",
+     "element": ".cds--btn.cds--empty-state__action",
+     "variants": [
+      "cds--btn cds--btn--sm cds--btn--tertiary cds--empty-state__action cds--layout--size-sm"
      ],
-     "elements": 4,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__actions element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
+     "prop": "width",
+     "from": "181.25px",
+     "to": "133.25px",
+     "note": "-48px",
+     "fromToken": null,
+     "toToken": null,
      "stories": [
-      "examples-emptystate--empty-state-in-ui",
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
-     ],
-     "elements": 4,
-     "inherited": false,
-     "text": "EmptyState · .cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__heading.cds--empty-state__heading--md",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--default",
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__heading.cds--empty-state__heading--md element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui",
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
-     ],
-     "elements": 4,
-     "inherited": false,
-     "text": "EmptyState · .cds--btn.cds--btn--sm.cds--btn--tertiary.cds--empty-state__action.cds--layout--size-sm element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__subtitle",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
+      "examples-emptystate--empty-state-in-ui"
      ],
      "elements": 2,
      "inherited": false,
-     "text": "EmptyState · .cds--empty-state__subtitle element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__heading.cds--empty-state__heading--md",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
-     ],
-     "elements": 2,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__heading.cds--empty-state__heading--md element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__subtitle",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--empty-state-isometric",
-      "examples-emptystate--empty-state-pictogram"
-     ],
-     "elements": 2,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__subtitle element removed"
+     "text": "EmptyState · .cds--btn.cds--empty-state__action · width 181.25px → 133.25px (-48px)"
     },
     {
      "type": "Structure",
@@ -53850,58 +54310,6 @@
     },
     {
      "type": "Structure",
-     "element": ".cds--empty-state__heading.cds--empty-state__heading--sm",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__heading.cds--empty-state__heading--sm element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__subtitle.cds--empty-state__subtitle--sm",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__subtitle.cds--empty-state__subtitle--sm element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--layout",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--default"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "EmptyState · .cds--layout element added"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__content",
-     "prop": "element added",
-     "from": "—",
-     "to": "present",
-     "stories": [
-      "examples-emptystate--default"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__content element added"
-    },
-    {
-     "type": "Structure",
      "element": ".cds--overflow-menu__wrapper",
      "prop": "element removed",
      "from": "present",
@@ -53915,130 +54323,6 @@
       "OverflowMenu"
      ],
      "text": "EmptyState · .cds--overflow-menu__wrapper element removed (inherited from OverflowMenu)"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__heading.cds--empty-state__heading--sm",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__heading.cds--empty-state__heading--sm element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__subtitle.cds--empty-state__subtitle--sm",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--empty-state-in-ui"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__subtitle.cds--empty-state__subtitle--sm element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__content",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--default"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__content element removed"
-    },
-    {
-     "type": "Structure",
-     "element": ".cds--empty-state__header",
-     "prop": "element removed",
-     "from": "present",
-     "to": "—",
-     "stories": [
-      "examples-emptystate--default"
-     ],
-     "elements": 1,
-     "inherited": false,
-     "text": "EmptyState · .cds--empty-state__header element removed"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Error empty state",
-     "stories": [
-      "examples-emptystate--error-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: Error empty state (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "No data empty state",
-     "stories": [
-      "examples-emptystate--no-data-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: No data empty state (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "No tags empty state",
-     "stories": [
-      "examples-emptystate--no-tags-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: No tags empty state (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Not found empty state",
-     "stories": [
-      "examples-emptystate--not-found-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: Not found empty state (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Notifications empty state",
-     "stories": [
-      "examples-emptystate--notifications-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: Notifications empty state (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Unauthorized empty state",
-     "stories": [
-      "examples-emptystate--unauthorized-empty-state"
-     ],
-     "note": "no IBM Products equivalent",
-     "text": "EmptyState · story added: Unauthorized empty state (no IBM Products equivalent)"
     }
    ]
   },
@@ -56739,16 +57023,16 @@
      "error": null,
      "pixel": {
       "diffPixels": 0,
-      "totalPixels": 324480,
+      "totalPixels": 344448,
       "ratio": 0,
       "size": {
        "before": [
         1248,
-        260
+        276
        ],
        "v12": [
         1248,
-        260
+        276
        ]
       },
       "sizeChanged": false
@@ -56757,7 +57041,7 @@
       "x": 16,
       "y": 16,
       "width": 1248,
-      "height": 260
+      "height": 276
      },
      "baseLayout": "fullscreen",
      "changes": 8
@@ -59680,125 +59964,1294 @@
    "id": "preview-sidepanel",
    "name": "preview__SidePanel",
    "section": "Preview",
-   "status": "migrated",
-   "inheritsFrom": [],
-   "base": "ibmp",
-   "migratedFrom": {
-    "ibmpTitles": [
-     "Components/SidePanel"
-    ],
-    "matched": 0,
-    "unmatched": 8
+   "status": "changed",
+   "inheritsFrom": [
+    "Button",
+    "IconButton",
+    "MultiSelect",
+    "OverflowMenu",
+    "Popover",
+    "ProgressBar",
+    "SidePanel",
+    "TextInput",
+    "Tooltip"
+   ],
+   "base": "v11",
+   "migratedFrom": null,
+   "pixel": {
+    "max": 0.00632,
+    "mean": 0.00342,
+    "storiesChanged": 12,
+    "storiesCompared": 12
    },
-   "pixel": null,
-   "stories": [],
+   "stories": [
+    {
+     "id": "preview-preview-sidepanel--with-nav-bar",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-nav-bar",
+     "v11Id": "preview-preview-sidepanel--with-nav-bar",
+     "name": "With Nav Bar",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 6470,
+      "totalPixels": 1024000,
+      "ratio": 0.00632,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 41
+    },
+    {
+     "id": "preview-preview-sidepanel--with-header-actions",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-header-actions",
+     "v11Id": "preview-preview-sidepanel--with-header-actions",
+     "name": "With Header Actions",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 4745,
+      "totalPixels": 1024000,
+      "ratio": 0.00463,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 36
+    },
+    {
+     "id": "preview-preview-sidepanel--with-toolbar-actions",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-toolbar-actions",
+     "v11Id": "preview-preview-sidepanel--with-toolbar-actions",
+     "name": "With Toolbar Actions",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3553,
+      "totalPixels": 1024000,
+      "ratio": 0.00347,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 41
+    },
+    {
+     "id": "preview-preview-sidepanel--with-multi-step-navigation",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-multi-step-navigation",
+     "v11Id": "preview-preview-sidepanel--with-multi-step-navigation",
+     "name": "With Multi Step Navigation",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3364,
+      "totalPixels": 1024000,
+      "ratio": 0.00329,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 11
+    },
+    {
+     "id": "preview-preview-sidepanel--without-title",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--without-title",
+     "v11Id": "preview-preview-sidepanel--without-title",
+     "name": "Without Title",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3312,
+      "totalPixels": 1024000,
+      "ratio": 0.00323,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 33
+    },
+    {
+     "id": "preview-preview-sidepanel--default",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--default",
+     "v11Id": "preview-preview-sidepanel--default",
+     "name": "Default",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3179,
+      "totalPixels": 1024000,
+      "ratio": 0.0031,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 33
+    },
+    {
+     "id": "preview-preview-sidepanel--static-title",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--static-title",
+     "v11Id": "preview-preview-sidepanel--static-title",
+     "name": "Static Title",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3179,
+      "totalPixels": 1024000,
+      "ratio": 0.0031,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 33
+    },
+    {
+     "id": "preview-preview-sidepanel--with-icon-header",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-icon-header",
+     "v11Id": "preview-preview-sidepanel--with-icon-header",
+     "name": "With Icon Header",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3177,
+      "totalPixels": 1024000,
+      "ratio": 0.0031,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 35
+    },
+    {
+     "id": "preview-preview-sidepanel--with-title-media",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-title-media",
+     "v11Id": "preview-preview-sidepanel--with-title-media",
+     "name": "With Title Media",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 3178,
+      "totalPixels": 1024000,
+      "ratio": 0.0031,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 32
+    },
+    {
+     "id": "preview-preview-sidepanel--slide-in-variant",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--slide-in-variant",
+     "v11Id": "preview-preview-sidepanel--slide-in-variant",
+     "name": "Slide In Variant",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 2740,
+      "totalPixels": 1024000,
+      "ratio": 0.00268,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 30
+    },
+    {
+     "id": "preview-preview-sidepanel--with-ai-label",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-ai-label",
+     "v11Id": "preview-preview-sidepanel--with-ai-label",
+     "name": "With AI Label",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 2546,
+      "totalPixels": 1024000,
+      "ratio": 0.00249,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 29
+    },
+    {
+     "id": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+     "base": "v11",
+     "baseId": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+     "v11Id": "preview-preview-sidepanel--with-header-actions-and-ai-label",
+     "name": "With Header Actions And AI Label",
+     "title": "Preview/preview__SidePanel",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 2546,
+      "totalPixels": 1024000,
+      "ratio": 0.00249,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "fullscreen",
+     "changes": 32
+    }
+   ],
    "notes": [],
    "changes": [
     {
-     "type": "API",
-     "prop": "package",
-     "element": null,
-     "from": "@carbon/ibm-products",
-     "to": "@carbon/react",
-     "stories": [],
-     "note": "IBM Products Storybook: Components/SidePanel",
-     "text": "preview__SidePanel · package @carbon/ibm-products → @carbon/react"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Default",
-     "stories": [
-      "preview-preview-sidepanel--default"
+     "type": "Visual",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md",
+      "cds--btn cds--btn--ghost cds--btn--md cds--layout--size-md",
+      "cds--btn cds--btn--primary",
+      "cds--btn cds--btn--primary cds--btn--sm cds--layout--size-sm",
+      "cds--btn cds--btn--secondary cds--btn--sm cds--layout--size-sm",
+      "cds--btn cds--btn--tertiary"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: Default (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Slide In Variant",
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": {
+      "token": "$button-radius-ss/se/ee/es"
+     },
+     "toToken": {
+      "token": "$button-radius-ss/se/ee/es"
+     },
      "stories": [
-      "preview-preview-sidepanel--slide-in-variant"
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: Slide In Variant (no IBM Products equivalent)"
+     "elements": 21,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button)"
     },
     {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Static Title",
+     "type": "Visual",
+     "element": ".cds--btn.cds--side-panel__next__close-button",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--btn--md cds--layout--size-md cds--side-panel__next__close-button"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": null,
      "stories": [
-      "preview-preview-sidepanel--static-title"
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: Static Title (no IBM Products equivalent)"
+     "elements": 12,
+     "inherited": true,
+     "sources": [
+      "Button",
+      "SidePanel"
+     ],
+     "text": "preview__SidePanel · .cds--btn.cds--side-panel__next__close-button · border-radius 0px → 999999px (pill) (inherited from Button, SidePanel)"
     },
     {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "With AI Label",
+     "type": "Visual",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--primary",
+      "cds--btn cds--btn--tertiary"
+     ],
+     "prop": "padding",
+     "from": "14px 63px 14px 15px",
+     "to": "14px 23px",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-density-padding-inline-local"
+     },
+     "toToken": {
+      "token": "$button-padding-inline"
+     },
      "stories": [
-      "preview-preview-sidepanel--with-ai-label"
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: With AI Label (no IBM Products equivalent)"
+     "elements": 13,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button)"
     },
     {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "With Icon Header",
+     "type": "Visual",
+     "element": ".cds--text-input",
+     "variants": [
+      "cds--text-input"
+     ],
+     "prop": "background-color",
+     "from": "#f4f4f4",
+     "to": "transparent",
+     "note": null,
+     "fromToken": {
+      "token": "$field"
+     },
+     "toToken": {
+      "token": "$field"
+     },
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 44,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "preview__SidePanel · .cds--text-input · background-color #f4f4f4 → transparent (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "background-color",
+     "from": "#f4f4f4",
+     "to": "transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 11,
+     "inherited": true,
+     "sources": [
+      "MultiSelect"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · background-color #f4f4f4 → transparent (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--text-input",
+     "variants": [
+      "cds--text-input"
+     ],
+     "prop": "background-image",
+     "from": "none",
+     "to": "linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%)",
+     "note": "now drawn with gradients",
+     "fromToken": null,
+     "toToken": {
+      "token": "$field"
+     },
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 44,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "preview__SidePanel · .cds--text-input · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "background-image",
+     "from": "none",
+     "to": "linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%)",
+     "note": "now drawn with gradients",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 11,
+     "inherited": true,
+     "sources": [
+      "MultiSelect"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · background-image none → linear-gradient(#f4f4f4, #f4f4f4), linear-gradient(#e0e0e0 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--text-input",
+     "variants": [
+      "cds--text-input"
+     ],
+     "prop": "border-bottom",
+     "from": "1px solid #8d8d8d",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": {
+      "token": "$border-strong"
+     },
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 44,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "preview__SidePanel · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "border-bottom",
+     "from": "1px solid #8d8d8d",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 11,
+     "inherited": true,
+     "sources": [
+      "MultiSelect"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--text-input",
+     "variants": [
+      "cds--text-input"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "4px",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$border-radius-04",
+      "sass": true
+     },
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 44,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "preview__SidePanel · .cds--text-input · border-radius 0px → 4px (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "4px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 11,
+     "inherited": true,
+     "sources": [
+      "MultiSelect"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · border-radius 0px → 4px (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--text-input",
+     "variants": [
+      "cds--text-input"
+     ],
+     "prop": "border-top/right/left",
+     "from": "none",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 44,
+     "inherited": true,
+     "sources": [
+      "TextInput"
+     ],
+     "text": "preview__SidePanel · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--autoalign.cds--list-box.cds--multi-select",
+     "variants": [
+      "cds--autoalign cds--list-box cds--multi-select"
+     ],
+     "prop": "border-top/right/left",
+     "from": "none",
+     "to": "1px solid transparent",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 11,
+     "inherited": true,
+     "sources": [
+      "MultiSelect"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--list-box.cds--multi-select · border-top/right/left none → 1px solid transparent (inherited from MultiSelect)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--popover-content.cds--tooltip-content",
+     "variants": [
+      "cds--popover-content cds--tooltip-content"
+     ],
+     "prop": "border-radius",
+     "from": "2px",
+     "to": "4px",
+     "note": null,
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 9,
+     "inherited": true,
+     "sources": [
+      "Popover",
+      "Tooltip"
+     ],
+     "text": "preview__SidePanel · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--lg cds--btn--primary cds--layout--size-lg"
+     ],
+     "prop": "padding",
+     "from": "14px 63px 14px 15px",
+     "to": "14px 15px",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-density-padding-inline-local"
+     },
+     "toToken": {
+      "token": "$button-padding-inline"
+     },
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 7,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · padding 14px 63px 14px 15px → 14px 15px (inherited from Button)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn.cds--overflow-menu",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--icon-only cds--overflow-menu"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "OverflowMenu"
+     ],
+     "text": "preview__SidePanel · .cds--btn.cds--overflow-menu · border-radius 0px → 999999px (pill) (inherited from OverflowMenu)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--progress-bar__track",
+     "variants": [
+      "cds--progress-bar__track"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": {
+      "token": "$border-radius-max",
+      "sass": true
+     },
      "stories": [
       "preview-preview-sidepanel--with-icon-header"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: With Icon Header (no IBM Products equivalent)"
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "ProgressBar"
+     ],
+     "text": "preview__SidePanel · .cds--progress-bar__track · border-radius 0px → 999999px (pill) (inherited from ProgressBar)"
     },
     {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "With Nav Bar",
+     "type": "Visual",
+     "element": ".cds--progress-bar__bar",
+     "variants": [
+      "cds--progress-bar__bar"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": null,
+     "toToken": {
+      "token": "$border-radius-max",
+      "sass": true
+     },
+     "stories": [
+      "preview-preview-sidepanel--with-icon-header"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "ProgressBar"
+     ],
+     "text": "preview__SidePanel · .cds--progress-bar__bar · border-radius 0px → 999999px (pill) (inherited from ProgressBar)"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn__icon",
+     "variants": [
+      "cds--btn__icon"
+     ],
+     "prop": "margin",
+     "from": "0px",
+     "to": "1.00004px 0px 1.00004px 8px",
+     "note": null,
+     "fromToken": null,
+     "toToken": {
+      "token": "$layout-size-height-local"
+     },
      "stories": [
       "preview-preview-sidepanel--with-nav-bar"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: With Nav Bar (no IBM Products equivalent)"
-    },
-    {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "With Toolbar",
-     "stories": [
-      "preview-preview-sidepanel--with-toolbar"
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "Button"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: With Toolbar (no IBM Products equivalent)"
+     "text": "preview__SidePanel · .cds--btn__icon · margin 0px → 1.00004px 0px 1.00004px 8px (inherited from Button)"
     },
     {
-     "type": "Story",
-     "prop": "story added",
-     "element": null,
-     "from": "—",
-     "to": "Without Title",
+     "type": "Visual",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--primary cds--btn--sm cds--layout--size-sm",
+      "cds--btn cds--btn--secondary cds--btn--sm cds--layout--size-sm"
+     ],
+     "prop": "padding",
+     "from": "5.99996px 63px 5.99996px 15px",
+     "to": "5.99996px 15px",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-density-padding-inline-local"
+     },
+     "toToken": {
+      "token": "$button-padding-inline"
+     },
      "stories": [
+      "preview-preview-sidepanel--with-nav-bar"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "preview__SidePanel · .cds--btn · padding 5.99996px 63px 5.99996px 15px → 5.99996px 15px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--md cds--layout--size-md"
+     ],
+     "prop": "padding",
+     "from": "9.99996px 15px",
+     "to": "9.99996px 19px",
+     "note": null,
+     "fromToken": {
+      "token": "$layout-density-padding-inline-local"
+     },
+     "toToken": {
+      "token": "$button-padding-inline"
+     },
+     "stories": [
+      "preview-preview-sidepanel--with-toolbar-actions"
+     ],
+     "elements": 2,
+     "inherited": false,
+     "text": "preview__SidePanel · .cds--btn · padding 9.99996px 15px → 9.99996px 19px"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--primary"
+     ],
+     "prop": "width",
+     "from": "184.41px",
+     "to": "152.41px",
+     "note": "-32px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--slide-in-variant",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-ai-label",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
       "preview-preview-sidepanel--without-title"
      ],
-     "note": "no IBM Products equivalent",
-     "text": "preview__SidePanel · story added: Without Title (no IBM Products equivalent)"
+     "elements": 12,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 184.41px → 152.41px (-32px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--tertiary"
+     ],
+     "prop": "width",
+     "from": "131.28px",
+     "to": "99.28px",
+     "note": "-32px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-multi-step-navigation"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 131.28px → 99.28px (-32px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--primary cds--btn--sm cds--layout--size-sm"
+     ],
+     "prop": "width",
+     "from": "112.64px",
+     "to": "88.64px",
+     "note": "-24px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-nav-bar"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 112.64px → 88.64px (-24px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--secondary cds--btn--sm cds--layout--size-sm"
+     ],
+     "prop": "width",
+     "from": "143.45px",
+     "to": "119.45px",
+     "note": "-24px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-nav-bar"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 143.45px → 119.45px (-24px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--md cds--layout--size-md"
+     ],
+     "prop": "width",
+     "from": "66.97px",
+     "to": "74.97px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-toolbar-actions"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 66.97px → 74.97px (+8px) (inherited from Button)"
+    },
+    {
+     "type": "Layout",
+     "element": ".cds--btn",
+     "variants": [
+      "cds--btn cds--btn--ghost cds--btn--md cds--layout--size-md"
+     ],
+     "prop": "width",
+     "from": "58.64px",
+     "to": "66.64px",
+     "note": "+8px",
+     "fromToken": null,
+     "toToken": null,
+     "stories": [
+      "preview-preview-sidepanel--with-toolbar-actions"
+     ],
+     "elements": 1,
+     "inherited": true,
+     "sources": [
+      "Button"
+     ],
+     "text": "preview__SidePanel · .cds--btn · width 58.64px → 66.64px (+8px) (inherited from Button)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--popover-caret",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "preview-preview-sidepanel--default",
+      "preview-preview-sidepanel--static-title",
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-icon-header",
+      "preview-preview-sidepanel--with-multi-step-navigation",
+      "preview-preview-sidepanel--with-nav-bar",
+      "preview-preview-sidepanel--with-title-media",
+      "preview-preview-sidepanel--with-toolbar-actions",
+      "preview-preview-sidepanel--without-title"
+     ],
+     "elements": 18,
+     "inherited": true,
+     "sources": [
+      "Popover"
+     ],
+     "text": "preview__SidePanel · .cds--popover-caret element removed (inherited from Popover)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--right.cds--popover-container.cds--tooltip",
+     "prop": "element added",
+     "from": "—",
+     "to": "present",
+     "stories": [
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "IconButton",
+      "Popover",
+      "Tooltip"
+     ],
+     "text": "preview__SidePanel · .cds--autoalign.cds--icon-tooltip.cds--popover--auto-align.cds--popover--high-contrast.cds--popover--right.cds--popover-container.cds--tooltip element added (inherited from IconButton, Popover, Tooltip)"
+    },
+    {
+     "type": "Structure",
+     "element": ".cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip",
+     "prop": "element removed",
+     "from": "present",
+     "to": "—",
+     "stories": [
+      "preview-preview-sidepanel--with-header-actions",
+      "preview-preview-sidepanel--with-header-actions-and-ai-label"
+     ],
+     "elements": 2,
+     "inherited": true,
+     "sources": [
+      "IconButton",
+      "Popover",
+      "Tooltip"
+     ],
+     "text": "preview__SidePanel · .cds--icon-tooltip.cds--popover--caret.cds--popover--high-contrast.cds--popover--top.cds--popover-container.cds--tooltip element removed (inherited from IconButton, Popover, Tooltip)"
     }
    ]
   },

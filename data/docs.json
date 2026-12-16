@@ -148,16 +148,6 @@
     "section": "current"
    },
    {
-    "flag": "enable-v12-toggle-reduced-label-spacing",
-    "description": "Enable a reduced spacing between the toggle control and its label",
-    "availability": [
-     "Sass",
-     "Web Components"
-    ],
-    "codemod": null,
-    "section": "current"
-   },
-   {
     "flag": "enable-experimental-tile-contrast",
     "description": "Deprecated, use enable-tile-contrast instead",
     "availability": [
