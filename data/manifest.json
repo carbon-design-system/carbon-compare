@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T16:23:28.284Z",
+ "generatedAt": "2026-12-17T23:34:10.094Z",
  "counts": {
   "v11Stories": 549,
-  "v12Stories": 677,
+  "v12Stories": 674,
   "ibmpStories": 236,
-  "matched": 539,
+  "matched": 536,
   "migrated": 100
  },
  "matched": [
@@ -725,16 +725,6 @@
    "v12": "components-composedmodal-feature-flags--enable-dialog-element",
    "title": "Components/ComposedModal/Feature Flags",
    "name": "enable-dialog-element",
-   "component": "ComposedModal",
-   "match": "exact"
-  },
-  {
-   "base": "v11",
-   "baseId": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-   "v11": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-   "v12": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-   "title": "Components/ComposedModal/Feature Flags",
-   "name": "enable-focus-wrap-without-sentinels",
    "component": "ComposedModal",
    "match": "exact"
   },
@@ -2250,16 +2240,6 @@
   },
   {
    "base": "v11",
-   "baseId": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-   "v11": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-   "v12": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-   "title": "Components/Modal/Feature Flags",
-   "name": "enable-focus-wrap-without-sentinels",
-   "component": "Modal",
-   "match": "exact"
-  },
-  {
-   "base": "v11",
    "baseId": "components-modal-feature-flags--enable-presence",
    "v11": "components-modal-feature-flags--enable-presence",
    "v12": "components-modal-feature-flags--enable-presence",
@@ -2425,16 +2405,6 @@
    "v12": "components-notifications-actionable--inline",
    "title": "Components/Notifications/Actionable",
    "name": "Inline",
-   "component": "Notifications",
-   "match": "exact"
-  },
-  {
-   "base": "v11",
-   "baseId": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-   "v11": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-   "v12": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-   "title": "Components/Notifications/Actionable/Feature Flag",
-   "name": "Focus Wrap Without Sentinels",
    "component": "Notifications",
    "match": "exact"
   },
@@ -6759,6 +6729,7 @@
    "Components/ComboBox/Feature Flag",
    "Components/ComboButton/Feature Flag",
    "Components/Dropdown/Feature Flag",
+   "Components/Notifications/Actionable/Feature Flag",
    "Components/OverflowMenu/Feature Flag",
    "Components/Popover/Feature Flag",
    "Components/StructuredList/Feature Flag",
@@ -6771,6 +6742,21 @@
    "Deprecated/preview__StaticNotification"
   ],
   "stories": [
+   {
+    "id": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
+    "title": "Components/ComposedModal/Feature Flags",
+    "name": "enable-focus-wrap-without-sentinels"
+   },
+   {
+    "id": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
+    "title": "Components/Modal/Feature Flags",
+    "name": "enable-focus-wrap-without-sentinels"
+   },
+   {
+    "id": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
+    "title": "Components/Notifications/Actionable/Feature Flag",
+    "name": "Focus Wrap Without Sentinels"
+   },
    {
     "id": "components-overflowmenu-feature-flag--default",
     "title": "Components/OverflowMenu/Feature Flag",

@@ -1,6 +1,6 @@
 # Carbon React V11 → V12 changelog
 
-Generated 2026-12-16T16:31:12.674Z from the live V11 and V12 Storybooks. Values are computed styles.
+Generated 2026-12-17T23:42:36.944Z from the live V11 and V12 Storybooks. Values are computed styles.
 
 Components: 15 inherited · 4 new · 29 unchanged · 41 changed · 26 migrated · 4 removed
 
@@ -122,29 +122,29 @@ _Components · max 12.6% pixels, 5/5 stories differ_
 
 ### ComposedModal
 
-_Components · max 11.7% pixels, 10/10 stories differ_
+_Components · max 11.7% pixels, 9/9 stories differ_
 
-- **Visual** ComposedModal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(10 stories)_
-- **Visual** ComposedModal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(10 stories)_
-- **Visual** ComposedModal · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(8 stories)_
-- **Visual** ComposedModal · .cds--modal-header · margin 0px 0px 8px → 0px 0px 16px (inherited from Modal) _(8 stories)_
-- **Visual** ComposedModal · .cds--modal-header · padding 16px 48px 0px 16px → 16px 64px 0px 16px (inherited from Modal) _(8 stories)_
-- **Visual** ComposedModal · .cds--modal-header__heading.cds--type-beta · padding 0px 92.3906px 0px 0px → 0px 73.1875px 0px 0px (inherited from Modal, preview__Dialog) _(8 stories)_
-- **Visual** ComposedModal · .cds--btn.cds--modal-close · padding 12px → 0px (inherited from Button) _(8 stories)_
-- **Visual** ComposedModal · .cds--modal-container · border-radius 0px → 8px (inherited from Modal) _(7 stories)_
-- **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 0px 7px _(7 stories)_
-- **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 7px (inherited from Button) _(7 stories)_
-- **Visual** ComposedModal · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px _(7 stories)_
-- **Visual** ComposedModal · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(6 stories)_
-- **Visual** ComposedModal · .cds--select-input · background-color #ffffff → transparent (inherited from Select) _(6 stories)_
-- **Visual** ComposedModal · .cds--text-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(6 stories)_
-- **Visual** ComposedModal · .cds--select-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Select) _(6 stories)_
-- **Visual** ComposedModal · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput) _(6 stories)_
-- **Visual** ComposedModal · .cds--select-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from Select) _(6 stories)_
-- **Visual** ComposedModal · .cds--text-input · border-radius 0px → 4px (inherited from TextInput) _(6 stories)_
-- **Visual** ComposedModal · .cds--select-input · border-radius 0px → 4px (inherited from Select) _(6 stories)_
-- **Visual** ComposedModal · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput) _(6 stories)_
-- **Visual** ComposedModal · .cds--select-input · border-top/right/left none → 1px solid transparent (inherited from Select) _(6 stories)_
+- **Visual** ComposedModal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(9 stories)_
+- **Visual** ComposedModal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(9 stories)_
+- **Visual** ComposedModal · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(7 stories)_
+- **Visual** ComposedModal · .cds--modal-header · margin 0px 0px 8px → 0px 0px 16px (inherited from Modal) _(7 stories)_
+- **Visual** ComposedModal · .cds--modal-header · padding 16px 48px 0px 16px → 16px 64px 0px 16px (inherited from Modal) _(7 stories)_
+- **Visual** ComposedModal · .cds--modal-header__heading.cds--type-beta · padding 0px 92.3906px 0px 0px → 0px 73.1875px 0px 0px (inherited from Modal, preview__Dialog) _(7 stories)_
+- **Visual** ComposedModal · .cds--btn.cds--modal-close · padding 12px → 0px (inherited from Button) _(7 stories)_
+- **Visual** ComposedModal · .cds--modal-container · border-radius 0px → 8px (inherited from Modal) _(6 stories)_
+- **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 0px 7px _(6 stories)_
+- **Visual** ComposedModal · .cds--btn · border-radius 0px → 0px 0px 7px (inherited from Button) _(6 stories)_
+- **Visual** ComposedModal · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px _(6 stories)_
+- **Visual** ComposedModal · .cds--text-input · background-color #ffffff → transparent (inherited from TextInput) _(5 stories)_
+- **Visual** ComposedModal · .cds--select-input · background-color #ffffff → transparent (inherited from Select) _(5 stories)_
+- **Visual** ComposedModal · .cds--text-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from TextInput) _(5 stories)_
+- **Visual** ComposedModal · .cds--select-input · background-image none → linear-gradient(#ffffff, #ffffff), linear-gradient(#c6c6c6 calc(100% - 4px), #8d8d8d 100%) (now drawn with gradients) (inherited from Select) _(5 stories)_
+- **Visual** ComposedModal · .cds--text-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from TextInput) _(5 stories)_
+- **Visual** ComposedModal · .cds--select-input · border-bottom 1px solid #8d8d8d → 1px solid transparent (inherited from Select) _(5 stories)_
+- **Visual** ComposedModal · .cds--text-input · border-radius 0px → 4px (inherited from TextInput) _(5 stories)_
+- **Visual** ComposedModal · .cds--select-input · border-radius 0px → 4px (inherited from Select) _(5 stories)_
+- **Visual** ComposedModal · .cds--text-input · border-top/right/left none → 1px solid transparent (inherited from TextInput) _(5 stories)_
+- **Visual** ComposedModal · .cds--select-input · border-top/right/left none → 1px solid transparent (inherited from Select) _(5 stories)_
 - **Visual** ComposedModal · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip) _(2 stories)_
 - **Visual** ComposedModal · .cds--autoalign.cds--dropdown.cds--list-box · background-color #ffffff → transparent (inherited from Dropdown)
 - **Visual** ComposedModal · .cds--autoalign.cds--list-box.cds--multi-select · background-color #ffffff → transparent (inherited from MultiSelect)
@@ -158,16 +158,17 @@ _Components · max 11.7% pixels, 10/10 stories differ_
 - **Visual** ComposedModal · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
 - **Visual** ComposedModal · .cds--autoalign.cds--list-box.cds--multi-select · border-top/right/left none → 1px solid transparent (inherited from MultiSelect)
 - **Visual** ComposedModal · .cds--dialog.cds--modal-container · margin 193.031px 256px → 189.031px 256px (inherited from Modal, preview__Dialog)
-- **Layout** ComposedModal · .cds--btn · width 239.38px → 207.38px (-32px) (inherited from Button) _(10 stories)_
-- **Layout** ComposedModal · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(8 stories)_
-- **Layout** ComposedModal · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(8 stories)_
-- **Layout** ComposedModal · .cds--modal-container · height 413.94px → 421.94px (+8px) (inherited from Modal) _(3 stories)_
+- **Layout** ComposedModal · .cds--btn · width 239.38px → 207.38px (-32px) (inherited from Button) _(9 stories)_
+- **Layout** ComposedModal · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(7 stories)_
+- **Layout** ComposedModal · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(7 stories)_
+- **Layout** ComposedModal · .cds--modal-container · height 413.94px → 421.94px (+8px) (inherited from Modal) _(2 stories)_
 - **Layout** ComposedModal · .cds--layer-two.cds--modal-content.cds--modal-scroll-content · height 534.02px → 526.02px (-8px) (inherited from Modal) _(2 stories)_
 - **Layout** ComposedModal · .cds--modal-container · height 483.84px → 491.84px (+8px) (inherited from Modal)
 - **Layout** ComposedModal · .cds--modal-container · height 129.98px → 137.98px (+8px) (inherited from Modal)
 - **Layout** ComposedModal · .cds--dialog.cds--modal-container · height 413.94px → 421.94px (+8px) (inherited from Modal, preview__Dialog)
 - **Layout** ComposedModal · .cds--dialog-container · height 413.94px → 421.94px (+8px) (inherited from preview__Dialog)
 - **Structure** ComposedModal · .cds--popover-caret element removed (inherited from Popover) _(2 stories)_
+- **Story** ComposedModal · story removed: enable-focus-wrap-without-sentinels
 
 ### ContainedList
 
@@ -518,10 +519,10 @@ _Components · max 3.7% pixels, 8/8 stories differ_
 
 ### Modal
 
-_Components · max 14.2% pixels, 11/11 stories differ_
+_Components · max 14.2% pixels, 10/10 stories differ_
 
-- **Visual** Modal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(11 stories)_
-- **Visual** Modal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(11 stories)_
+- **Visual** Modal · .cds--btn · border-radius 0px → 999999px (pill) (inherited from Button) _(10 stories)_
+- **Visual** Modal · .cds--btn · padding 14px 63px 14px 15px → 14px 23px (inherited from Button) _(10 stories)_
 - **Visual** Modal · .cds--modal-container · border-radius 0px → 8px _(7 stories)_
 - **Visual** Modal · .cds--btn.cds--modal-close · border-radius 0px → 999999px (pill) (inherited from Button) _(7 stories)_
 - **Visual** Modal · .cds--modal-header · margin 0px 0px 8px → 0px 0px 16px _(7 stories)_
@@ -558,7 +559,7 @@ _Components · max 14.2% pixels, 11/11 stories differ_
 - **Visual** Modal · .cds--autoalign.cds--dropdown.cds--list-box · border-radius 0px → 4px (inherited from Dropdown)
 - **Visual** Modal · .cds--popover-content.cds--tooltip-content · border-radius 2px → 4px (inherited from Popover, Tooltip)
 - **Visual** Modal · .cds--autoalign.cds--dropdown.cds--list-box · border-top/right/left none → 1px solid transparent (inherited from Dropdown)
-- **Layout** Modal · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button) _(11 stories)_
+- **Layout** Modal · .cds--btn · width 168.92px → 136.92px (-32px) (inherited from Button) _(10 stories)_
 - **Layout** Modal · .cds--btn.cds--modal-close · height 48px → 40px (-8px) (inherited from Button) _(7 stories)_
 - **Layout** Modal · .cds--btn.cds--modal-close · width 48px → 40px (-8px) (inherited from Button) _(7 stories)_
 - **Layout** Modal · .cds--text-input · height 40px → 38px (-2px) (inherited from TextInput) _(2 stories)_
@@ -571,6 +572,7 @@ _Components · max 14.2% pixels, 11/11 stories differ_
 - **Layout** Modal · .cds--modal-container · height 193.98px → 201.98px (+8px)
 - **Layout** Modal · .cds--layer-two.cds--modal-content.cds--modal-scroll-content · height 534.02px → 526.02px (-8px)
 - **Structure** Modal · .cds--popover-caret element removed (inherited from Popover)
+- **Story** Modal · story removed: enable-focus-wrap-without-sentinels
 
 ### MultiSelect
 
@@ -606,12 +608,12 @@ _Components · max 5.2% pixels, 10/14 stories differ_
 
 ### Notifications
 
-_Components · max 0.9% pixels, 3/7 stories differ_
+_Components · max 0.9% pixels, 2/6 stories differ_
 
-- **Visual** Notifications · .cds--actionable-notification · border-radius 0px → 8px _(3 stories)_
-- **Visual** Notifications · .cds--actionable-notification__close-button · border-radius 0px → 999999px (pill) _(3 stories)_
-- **Visual** Notifications · .cds--actionable-notification__action-button.cds--btn · border-radius 0px → 999999px (pill) _(2 stories)_
+- **Visual** Notifications · .cds--actionable-notification · border-radius 0px → 8px _(2 stories)_
+- **Visual** Notifications · .cds--actionable-notification__close-button · border-radius 0px → 999999px (pill) _(2 stories)_
 - **Visual** Notifications · .cds--actionable-notification · border-radius 0px → 4px _(2 stories)_
+- **Visual** Notifications · .cds--actionable-notification__action-button.cds--btn · border-radius 0px → 999999px (pill)
 - **Visual** Notifications · .cds--actionable-notification::before · border-radius 0px → 0px 4px 4px 0px
 - **Visual** Notifications · .cds--inline-notification · border-radius 0px → 4px
 - **Visual** Notifications · .cds--inline-notification__close-button · border-radius 0px → 999999px (pill)
@@ -619,6 +621,7 @@ _Components · max 0.9% pixels, 3/7 stories differ_
 - **Visual** Notifications · .cds--toast-notification__close-button · border-radius 0px → 999999px (pill)
 - **Visual** Notifications · .cds--inline-notification__close-button · margin 0px → 8px
 - **Visual** Notifications · .cds--toast-notification__close-button · margin 0px 0px 0px 25.3125px → 8px 8px 0px 33.3125px
+- **Story** Notifications · story removed: Focus Wrap Without Sentinels
 
 ### NumberInput
 
@@ -1999,7 +2002,7 @@ _Examples · max 22.6% pixels, 13/14 stories differ_
 
 ### Date Time Format
 
-_Examples · max 0.3% pixels, 1/1 stories differ_
+_Examples · max 0.2% pixels, 1/1 stories differ_
 
 - **API** Date Time Format · package @carbon/ibm-products → @carbon/react
 - **Visual** Date Time Format · .cds--date-picker__input.cds--date-picker__input--md · background-color #f4f4f4 → #ffffff

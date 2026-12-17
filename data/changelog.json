@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:31:12.656Z",
+ "generatedAt": "2026-12-17T23:42:36.927Z",
  "counts": {
   "components": 119,
   "inherited": 15,
@@ -8,8 +8,8 @@
   "changed": 41,
   "migrated": 26,
   "removed": 4,
-  "storiesCompared": 639,
-  "changes": 1763
+  "storiesCompared": 636,
+  "changes": 1766
  },
  "tokens": {
   "added": [
@@ -4276,9 +4276,9 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.11728,
-    "mean": 0.03597,
-    "storiesChanged": 10,
-    "storiesCompared": 10
+    "mean": 0.03708,
+    "storiesChanged": 9,
+    "storiesCompared": 9
    },
    "stories": [
     {
@@ -4486,40 +4486,6 @@
      "changes": 26
     },
     {
-     "id": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-     "base": "v11",
-     "baseId": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-     "v11Id": "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
-     "name": "enable-focus-wrap-without-sentinels",
-     "title": "Components/ComposedModal/Feature Flags",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 26685,
-      "totalPixels": 1024000,
-      "ratio": 0.02606,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "padded",
-     "changes": 26
-    },
-    {
      "id": "components-composedmodal-feature-flags--enable-presence",
      "base": "v11",
      "baseId": "components-composedmodal-feature-flags--enable-presence",
@@ -4649,10 +4615,9 @@
       "components-composedmodal--with-scrolling-content",
       "components-composedmodal--with-state-manager",
       "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-composedmodal-feature-flags--enable-presence"
      ],
-     "elements": 10,
+     "elements": 9,
      "inherited": true,
      "sources": [
       "Button"
@@ -4684,10 +4649,9 @@
       "components-composedmodal--with-scrolling-content",
       "components-composedmodal--with-state-manager",
       "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-composedmodal-feature-flags--enable-presence"
      ],
-     "elements": 10,
+     "elements": 9,
      "inherited": true,
      "sources": [
       "Button"
@@ -4713,10 +4677,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Button"
@@ -4746,10 +4709,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Modal"
@@ -4779,10 +4741,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Modal"
@@ -4812,10 +4773,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Modal",
@@ -4842,10 +4802,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Button"
@@ -4874,10 +4833,9 @@
       "components-composedmodal--passive-modal",
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
-      "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal--with-scrolling-content"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "Modal"
@@ -4906,10 +4864,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": false,
      "text": "ComposedModal · .cds--btn · border-radius 0px → 0px 0px 0px 7px"
     },
@@ -4935,10 +4892,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "Button"
@@ -4968,10 +4924,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 14,
+     "elements": 12,
      "inherited": false,
      "text": "ComposedModal · .cds--btn · padding 14px 63px 32px 15px → 14px 15px 32px"
     },
@@ -4996,10 +4951,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "TextInput"
@@ -5027,10 +4981,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 6,
+     "elements": 5,
      "inherited": true,
      "sources": [
       "Select"
@@ -5056,10 +5009,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "TextInput"
@@ -5087,10 +5039,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 6,
+     "elements": 5,
      "inherited": true,
      "sources": [
       "Select"
@@ -5116,10 +5067,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "TextInput"
@@ -5145,10 +5095,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 6,
+     "elements": 5,
      "inherited": true,
      "sources": [
       "Select"
@@ -5175,10 +5124,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "TextInput"
@@ -5205,10 +5153,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 6,
+     "elements": 5,
      "inherited": true,
      "sources": [
       "Select"
@@ -5232,10 +5179,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 7,
+     "elements": 6,
      "inherited": true,
      "sources": [
       "TextInput"
@@ -5259,10 +5205,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 6,
+     "elements": 5,
      "inherited": true,
      "sources": [
       "Select"
@@ -5583,10 +5528,9 @@
       "components-composedmodal--with-scrolling-content",
       "components-composedmodal--with-state-manager",
       "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-composedmodal-feature-flags--enable-presence"
      ],
-     "elements": 10,
+     "elements": 9,
      "inherited": true,
      "sources": [
       "Button"
@@ -5612,10 +5556,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Button"
@@ -5641,10 +5584,9 @@
       "components-composedmodal--with-ai-label",
       "components-composedmodal--with-inline-loading",
       "components-composedmodal--with-scrolling-content",
-      "components-composedmodal-feature-flags--enable-dialog-element",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal-feature-flags--enable-dialog-element"
      ],
-     "elements": 8,
+     "elements": 7,
      "inherited": true,
      "sources": [
       "Button"
@@ -5665,10 +5607,9 @@
      "toToken": null,
      "stories": [
       "components-composedmodal--default",
-      "components-composedmodal--with-inline-loading",
-      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+      "components-composedmodal--with-inline-loading"
      ],
-     "elements": 3,
+     "elements": 2,
      "inherited": true,
      "sources": [
       "Modal"
@@ -5803,6 +5744,17 @@
       "Popover"
      ],
      "text": "ComposedModal · .cds--popover-caret element removed (inherited from Popover)"
+    },
+    {
+     "type": "Story",
+     "prop": "story removed",
+     "element": null,
+     "from": "enable-focus-wrap-without-sentinels",
+     "to": "—",
+     "stories": [
+      "components-composedmodal-feature-flags--enable-focus-wrap-without-sentinels"
+     ],
+     "text": "ComposedModal · story removed: enable-focus-wrap-without-sentinels"
     }
    ]
   },
@@ -18618,12 +18570,80 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.0078,
-    "mean": 0.00487,
+    "max": 0.00821,
+    "mean": 0.00522,
     "storiesChanged": 4,
     "storiesCompared": 6
    },
    "stories": [
+    {
+     "id": "components-interstitialscreen--with-custom-action-buttons",
+     "base": "ibmp",
+     "baseId": "components-onboarding-interstitialscreen--with-custom-action-buttons",
+     "v11Id": null,
+     "name": "With Custom Action Buttons",
+     "title": "Components/InterstitialScreen",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 8406,
+      "totalPixels": 1024000,
+      "ratio": 0.00821,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "centered",
+     "changes": 29
+    },
+    {
+     "id": "components-interstitialscreen--modal-with-multiple-steps",
+     "base": "ibmp",
+     "baseId": "components-onboarding-interstitialscreen--modal-with-multiple-steps",
+     "v11Id": null,
+     "name": "Modal With Multiple Steps",
+     "title": "Components/InterstitialScreen",
+     "captured": true,
+     "error": null,
+     "pixel": {
+      "diffPixels": 8321,
+      "totalPixels": 1024000,
+      "ratio": 0.00813,
+      "size": {
+       "before": [
+        1280,
+        800
+       ],
+       "v12": [
+        1280,
+        800
+       ]
+      },
+      "sizeChanged": false
+     },
+     "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+     },
+     "baseLayout": "centered",
+     "changes": 29
+    },
     {
      "id": "components-interstitialscreen--modal",
      "base": "ibmp",
@@ -18657,74 +18677,6 @@
      },
      "baseLayout": "centered",
      "changes": 25
-    },
-    {
-     "id": "components-interstitialscreen--with-custom-action-buttons",
-     "base": "ibmp",
-     "baseId": "components-onboarding-interstitialscreen--with-custom-action-buttons",
-     "v11Id": null,
-     "name": "With Custom Action Buttons",
-     "title": "Components/InterstitialScreen",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 7332,
-      "totalPixels": 1024000,
-      "ratio": 0.00716,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "centered",
-     "changes": 29
-    },
-    {
-     "id": "components-interstitialscreen--modal-with-multiple-steps",
-     "base": "ibmp",
-     "baseId": "components-onboarding-interstitialscreen--modal-with-multiple-steps",
-     "v11Id": null,
-     "name": "Modal With Multiple Steps",
-     "title": "Components/InterstitialScreen",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 7247,
-      "totalPixels": 1024000,
-      "ratio": 0.00708,
-      "size": {
-       "before": [
-        1280,
-        800
-       ],
-       "v12": [
-        1280,
-        800
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 0,
-      "y": 0,
-      "width": 1280,
-      "height": 800
-     },
-     "baseLayout": "centered",
-     "changes": 29
     },
     {
      "id": "components-interstitialscreen--with-asynchronous-action-callback",
@@ -20745,9 +20697,9 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.14241,
-    "mean": 0.03265,
-    "storiesChanged": 11,
-    "storiesCompared": 11
+    "mean": 0.03113,
+    "storiesChanged": 10,
+    "storiesCompared": 10
    },
    "stories": [
     {
@@ -20780,40 +20732,6 @@
       "y": 26,
       "width": 201,
       "height": 80
-     },
-     "baseLayout": "padded",
-     "changes": 3
-    },
-    {
-     "id": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-     "base": "v11",
-     "baseId": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-     "v11Id": "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
-     "name": "enable-focus-wrap-without-sentinels",
-     "title": "Components/Modal/Feature Flags",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 37268,
-      "totalPixels": 778552,
-      "ratio": 0.04787,
-      "size": {
-       "before": [
-        1228,
-        634
-       ],
-       "v12": [
-        1228,
-        634
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 26,
-      "width": 1228,
-      "height": 634
      },
      "baseLayout": "padded",
      "changes": 3
@@ -21153,10 +21071,9 @@
       "components-modal--with-scrolling-content",
       "components-modal--with-state-manager",
       "components-modal-feature-flags--enable-dialog-element",
-      "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-modal-feature-flags--enable-presence"
      ],
-     "elements": 11,
+     "elements": 10,
      "inherited": true,
      "sources": [
       "Button"
@@ -21189,10 +21106,9 @@
       "components-modal--with-scrolling-content",
       "components-modal--with-state-manager",
       "components-modal-feature-flags--enable-dialog-element",
-      "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-modal-feature-flags--enable-presence"
      ],
-     "elements": 11,
+     "elements": 10,
      "inherited": true,
      "sources": [
       "Button"
@@ -22166,10 +22082,9 @@
       "components-modal--with-scrolling-content",
       "components-modal--with-state-manager",
       "components-modal-feature-flags--enable-dialog-element",
-      "components-modal-feature-flags--enable-focus-wrap-without-sentinels",
       "components-modal-feature-flags--enable-presence"
      ],
-     "elements": 11,
+     "elements": 10,
      "inherited": true,
      "sources": [
       "Button"
@@ -22426,6 +22341,17 @@
       "Popover"
      ],
      "text": "Modal · .cds--popover-caret element removed (inherited from Popover)"
+    },
+    {
+     "type": "Story",
+     "prop": "story removed",
+     "element": null,
+     "from": "enable-focus-wrap-without-sentinels",
+     "to": "—",
+     "stories": [
+      "components-modal-feature-flags--enable-focus-wrap-without-sentinels"
+     ],
+     "text": "Modal · story removed: enable-focus-wrap-without-sentinels"
     }
    ]
   },
@@ -23581,9 +23507,9 @@
    "migratedFrom": null,
    "pixel": {
     "max": 0.00887,
-    "mean": 0.00245,
-    "storiesChanged": 3,
-    "storiesCompared": 7
+    "mean": 0.00267,
+    "storiesChanged": 2,
+    "storiesCompared": 6
    },
    "stories": [
     {
@@ -23650,40 +23576,6 @@
       "y": 26,
       "width": 320,
       "height": 154
-     },
-     "baseLayout": "padded",
-     "changes": 3
-    },
-    {
-     "id": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-     "base": "v11",
-     "baseId": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-     "v11Id": "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels",
-     "name": "Focus Wrap Without Sentinels",
-     "title": "Components/Notifications/Actionable/Feature Flag",
-     "captured": true,
-     "error": null,
-     "pixel": {
-      "diffPixels": 293,
-      "totalPixels": 260336,
-      "ratio": 0.00113,
-      "size": {
-       "before": [
-        1228,
-        212
-       ],
-       "v12": [
-        1228,
-        212
-       ]
-      },
-      "sizeChanged": false
-     },
-     "clip": {
-      "x": 26,
-      "y": 26,
-      "width": 1228,
-      "height": 212
      },
      "baseLayout": "padded",
      "changes": 3
@@ -23845,10 +23737,9 @@
      },
      "stories": [
       "components-notifications-actionable--default",
-      "components-notifications-actionable--inline",
-      "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels"
+      "components-notifications-actionable--inline"
      ],
-     "elements": 3,
+     "elements": 2,
      "inherited": false,
      "text": "Notifications · .cds--actionable-notification · border-radius 0px → 8px"
     },
@@ -23869,37 +23760,11 @@
      },
      "stories": [
       "components-notifications-actionable--default",
-      "components-notifications-actionable--inline",
-      "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels"
-     ],
-     "elements": 3,
-     "inherited": false,
-     "text": "Notifications · .cds--actionable-notification__close-button · border-radius 0px → 999999px (pill)"
-    },
-    {
-     "type": "Visual",
-     "element": ".cds--actionable-notification__action-button.cds--btn",
-     "variants": [
-      "cds--actionable-notification__action-button cds--btn cds--btn--sm cds--btn--tertiary cds--layout--size-sm"
-     ],
-     "prop": "border-radius",
-     "from": "0px",
-     "to": "999999px",
-     "note": "pill",
-     "fromToken": {
-      "token": "$button-radius-ss/se/ee/es"
-     },
-     "toToken": {
-      "token": "$border-radius-max",
-      "sass": true
-     },
-     "stories": [
-      "components-notifications-actionable--default",
-      "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels"
+      "components-notifications-actionable--inline"
      ],
      "elements": 2,
      "inherited": false,
-     "text": "Notifications · .cds--actionable-notification__action-button.cds--btn · border-radius 0px → 999999px (pill)"
+     "text": "Notifications · .cds--actionable-notification__close-button · border-radius 0px → 999999px (pill)"
     },
     {
      "type": "Visual",
@@ -23924,6 +23789,30 @@
      "elements": 2,
      "inherited": false,
      "text": "Notifications · .cds--actionable-notification · border-radius 0px → 4px"
+    },
+    {
+     "type": "Visual",
+     "element": ".cds--actionable-notification__action-button.cds--btn",
+     "variants": [
+      "cds--actionable-notification__action-button cds--btn cds--btn--sm cds--btn--tertiary cds--layout--size-sm"
+     ],
+     "prop": "border-radius",
+     "from": "0px",
+     "to": "999999px",
+     "note": "pill",
+     "fromToken": {
+      "token": "$button-radius-ss/se/ee/es"
+     },
+     "toToken": {
+      "token": "$border-radius-max",
+      "sass": true
+     },
+     "stories": [
+      "components-notifications-actionable--default"
+     ],
+     "elements": 1,
+     "inherited": false,
+     "text": "Notifications · .cds--actionable-notification__action-button.cds--btn · border-radius 0px → 999999px (pill)"
     },
     {
      "type": "Visual",
@@ -24073,6 +23962,17 @@
      "elements": 1,
      "inherited": false,
      "text": "Notifications · .cds--toast-notification__close-button · margin 0px 0px 0px 25.3125px → 8px 8px 0px 33.3125px"
+    },
+    {
+     "type": "Story",
+     "prop": "story removed",
+     "element": null,
+     "from": "Focus Wrap Without Sentinels",
+     "to": "—",
+     "stories": [
+      "components-notifications-actionable-feature-flag--focus-wrap-without-sentinels"
+     ],
+     "text": "Notifications · story removed: Focus Wrap Without Sentinels"
     }
    ]
   },
@@ -25221,7 +25121,7 @@
    },
    "pixel": {
     "max": 0.60118,
-    "mean": 0.21851,
+    "mean": 0.19203,
     "storiesChanged": 4,
     "storiesCompared": 4
    },
@@ -25304,9 +25204,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 43123,
+      "diffPixels": 7874,
       "totalPixels": 332788,
-      "ratio": 0.12958,
+      "ratio": 0.02366,
       "size": {
        "before": [
         1228,
@@ -35457,8 +35357,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.0036,
-    "mean": 0.00089,
+    "max": 0.00449,
+    "mean": 0.00103,
     "storiesChanged": 2,
     "storiesCompared": 8
    },
@@ -35473,9 +35373,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 567,
+      "diffPixels": 708,
       "totalPixels": 157696,
-      "ratio": 0.0036,
+      "ratio": 0.00449,
       "size": {
        "before": [
         1232,
@@ -35507,9 +35407,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 414,
+      "diffPixels": 458,
       "totalPixels": 157696,
-      "ratio": 0.00263,
+      "ratio": 0.0029,
       "size": {
        "before": [
         1232,
@@ -46934,7 +46834,7 @@
      "type": "Visual",
      "element": ".cds--autoalign.cds--dropdown.cds--list-box",
      "variants": [
-      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--sm",
+      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--disabled cds--list-box--sm",
       "cds--autoalign cds--dropdown cds--dropdown--lg cds--layout--size-lg cds--list-box cds--list-box--lg"
      ],
      "prop": "border-radius",
@@ -47027,7 +46927,7 @@
      "type": "Visual",
      "element": ".cds--autoalign.cds--dropdown.cds--list-box",
      "variants": [
-      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--sm",
+      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--disabled cds--list-box--sm",
       "cds--autoalign cds--dropdown cds--dropdown--lg cds--layout--size-lg cds--list-box cds--list-box--lg"
      ],
      "prop": "border-top/right/left",
@@ -47298,7 +47198,7 @@
      "type": "Layout",
      "element": ".cds--autoalign.cds--dropdown.cds--list-box",
      "variants": [
-      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--sm"
+      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--disabled cds--list-box--sm"
      ],
      "prop": "width",
      "from": "102.97px",
@@ -47320,7 +47220,7 @@
      "type": "Layout",
      "element": ".cds--autoalign.cds--dropdown.cds--list-box",
      "variants": [
-      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--sm"
+      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--disabled cds--list-box--sm"
      ],
      "prop": "width",
      "from": "109.97px",
@@ -47342,7 +47242,7 @@
      "type": "Layout",
      "element": ".cds--autoalign.cds--dropdown.cds--list-box",
      "variants": [
-      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--sm"
+      "cds--autoalign cds--dropdown cds--dropdown--disabled cds--dropdown--inline cds--dropdown--sm cds--layout--size-sm cds--list-box cds--list-box--disabled cds--list-box--sm"
      ],
      "prop": "width",
      "from": "105.81px",
@@ -52788,8 +52688,8 @@
     "unmatched": 0
    },
    "pixel": {
-    "max": 0.00254,
-    "mean": 0.00254,
+    "max": 0.00249,
+    "mean": 0.00249,
     "storiesChanged": 1,
     "storiesCompared": 1
    },
@@ -52804,9 +52704,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 1882,
+      "diffPixels": 1842,
       "totalPixels": 739840,
-      "ratio": 0.00254,
+      "ratio": 0.00249,
       "size": {
        "before": [
         1280,
@@ -60063,7 +59963,7 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 3553,
+      "diffPixels": 3554,
       "totalPixels": 1024000,
       "ratio": 0.00347,
       "size": {
@@ -60131,9 +60031,9 @@
      "captured": true,
      "error": null,
      "pixel": {
-      "diffPixels": 3312,
+      "diffPixels": 3313,
       "totalPixels": 1024000,
-      "ratio": 0.00323,
+      "ratio": 0.00324,
       "size": {
        "before": [
         1280,
